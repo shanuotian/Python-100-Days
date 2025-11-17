@@ -1,0 +1,3189 @@
+[
+    {
+        "code": "safety_risk_work_type",
+        "serviceType": 1,
+        "isGeneral": true,
+        "tenantId": 100000,
+        "sysDictionaryDetails": [
+            {
+                "id": null,
+                "createBy": null,
+                "createDate": null,
+                "updateBy": null,
+                "updateDate": null,
+                "deleteFlag": null,
+                "langCode": "zh-CN",
+                "content": "安全模块-风险-作业类别",
+                "dictionaryId": null,
+                "tenantId": 100000,
+                "ext1": null,
+                "ext2": null,
+                "ext3": null,
+                "ext4": null,
+                "ext5": null
+            }
+        ],
+        "children": [
+            {
+                "code": 24,
+                "serviceType": 1,
+                "isGeneral": true,
+                "tenantId": 100000,
+                "children": [
+                    {
+                        "code": 140,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "施工洞挖",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 141,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "石方爆破",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 142,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "灌浆工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 143,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "斜井、竖井开挖",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 144,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "混凝土生产工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 145,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "脚手架工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 146,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "模板工程及支撑体系",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 147,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "金属结构制作、安装及机电设备安装",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 148,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "建筑物拆除工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 149,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "降排水",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 167,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "明挖施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 168,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "洞挖施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 169,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "填筑工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 170,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "砂石料生产",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 171,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "混凝土生产",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 172,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "混凝土浇筑",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 173,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "模板工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 174,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "钢筋工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 175,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "金属结构制作、安装及机电设备\n安装",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 176,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "建筑物拆除",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 177,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "配套电网工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 178,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "水上（下）作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 179,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "有限空间作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 180,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "管道安装",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 209,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "配套电网",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 210,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 211,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "有限空间",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 212,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 223,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "金属结构制作、安装及机电设备",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 224,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "安装",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 232,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "土方边坡开挖",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 233,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "爆破施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 276,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "混凝土工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 277,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "用电系统",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 300,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "排水工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 304,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "脚手架",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 305,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "降排水工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 313,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "高空作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 314,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "钢筋制安",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 315,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "金结安装工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 326,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "测试明挖施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 331,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "主坝及围堰",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 332,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "暴雨、台风",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 358,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "浇筑",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 359,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "模板拆除",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 360,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "焊接",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 363,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "灌浆施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 364,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "拆除工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 369,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "明挖施工、洞挖施工、高空作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 370,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "基坑开挖与支护工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 371,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "明挖作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 372,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "洞挖作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 373,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "模板工程及支撑体系、脚手架工程、高空作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 377,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "斜井竖井开挖",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 378,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "金属结构制作安装及机电设备安装",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 384,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "顶管工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 385,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "水上作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 389,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "围堰施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 390,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "围堰填筑、拆除施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 396,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "深基坑",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 397,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "堤防工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    }
+                ],
+                "sysDictionaryDetails": [
+                    {
+                        "id": null,
+                        "createBy": null,
+                        "createDate": null,
+                        "updateBy": null,
+                        "updateDate": null,
+                        "deleteFlag": null,
+                        "langCode": "zh-CN",
+                        "content": "施工作业类",
+                        "dictionaryId": null,
+                        "tenantId": 100000,
+                        "ext1": null,
+                        "ext2": null,
+                        "ext3": null,
+                        "ext4": null,
+                        "ext5": null
+                    }
+                ]
+            },
+            {
+                "code": 25,
+                "serviceType": 1,
+                "isGeneral": true,
+                "tenantId": 100000,
+                "children": [
+                    {
+                        "code": 150,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "起重吊装及安装拆卸",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 181,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "特种设备",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 182,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "起重设备安装、拆卸及吊装作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 213,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "运输车辆",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 278,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "机械操作",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 279,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "机械设备",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 354,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "建筑工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 365,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "超重吊装及安装拆卸工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 391,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "修理厂、钢筋厂、\n模具厂等",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    }
+                ],
+                "sysDictionaryDetails": [
+                    {
+                        "id": null,
+                        "createBy": null,
+                        "createDate": null,
+                        "updateBy": null,
+                        "updateDate": null,
+                        "deleteFlag": null,
+                        "langCode": "zh-CN",
+                        "content": "机械设备类",
+                        "dictionaryId": null,
+                        "tenantId": 100000,
+                        "ext1": null,
+                        "ext2": null,
+                        "ext3": null,
+                        "ext4": null,
+                        "ext5": null
+                    }
+                ]
+            },
+            {
+                "code": 26,
+                "serviceType": 1,
+                "isGeneral": true,
+                "tenantId": 100000,
+                "children": [
+                    {
+                        "code": 151,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "存弃渣场",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 152,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "基坑",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 153,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "油库油罐区",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 154,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "材料设备仓库",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 155,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "供电系统",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 156,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "隧洞",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 157,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "围堰",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 183,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "油库、油罐",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 184,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "危险化学品仓库",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 185,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "供水系统",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 186,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "通风系统",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 187,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "修理厂、钢筋厂、模具厂等",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 188,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "预制构件\n场所",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 189,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "施工道路、桥梁",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 214,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "预制构件场所",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 217,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "污水处理系统",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 218,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "修理厂、钢筋场",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 235,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "钢筋厂",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 236,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "隧道",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 299,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "修理厂、\n钢筋厂、\n模具厂等",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 316,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "钢筋加工场厂",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 361,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "临时用电",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    }
+                ],
+                "sysDictionaryDetails": [
+                    {
+                        "id": null,
+                        "createBy": null,
+                        "createDate": null,
+                        "updateBy": null,
+                        "updateDate": null,
+                        "deleteFlag": null,
+                        "langCode": "zh-CN",
+                        "content": "设施场所类",
+                        "dictionaryId": null,
+                        "tenantId": 100000,
+                        "ext1": null,
+                        "ext2": null,
+                        "ext3": null,
+                        "ext4": null,
+                        "ext5": null
+                    }
+                ]
+            },
+            {
+                "code": 27,
+                "serviceType": 1,
+                "isGeneral": true,
+                "tenantId": 100000,
+                "children": [
+                    {
+                        "code": 158,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "超标准洪水、粉尘",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 159,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "有毒有害气体及有毒化学品泄漏环境",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 190,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "不良地质地段",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 191,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "潜在滑坡区",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 192,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "野外有毒有害气体及有毒化学品\n泄漏环境",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 193,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "具有危险性的动、植物",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 215,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "野外有毒有害气体及有毒化学品",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 216,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "泄漏环境",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 219,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "不良地质段",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 231,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "超标洪水",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 280,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "作业环境",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 301,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "超标准洪水",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 302,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "人员进场",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 303,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "人员进城",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 306,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "台风",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 307,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "高温",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 327,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "职业健康",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 328,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "用电安全",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 356,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "料场作业",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 357,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "临边防护类",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 362,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "粉尘",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 374,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "钢筋场、加工厂",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 375,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "桥梁、围堰",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 379,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "野外有毒有害气体及有毒化学品泄漏环境",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    }
+                ],
+                "sysDictionaryDetails": [
+                    {
+                        "id": null,
+                        "createBy": null,
+                        "createDate": null,
+                        "updateBy": null,
+                        "updateDate": null,
+                        "deleteFlag": null,
+                        "langCode": "zh-CN",
+                        "content": "作业环境类",
+                        "dictionaryId": null,
+                        "tenantId": 100000,
+                        "ext1": null,
+                        "ext2": null,
+                        "ext3": null,
+                        "ext4": null,
+                        "ext5": null
+                    }
+                ]
+            },
+            {
+                "code": 28,
+                "serviceType": 1,
+                "isGeneral": true,
+                "tenantId": 100000,
+                "children": [
+                    {
+                        "code": 160,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "营地选址",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 161,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "其他单项工程",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 194,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "野外施工",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 195,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "消防安全",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    },
+                    {
+                        "code": 376,
+                        "serviceType": 1,
+                        "isGeneral": true,
+                        "tenantId": 100000,
+                        "sysDictionaryDetails": [
+                            {
+                                "id": null,
+                                "createBy": null,
+                                "createDate": null,
+                                "updateBy": null,
+                                "updateDate": null,
+                                "deleteFlag": null,
+                                "langCode": "zh-CN",
+                                "content": "新冠疫情",
+                                "dictionaryId": null,
+                                "tenantId": 100000,
+                                "ext1": null,
+                                "ext2": null,
+                                "ext3": null,
+                                "ext4": null,
+                                "ext5": null
+                            }
+                        ]
+                    }
+                ],
+                "sysDictionaryDetails": [
+                    {
+                        "id": null,
+                        "createBy": null,
+                        "createDate": null,
+                        "updateBy": null,
+                        "updateDate": null,
+                        "deleteFlag": null,
+                        "langCode": "zh-CN",
+                        "content": "其他类",
+                        "dictionaryId": null,
+                        "tenantId": 100000,
+                        "ext1": null,
+                        "ext2": null,
+                        "ext3": null,
+                        "ext4": null,
+                        "ext5": null
+                    }
+                ]
+            }
+        ]
+    }
+]

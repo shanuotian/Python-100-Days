@@ -1,0 +1,6002 @@
+[
+    {
+        "DisplacementMagnitude1": 0.0146032362,
+        "DisplacementMagnitude2": 0.0184974992,
+        "Distance1": 0.0,
+        "Distance2": 0.0
+    },
+    {
+        "DisplacementMagnitude1": 0.014610358,
+        "DisplacementMagnitude2": 0.0185004843,
+        "Distance1": 0.1367110503,
+        "Distance2": 0.1367110503
+    },
+    {
+        "DisplacementMagnitude1": 0.0146174797,
+        "DisplacementMagnitude2": 0.0185015419,
+        "Distance1": 0.2734221006,
+        "Distance2": 0.2734221006
+    },
+    {
+        "DisplacementMagnitude1": 0.0146246015,
+        "DisplacementMagnitude2": 0.0185025994,
+        "Distance1": 0.4101331509,
+        "Distance2": 0.4101331509
+    },
+    {
+        "DisplacementMagnitude1": 0.0146317232,
+        "DisplacementMagnitude2": 0.018503657,
+        "Distance1": 0.5468442012,
+        "Distance2": 0.5468442012
+    },
+    {
+        "DisplacementMagnitude1": 0.0146388449,
+        "DisplacementMagnitude2": 0.0185047145,
+        "Distance1": 0.6835552515,
+        "Distance2": 0.6835552515
+    },
+    {
+        "DisplacementMagnitude1": 0.0146459667,
+        "DisplacementMagnitude2": 0.0185057721,
+        "Distance1": 0.8202663019,
+        "Distance2": 0.8202663019
+    },
+    {
+        "DisplacementMagnitude1": 0.0146530884,
+        "DisplacementMagnitude2": 0.0185068296,
+        "Distance1": 0.9569773522,
+        "Distance2": 0.9569773522
+    },
+    {
+        "DisplacementMagnitude1": 0.0146602101,
+        "DisplacementMagnitude2": 0.0185082802,
+        "Distance1": 1.0936884025,
+        "Distance2": 1.0936884025
+    },
+    {
+        "DisplacementMagnitude1": 0.0146673319,
+        "DisplacementMagnitude2": 0.0185093377,
+        "Distance1": 1.2303994528,
+        "Distance2": 1.2303994528
+    },
+    {
+        "DisplacementMagnitude1": 0.0146744536,
+        "DisplacementMagnitude2": 0.0185103953,
+        "Distance1": 1.3671105031,
+        "Distance2": 1.3671105031
+    },
+    {
+        "DisplacementMagnitude1": 0.0146815753,
+        "DisplacementMagnitude2": 0.0185114528,
+        "Distance1": 1.5038215534,
+        "Distance2": 1.5038215534
+    },
+    {
+        "DisplacementMagnitude1": 0.014688697,
+        "DisplacementMagnitude2": 0.0185125104,
+        "Distance1": 1.6405326037,
+        "Distance2": 1.6405326037
+    },
+    {
+        "DisplacementMagnitude1": 0.0146958188,
+        "DisplacementMagnitude2": 0.0185135679,
+        "Distance1": 1.777243654,
+        "Distance2": 1.777243654
+    },
+    {
+        "DisplacementMagnitude1": 0.0147029405,
+        "DisplacementMagnitude2": 0.0185146255,
+        "Distance1": 1.9139547043,
+        "Distance2": 1.9139547043
+    },
+    {
+        "DisplacementMagnitude1": 0.0146928573,
+        "DisplacementMagnitude2": 0.0184950235,
+        "Distance1": 2.0506657546,
+        "Distance2": 2.0506657546
+    },
+    {
+        "DisplacementMagnitude1": 0.014644268,
+        "DisplacementMagnitude2": 0.018430446,
+        "Distance1": 2.1873768049,
+        "Distance2": 2.1873768049
+    },
+    {
+        "DisplacementMagnitude1": 0.0145956786,
+        "DisplacementMagnitude2": 0.0183658684,
+        "Distance1": 2.3240878553,
+        "Distance2": 2.3240878553
+    },
+    {
+        "DisplacementMagnitude1": 0.0145470893,
+        "DisplacementMagnitude2": 0.0183012909,
+        "Distance1": 2.4607989056,
+        "Distance2": 2.4607989056
+    },
+    {
+        "DisplacementMagnitude1": 0.0144984999,
+        "DisplacementMagnitude2": 0.0182367134,
+        "Distance1": 2.5975099559,
+        "Distance2": 2.5975099559
+    },
+    {
+        "DisplacementMagnitude1": 0.0144499105,
+        "DisplacementMagnitude2": 0.0181721358,
+        "Distance1": 2.7342210062,
+        "Distance2": 2.7342210062
+    },
+    {
+        "DisplacementMagnitude1": 0.0144013212,
+        "DisplacementMagnitude2": 0.0181075583,
+        "Distance1": 2.8709320565,
+        "Distance2": 2.8709320565
+    },
+    {
+        "DisplacementMagnitude1": 0.0143527318,
+        "DisplacementMagnitude2": 0.0180429808,
+        "Distance1": 3.0076431068,
+        "Distance2": 3.0076431068
+    },
+    {
+        "DisplacementMagnitude1": 0.0143041425,
+        "DisplacementMagnitude2": 0.0179788026,
+        "Distance1": 3.1443541571,
+        "Distance2": 3.1443541571
+    },
+    {
+        "DisplacementMagnitude1": 0.0142555531,
+        "DisplacementMagnitude2": 0.0179142251,
+        "Distance1": 3.2810652074,
+        "Distance2": 3.2810652074
+    },
+    {
+        "DisplacementMagnitude1": 0.0142069637,
+        "DisplacementMagnitude2": 0.0178496476,
+        "Distance1": 3.4177762577,
+        "Distance2": 3.4177762577
+    },
+    {
+        "DisplacementMagnitude1": 0.0141583744,
+        "DisplacementMagnitude2": 0.01778507,
+        "Distance1": 3.554487308,
+        "Distance2": 3.554487308
+    },
+    {
+        "DisplacementMagnitude1": 0.014109785,
+        "DisplacementMagnitude2": 0.0177204925,
+        "Distance1": 3.6911983583,
+        "Distance2": 3.6911983583
+    },
+    {
+        "DisplacementMagnitude1": 0.0140611956,
+        "DisplacementMagnitude2": 0.017655915,
+        "Distance1": 3.8279094087,
+        "Distance2": 3.8279094087
+    },
+    {
+        "DisplacementMagnitude1": 0.0140126063,
+        "DisplacementMagnitude2": 0.0175913374,
+        "Distance1": 3.964620459,
+        "Distance2": 3.964620459
+    },
+    {
+        "DisplacementMagnitude1": 0.0139542392,
+        "DisplacementMagnitude2": 0.0175222259,
+        "Distance1": 4.1013315093,
+        "Distance2": 4.1013315093
+    },
+    {
+        "DisplacementMagnitude1": 0.0138898192,
+        "DisplacementMagnitude2": 0.0174509677,
+        "Distance1": 4.2380425596,
+        "Distance2": 4.2380425596
+    },
+    {
+        "DisplacementMagnitude1": 0.0138253992,
+        "DisplacementMagnitude2": 0.0173797095,
+        "Distance1": 4.3747536099,
+        "Distance2": 4.3747536099
+    },
+    {
+        "DisplacementMagnitude1": 0.0137609791,
+        "DisplacementMagnitude2": 0.0173084512,
+        "Distance1": 4.5114646602,
+        "Distance2": 4.5114646602
+    },
+    {
+        "DisplacementMagnitude1": 0.0136965591,
+        "DisplacementMagnitude2": 0.017237193,
+        "Distance1": 4.6481757105,
+        "Distance2": 4.6481757105
+    },
+    {
+        "DisplacementMagnitude1": 0.0136321391,
+        "DisplacementMagnitude2": 0.0171659348,
+        "Distance1": 4.7848867608,
+        "Distance2": 4.7848867608
+    },
+    {
+        "DisplacementMagnitude1": 0.0135677191,
+        "DisplacementMagnitude2": 0.0170946766,
+        "Distance1": 4.9215978111,
+        "Distance2": 4.9215978111
+    },
+    {
+        "DisplacementMagnitude1": 0.0135032991,
+        "DisplacementMagnitude2": 0.0170238269,
+        "Distance1": 5.0583088614,
+        "Distance2": 5.0583088614
+    },
+    {
+        "DisplacementMagnitude1": 0.0134388791,
+        "DisplacementMagnitude2": 0.0169525687,
+        "Distance1": 5.1950199117,
+        "Distance2": 5.1950199117
+    },
+    {
+        "DisplacementMagnitude1": 0.0133744591,
+        "DisplacementMagnitude2": 0.0168813105,
+        "Distance1": 5.3317309621,
+        "Distance2": 5.3317309621
+    },
+    {
+        "DisplacementMagnitude1": 0.0133100391,
+        "DisplacementMagnitude2": 0.0168100522,
+        "Distance1": 5.4684420124,
+        "Distance2": 5.4684420124
+    },
+    {
+        "DisplacementMagnitude1": 0.0132456191,
+        "DisplacementMagnitude2": 0.016738794,
+        "Distance1": 5.6051530627,
+        "Distance2": 5.6051530627
+    },
+    {
+        "DisplacementMagnitude1": 0.013181199,
+        "DisplacementMagnitude2": 0.0166675358,
+        "Distance1": 5.741864113,
+        "Distance2": 5.741864113
+    },
+    {
+        "DisplacementMagnitude1": 0.013116779,
+        "DisplacementMagnitude2": 0.0165962775,
+        "Distance1": 5.8785751633,
+        "Distance2": 5.8785751633
+    },
+    {
+        "DisplacementMagnitude1": 0.013020103,
+        "DisplacementMagnitude2": 0.0164829024,
+        "Distance1": 6.0152862136,
+        "Distance2": 6.0152862136
+    },
+    {
+        "DisplacementMagnitude1": 0.0130228529,
+        "DisplacementMagnitude2": 0.0164913366,
+        "Distance1": 6.1519972639,
+        "Distance2": 6.1519972639
+    },
+    {
+        "DisplacementMagnitude1": 0.0129961177,
+        "DisplacementMagnitude2": 0.0164610394,
+        "Distance1": 6.2887083142,
+        "Distance2": 6.2887083142
+    },
+    {
+        "DisplacementMagnitude1": 0.0129693825,
+        "DisplacementMagnitude2": 0.0164307422,
+        "Distance1": 6.4254193645,
+        "Distance2": 6.4254193645
+    },
+    {
+        "DisplacementMagnitude1": 0.0129426474,
+        "DisplacementMagnitude2": 0.0164004449,
+        "Distance1": 6.5621304148,
+        "Distance2": 6.5621304148
+    },
+    {
+        "DisplacementMagnitude1": 0.0129159122,
+        "DisplacementMagnitude2": 0.0163701477,
+        "Distance1": 6.6988414652,
+        "Distance2": 6.6988414652
+    },
+    {
+        "DisplacementMagnitude1": 0.012889177,
+        "DisplacementMagnitude2": 0.0163398505,
+        "Distance1": 6.8355525155,
+        "Distance2": 6.8355525155
+    },
+    {
+        "DisplacementMagnitude1": 0.0128624418,
+        "DisplacementMagnitude2": 0.0163095532,
+        "Distance1": 6.9722635658,
+        "Distance2": 6.9722635658
+    },
+    {
+        "DisplacementMagnitude1": 0.0128357066,
+        "DisplacementMagnitude2": 0.0162796237,
+        "Distance1": 7.1089746161,
+        "Distance2": 7.1089746161
+    },
+    {
+        "DisplacementMagnitude1": 0.0128089714,
+        "DisplacementMagnitude2": 0.0162493264,
+        "Distance1": 7.2456856664,
+        "Distance2": 7.2456856664
+    },
+    {
+        "DisplacementMagnitude1": 0.0127822363,
+        "DisplacementMagnitude2": 0.0162190292,
+        "Distance1": 7.3823967167,
+        "Distance2": 7.3823967167
+    },
+    {
+        "DisplacementMagnitude1": 0.0127555011,
+        "DisplacementMagnitude2": 0.016188732,
+        "Distance1": 7.519107767,
+        "Distance2": 7.519107767
+    },
+    {
+        "DisplacementMagnitude1": 0.0127287659,
+        "DisplacementMagnitude2": 0.0161584347,
+        "Distance1": 7.6558188173,
+        "Distance2": 7.6558188173
+    },
+    {
+        "DisplacementMagnitude1": 0.0127020307,
+        "DisplacementMagnitude2": 0.0161281375,
+        "Distance1": 7.7925298676,
+        "Distance2": 7.7925298676
+    },
+    {
+        "DisplacementMagnitude1": 0.0126752955,
+        "DisplacementMagnitude2": 0.0160978403,
+        "Distance1": 7.9292409179,
+        "Distance2": 7.9292409179
+    },
+    {
+        "DisplacementMagnitude1": 0.0125765498,
+        "DisplacementMagnitude2": 0.0159750707,
+        "Distance1": 8.0659519682,
+        "Distance2": 8.0659519682
+    },
+    {
+        "DisplacementMagnitude1": 0.0122437699,
+        "DisplacementMagnitude2": 0.0155525074,
+        "Distance1": 8.2026630186,
+        "Distance2": 8.2026630186
+    },
+    {
+        "DisplacementMagnitude1": 0.01191099,
+        "DisplacementMagnitude2": 0.0151299441,
+        "Distance1": 8.3393740689,
+        "Distance2": 8.3393740689
+    },
+    {
+        "DisplacementMagnitude1": 0.01157821,
+        "DisplacementMagnitude2": 0.0147073808,
+        "Distance1": 8.4760851192,
+        "Distance2": 8.4760851192
+    },
+    {
+        "DisplacementMagnitude1": 0.0112454301,
+        "DisplacementMagnitude2": 0.0142848174,
+        "Distance1": 8.6127961695,
+        "Distance2": 8.6127961695
+    },
+    {
+        "DisplacementMagnitude1": 0.0109126502,
+        "DisplacementMagnitude2": 0.0138622541,
+        "Distance1": 8.7495072198,
+        "Distance2": 8.7495072198
+    },
+    {
+        "DisplacementMagnitude1": 0.0105798702,
+        "DisplacementMagnitude2": 0.0134396908,
+        "Distance1": 8.8862182701,
+        "Distance2": 8.8862182701
+    },
+    {
+        "DisplacementMagnitude1": 0.0102470903,
+        "DisplacementMagnitude2": 0.0130171275,
+        "Distance1": 9.0229293204,
+        "Distance2": 9.0229293204
+    },
+    {
+        "DisplacementMagnitude1": 0.0099143104,
+        "DisplacementMagnitude2": 0.0125947955,
+        "Distance1": 9.1596403707,
+        "Distance2": 9.1596403707
+    },
+    {
+        "DisplacementMagnitude1": 0.0095815305,
+        "DisplacementMagnitude2": 0.0121722321,
+        "Distance1": 9.296351421,
+        "Distance2": 9.296351421
+    },
+    {
+        "DisplacementMagnitude1": 0.0092487505,
+        "DisplacementMagnitude2": 0.0117496688,
+        "Distance1": 9.4330624713,
+        "Distance2": 9.4330624713
+    },
+    {
+        "DisplacementMagnitude1": 0.0089159706,
+        "DisplacementMagnitude2": 0.0113271055,
+        "Distance1": 9.5697735216,
+        "Distance2": 9.5697735216
+    },
+    {
+        "DisplacementMagnitude1": 0.0085831907,
+        "DisplacementMagnitude2": 0.0109045422,
+        "Distance1": 9.706484572,
+        "Distance2": 9.706484572
+    },
+    {
+        "DisplacementMagnitude1": 0.0082504107,
+        "DisplacementMagnitude2": 0.0104819789,
+        "Distance1": 9.8431956223,
+        "Distance2": 9.8431956223
+    },
+    {
+        "DisplacementMagnitude1": 0.0079176308,
+        "DisplacementMagnitude2": 0.0100594156,
+        "Distance1": 9.9799066726,
+        "Distance2": 9.9799066726
+    },
+    {
+        "DisplacementMagnitude1": 0.0080350206,
+        "DisplacementMagnitude2": 0.0101855032,
+        "Distance1": 10.1166177229,
+        "Distance2": 10.1166177229
+    },
+    {
+        "DisplacementMagnitude1": 0.0085295796,
+        "DisplacementMagnitude2": 0.0107717168,
+        "Distance1": 10.2533287732,
+        "Distance2": 10.2533287732
+    },
+    {
+        "DisplacementMagnitude1": 0.0090241386,
+        "DisplacementMagnitude2": 0.0113579304,
+        "Distance1": 10.3900398235,
+        "Distance2": 10.3900398235
+    },
+    {
+        "DisplacementMagnitude1": 0.0095186976,
+        "DisplacementMagnitude2": 0.011944144,
+        "Distance1": 10.5267508738,
+        "Distance2": 10.5267508738
+    },
+    {
+        "DisplacementMagnitude1": 0.0100132566,
+        "DisplacementMagnitude2": 0.0125303577,
+        "Distance1": 10.6634619241,
+        "Distance2": 10.6634619241
+    },
+    {
+        "DisplacementMagnitude1": 0.0105078156,
+        "DisplacementMagnitude2": 0.0131165713,
+        "Distance1": 10.8001729744,
+        "Distance2": 10.8001729744
+    },
+    {
+        "DisplacementMagnitude1": 0.0110023746,
+        "DisplacementMagnitude2": 0.0137027849,
+        "Distance1": 10.9368840247,
+        "Distance2": 10.9368840247
+    },
+    {
+        "DisplacementMagnitude1": 0.0114969336,
+        "DisplacementMagnitude2": 0.0142890948,
+        "Distance1": 11.073595075,
+        "Distance2": 11.073595075
+    },
+    {
+        "DisplacementMagnitude1": 0.0119914926,
+        "DisplacementMagnitude2": 0.0148753084,
+        "Distance1": 11.2103061254,
+        "Distance2": 11.2103061254
+    },
+    {
+        "DisplacementMagnitude1": 0.0124860516,
+        "DisplacementMagnitude2": 0.015461522,
+        "Distance1": 11.3470171757,
+        "Distance2": 11.3470171757
+    },
+    {
+        "DisplacementMagnitude1": 0.0129806106,
+        "DisplacementMagnitude2": 0.0160477356,
+        "Distance1": 11.483728226,
+        "Distance2": 11.483728226
+    },
+    {
+        "DisplacementMagnitude1": 0.0134751696,
+        "DisplacementMagnitude2": 0.0166339492,
+        "Distance1": 11.6204392763,
+        "Distance2": 11.6204392763
+    },
+    {
+        "DisplacementMagnitude1": 0.0139697286,
+        "DisplacementMagnitude2": 0.0172201628,
+        "Distance1": 11.7571503266,
+        "Distance2": 11.7571503266
+    },
+    {
+        "DisplacementMagnitude1": 0.0144642876,
+        "DisplacementMagnitude2": 0.0178063764,
+        "Distance1": 11.8938613769,
+        "Distance2": 11.8938613769
+    },
+    {
+        "DisplacementMagnitude1": 0.0149639859,
+        "DisplacementMagnitude2": 0.0183961763,
+        "Distance1": 12.0305724272,
+        "Distance2": 12.0305724272
+    },
+    {
+        "DisplacementMagnitude1": 0.015030252,
+        "DisplacementMagnitude2": 0.0184968566,
+        "Distance1": 12.1672834775,
+        "Distance2": 12.1672834775
+    },
+    {
+        "DisplacementMagnitude1": 0.0150286999,
+        "DisplacementMagnitude2": 0.0185183591,
+        "Distance1": 12.3039945278,
+        "Distance2": 12.3039945278
+    },
+    {
+        "DisplacementMagnitude1": 0.0150271479,
+        "DisplacementMagnitude2": 0.0185398616,
+        "Distance1": 12.4407055781,
+        "Distance2": 12.4407055781
+    },
+    {
+        "DisplacementMagnitude1": 0.0150255958,
+        "DisplacementMagnitude2": 0.0185613641,
+        "Distance1": 12.5774166284,
+        "Distance2": 12.5774166284
+    },
+    {
+        "DisplacementMagnitude1": 0.0150240437,
+        "DisplacementMagnitude2": 0.0185828666,
+        "Distance1": 12.7141276788,
+        "Distance2": 12.7141276788
+    },
+    {
+        "DisplacementMagnitude1": 0.0150224916,
+        "DisplacementMagnitude2": 0.0186043691,
+        "Distance1": 12.8508387291,
+        "Distance2": 12.8508387291
+    },
+    {
+        "DisplacementMagnitude1": 0.0150209395,
+        "DisplacementMagnitude2": 0.0186258716,
+        "Distance1": 12.9875497794,
+        "Distance2": 12.9875497794
+    },
+    {
+        "DisplacementMagnitude1": 0.0150193875,
+        "DisplacementMagnitude2": 0.0186477376,
+        "Distance1": 13.1242608297,
+        "Distance2": 13.1242608297
+    },
+    {
+        "DisplacementMagnitude1": 0.0150178354,
+        "DisplacementMagnitude2": 0.0186692401,
+        "Distance1": 13.26097188,
+        "Distance2": 13.26097188
+    },
+    {
+        "DisplacementMagnitude1": 0.0150162833,
+        "DisplacementMagnitude2": 0.0186907426,
+        "Distance1": 13.3976829303,
+        "Distance2": 13.3976829303
+    },
+    {
+        "DisplacementMagnitude1": 0.0150147312,
+        "DisplacementMagnitude2": 0.0187122451,
+        "Distance1": 13.5343939806,
+        "Distance2": 13.5343939806
+    },
+    {
+        "DisplacementMagnitude1": 0.0150131791,
+        "DisplacementMagnitude2": 0.0187337476,
+        "Distance1": 13.6711050309,
+        "Distance2": 13.6711050309
+    },
+    {
+        "DisplacementMagnitude1": 0.0150116271,
+        "DisplacementMagnitude2": 0.0187552501,
+        "Distance1": 13.8078160812,
+        "Distance2": 13.8078160812
+    },
+    {
+        "DisplacementMagnitude1": 0.015010075,
+        "DisplacementMagnitude2": 0.0187767526,
+        "Distance1": 13.9445271315,
+        "Distance2": 13.9445271315
+    },
+    {
+        "DisplacementMagnitude1": 0.0150004492,
+        "DisplacementMagnitude2": 0.0187843494,
+        "Distance1": 14.0812381818,
+        "Distance2": 14.0812381818
+    },
+    {
+        "DisplacementMagnitude1": 0.014948987,
+        "DisplacementMagnitude2": 0.0187222827,
+        "Distance1": 14.2179492322,
+        "Distance2": 14.2179492322
+    },
+    {
+        "DisplacementMagnitude1": 0.0148975248,
+        "DisplacementMagnitude2": 0.018660216,
+        "Distance1": 14.3546602825,
+        "Distance2": 14.3546602825
+    },
+    {
+        "DisplacementMagnitude1": 0.0148460626,
+        "DisplacementMagnitude2": 0.0185981494,
+        "Distance1": 14.4913713328,
+        "Distance2": 14.4913713328
+    },
+    {
+        "DisplacementMagnitude1": 0.0147946003,
+        "DisplacementMagnitude2": 0.0185360827,
+        "Distance1": 14.6280823831,
+        "Distance2": 14.6280823831
+    },
+    {
+        "DisplacementMagnitude1": 0.0147431381,
+        "DisplacementMagnitude2": 0.0184740161,
+        "Distance1": 14.7647934334,
+        "Distance2": 14.7647934334
+    },
+    {
+        "DisplacementMagnitude1": 0.0146916759,
+        "DisplacementMagnitude2": 0.0184119494,
+        "Distance1": 14.9015044837,
+        "Distance2": 14.9015044837
+    },
+    {
+        "DisplacementMagnitude1": 0.0146402137,
+        "DisplacementMagnitude2": 0.0183498827,
+        "Distance1": 15.038215534,
+        "Distance2": 15.038215534
+    },
+    {
+        "DisplacementMagnitude1": 0.0145887515,
+        "DisplacementMagnitude2": 0.0182882154,
+        "Distance1": 15.1749265843,
+        "Distance2": 15.1749265843
+    },
+    {
+        "DisplacementMagnitude1": 0.0145372893,
+        "DisplacementMagnitude2": 0.0182261487,
+        "Distance1": 15.3116376346,
+        "Distance2": 15.3116376346
+    },
+    {
+        "DisplacementMagnitude1": 0.0144858271,
+        "DisplacementMagnitude2": 0.018164082,
+        "Distance1": 15.4483486849,
+        "Distance2": 15.4483486849
+    },
+    {
+        "DisplacementMagnitude1": 0.0144343648,
+        "DisplacementMagnitude2": 0.0181020154,
+        "Distance1": 15.5850597352,
+        "Distance2": 15.5850597352
+    },
+    {
+        "DisplacementMagnitude1": 0.0143829026,
+        "DisplacementMagnitude2": 0.0180399487,
+        "Distance1": 15.7217707856,
+        "Distance2": 15.7217707856
+    },
+    {
+        "DisplacementMagnitude1": 0.0143314404,
+        "DisplacementMagnitude2": 0.017977882,
+        "Distance1": 15.8584818359,
+        "Distance2": 15.8584818359
+    },
+    {
+        "DisplacementMagnitude1": 0.0142799782,
+        "DisplacementMagnitude2": 0.0179158154,
+        "Distance1": 15.9951928862,
+        "Distance2": 15.9951928862
+    },
+    {
+        "DisplacementMagnitude1": 0.0142479856,
+        "DisplacementMagnitude2": 0.017876062,
+        "Distance1": 16.1319039365,
+        "Distance2": 16.1319039365
+    },
+    {
+        "DisplacementMagnitude1": 0.0142378962,
+        "DisplacementMagnitude2": 0.0178621883,
+        "Distance1": 16.2686149868,
+        "Distance2": 16.2686149868
+    },
+    {
+        "DisplacementMagnitude1": 0.0142278068,
+        "DisplacementMagnitude2": 0.0178483145,
+        "Distance1": 16.4053260371,
+        "Distance2": 16.4053260371
+    },
+    {
+        "DisplacementMagnitude1": 0.0142177174,
+        "DisplacementMagnitude2": 0.0178344408,
+        "Distance1": 16.5420370874,
+        "Distance2": 16.5420370874
+    },
+    {
+        "DisplacementMagnitude1": 0.014207628,
+        "DisplacementMagnitude2": 0.017820567,
+        "Distance1": 16.6787481377,
+        "Distance2": 16.6787481377
+    },
+    {
+        "DisplacementMagnitude1": 0.0141975387,
+        "DisplacementMagnitude2": 0.0178066933,
+        "Distance1": 16.815459188,
+        "Distance2": 16.815459188
+    },
+    {
+        "DisplacementMagnitude1": 0.0141874493,
+        "DisplacementMagnitude2": 0.0177928195,
+        "Distance1": 16.9521702383,
+        "Distance2": 16.9521702383
+    },
+    {
+        "DisplacementMagnitude1": 0.0141773599,
+        "DisplacementMagnitude2": 0.0177789458,
+        "Distance1": 17.0888812886,
+        "Distance2": 17.0888812886
+    },
+    {
+        "DisplacementMagnitude1": 0.0141672705,
+        "DisplacementMagnitude2": 0.0177654307,
+        "Distance1": 17.225592339,
+        "Distance2": 17.225592339
+    },
+    {
+        "DisplacementMagnitude1": 0.0141571811,
+        "DisplacementMagnitude2": 0.017751557,
+        "Distance1": 17.3623033893,
+        "Distance2": 17.3623033893
+    },
+    {
+        "DisplacementMagnitude1": 0.0141470918,
+        "DisplacementMagnitude2": 0.0177376832,
+        "Distance1": 17.4990144396,
+        "Distance2": 17.4990144396
+    },
+    {
+        "DisplacementMagnitude1": 0.0141370024,
+        "DisplacementMagnitude2": 0.0177238095,
+        "Distance1": 17.6357254899,
+        "Distance2": 17.6357254899
+    },
+    {
+        "DisplacementMagnitude1": 0.014126913,
+        "DisplacementMagnitude2": 0.0177099357,
+        "Distance1": 17.7724365402,
+        "Distance2": 17.7724365402
+    },
+    {
+        "DisplacementMagnitude1": 0.0141168236,
+        "DisplacementMagnitude2": 0.017696062,
+        "Distance1": 17.9091475905,
+        "Distance2": 17.9091475905
+    },
+    {
+        "DisplacementMagnitude1": 0.0141067343,
+        "DisplacementMagnitude2": 0.0176821882,
+        "Distance1": 18.0458586408,
+        "Distance2": 18.0458586408
+    },
+    {
+        "DisplacementMagnitude1": 0.0137884469,
+        "DisplacementMagnitude2": 0.0172739477,
+        "Distance1": 18.1825696911,
+        "Distance2": 18.1825696911
+    },
+    {
+        "DisplacementMagnitude1": 0.0133829338,
+        "DisplacementMagnitude2": 0.0167543126,
+        "Distance1": 18.3192807414,
+        "Distance2": 18.3192807414
+    },
+    {
+        "DisplacementMagnitude1": 0.0129774206,
+        "DisplacementMagnitude2": 0.0162346776,
+        "Distance1": 18.4559917917,
+        "Distance2": 18.4559917917
+    },
+    {
+        "DisplacementMagnitude1": 0.0125719075,
+        "DisplacementMagnitude2": 0.0157150425,
+        "Distance1": 18.592702842,
+        "Distance2": 18.592702842
+    },
+    {
+        "DisplacementMagnitude1": 0.0121663943,
+        "DisplacementMagnitude2": 0.0151954075,
+        "Distance1": 18.7294138924,
+        "Distance2": 18.7294138924
+    },
+    {
+        "DisplacementMagnitude1": 0.0117608812,
+        "DisplacementMagnitude2": 0.0146757724,
+        "Distance1": 18.8661249427,
+        "Distance2": 18.8661249427
+    },
+    {
+        "DisplacementMagnitude1": 0.011355368,
+        "DisplacementMagnitude2": 0.0141561374,
+        "Distance1": 19.002835993,
+        "Distance2": 19.002835993
+    },
+    {
+        "DisplacementMagnitude1": 0.0109498549,
+        "DisplacementMagnitude2": 0.0136367461,
+        "Distance1": 19.1395470433,
+        "Distance2": 19.1395470433
+    },
+    {
+        "DisplacementMagnitude1": 0.0105443417,
+        "DisplacementMagnitude2": 0.0131171111,
+        "Distance1": 19.2762580936,
+        "Distance2": 19.2762580936
+    },
+    {
+        "DisplacementMagnitude1": 0.0101388286,
+        "DisplacementMagnitude2": 0.012597476,
+        "Distance1": 19.4129691439,
+        "Distance2": 19.4129691439
+    },
+    {
+        "DisplacementMagnitude1": 0.0097333154,
+        "DisplacementMagnitude2": 0.012077841,
+        "Distance1": 19.5496801942,
+        "Distance2": 19.5496801942
+    },
+    {
+        "DisplacementMagnitude1": 0.0093278023,
+        "DisplacementMagnitude2": 0.0115582059,
+        "Distance1": 19.6863912445,
+        "Distance2": 19.6863912445
+    },
+    {
+        "DisplacementMagnitude1": 0.0089222891,
+        "DisplacementMagnitude2": 0.0110385709,
+        "Distance1": 19.8231022948,
+        "Distance2": 19.8231022948
+    },
+    {
+        "DisplacementMagnitude1": 0.008516776,
+        "DisplacementMagnitude2": 0.0105189358,
+        "Distance1": 19.9598133451,
+        "Distance2": 19.9598133451
+    },
+    {
+        "DisplacementMagnitude1": 0.0081490045,
+        "DisplacementMagnitude2": 0.0100497963,
+        "Distance1": 20.0965243955,
+        "Distance2": 20.0965243955
+    },
+    {
+        "DisplacementMagnitude1": 0.0087168629,
+        "DisplacementMagnitude2": 0.0107472912,
+        "Distance1": 20.2332354458,
+        "Distance2": 20.2332354458
+    },
+    {
+        "DisplacementMagnitude1": 0.0092404809,
+        "DisplacementMagnitude2": 0.0113927338,
+        "Distance1": 20.3699464961,
+        "Distance2": 20.3699464961
+    },
+    {
+        "DisplacementMagnitude1": 0.0097640989,
+        "DisplacementMagnitude2": 0.0120381764,
+        "Distance1": 20.5066575464,
+        "Distance2": 20.5066575464
+    },
+    {
+        "DisplacementMagnitude1": 0.0102877168,
+        "DisplacementMagnitude2": 0.012683619,
+        "Distance1": 20.6433685967,
+        "Distance2": 20.6433685967
+    },
+    {
+        "DisplacementMagnitude1": 0.0108113348,
+        "DisplacementMagnitude2": 0.0133290615,
+        "Distance1": 20.780079647,
+        "Distance2": 20.780079647
+    },
+    {
+        "DisplacementMagnitude1": 0.0113349527,
+        "DisplacementMagnitude2": 0.0139745041,
+        "Distance1": 20.9167906973,
+        "Distance2": 20.9167906973
+    },
+    {
+        "DisplacementMagnitude1": 0.0118585707,
+        "DisplacementMagnitude2": 0.0146199467,
+        "Distance1": 21.0535017476,
+        "Distance2": 21.0535017476
+    },
+    {
+        "DisplacementMagnitude1": 0.0123821887,
+        "DisplacementMagnitude2": 0.0152654736,
+        "Distance1": 21.1902127979,
+        "Distance2": 21.1902127979
+    },
+    {
+        "DisplacementMagnitude1": 0.0129058066,
+        "DisplacementMagnitude2": 0.0159109162,
+        "Distance1": 21.3269238482,
+        "Distance2": 21.3269238482
+    },
+    {
+        "DisplacementMagnitude1": 0.0134294246,
+        "DisplacementMagnitude2": 0.0165563588,
+        "Distance1": 21.4636348985,
+        "Distance2": 21.4636348985
+    },
+    {
+        "DisplacementMagnitude1": 0.0139530426,
+        "DisplacementMagnitude2": 0.0172018014,
+        "Distance1": 21.6003459489,
+        "Distance2": 21.6003459489
+    },
+    {
+        "DisplacementMagnitude1": 0.0144766605,
+        "DisplacementMagnitude2": 0.0178472439,
+        "Distance1": 21.7370569992,
+        "Distance2": 21.7370569992
+    },
+    {
+        "DisplacementMagnitude1": 0.0150002785,
+        "DisplacementMagnitude2": 0.0184926865,
+        "Distance1": 21.8737680495,
+        "Distance2": 21.8737680495
+    },
+    {
+        "DisplacementMagnitude1": 0.0155238965,
+        "DisplacementMagnitude2": 0.0191381291,
+        "Distance1": 22.0104790998,
+        "Distance2": 22.0104790998
+    },
+    {
+        "DisplacementMagnitude1": 0.0158382279,
+        "DisplacementMagnitude2": 0.0195283255,
+        "Distance1": 22.1471901501,
+        "Distance2": 22.1471901501
+    },
+    {
+        "DisplacementMagnitude1": 0.0158347539,
+        "DisplacementMagnitude2": 0.0195316995,
+        "Distance1": 22.2839012004,
+        "Distance2": 22.2839012004
+    },
+    {
+        "DisplacementMagnitude1": 0.0158312799,
+        "DisplacementMagnitude2": 0.0195350734,
+        "Distance1": 22.4206122507,
+        "Distance2": 22.4206122507
+    },
+    {
+        "DisplacementMagnitude1": 0.0158278059,
+        "DisplacementMagnitude2": 0.0195384474,
+        "Distance1": 22.557323301,
+        "Distance2": 22.557323301
+    },
+    {
+        "DisplacementMagnitude1": 0.0158243318,
+        "DisplacementMagnitude2": 0.0195418213,
+        "Distance1": 22.6940343513,
+        "Distance2": 22.6940343513
+    },
+    {
+        "DisplacementMagnitude1": 0.0158208578,
+        "DisplacementMagnitude2": 0.0195451953,
+        "Distance1": 22.8307454016,
+        "Distance2": 22.8307454016
+    },
+    {
+        "DisplacementMagnitude1": 0.0158173838,
+        "DisplacementMagnitude2": 0.0195485692,
+        "Distance1": 22.9674564519,
+        "Distance2": 22.9674564519
+    },
+    {
+        "DisplacementMagnitude1": 0.0158139098,
+        "DisplacementMagnitude2": 0.0195519432,
+        "Distance1": 23.1041675023,
+        "Distance2": 23.1041675023
+    },
+    {
+        "DisplacementMagnitude1": 0.0158104358,
+        "DisplacementMagnitude2": 0.0195557173,
+        "Distance1": 23.2408785526,
+        "Distance2": 23.2408785526
+    },
+    {
+        "DisplacementMagnitude1": 0.0158069618,
+        "DisplacementMagnitude2": 0.0195590913,
+        "Distance1": 23.3775896029,
+        "Distance2": 23.3775896029
+    },
+    {
+        "DisplacementMagnitude1": 0.0158034877,
+        "DisplacementMagnitude2": 0.0195624652,
+        "Distance1": 23.5143006532,
+        "Distance2": 23.5143006532
+    },
+    {
+        "DisplacementMagnitude1": 0.0158000137,
+        "DisplacementMagnitude2": 0.0195658392,
+        "Distance1": 23.6510117035,
+        "Distance2": 23.6510117035
+    },
+    {
+        "DisplacementMagnitude1": 0.0157965397,
+        "DisplacementMagnitude2": 0.0195692131,
+        "Distance1": 23.7877227538,
+        "Distance2": 23.7877227538
+    },
+    {
+        "DisplacementMagnitude1": 0.0157930657,
+        "DisplacementMagnitude2": 0.0195725871,
+        "Distance1": 23.9244338041,
+        "Distance2": 23.9244338041
+    },
+    {
+        "DisplacementMagnitude1": 0.0157895917,
+        "DisplacementMagnitude2": 0.019575961,
+        "Distance1": 24.0611448544,
+        "Distance2": 24.0611448544
+    },
+    {
+        "DisplacementMagnitude1": 0.0157346694,
+        "DisplacementMagnitude2": 0.0195355206,
+        "Distance1": 24.1978559047,
+        "Distance2": 24.1978559047
+    },
+    {
+        "DisplacementMagnitude1": 0.0156583103,
+        "DisplacementMagnitude2": 0.0194774848,
+        "Distance1": 24.334566955,
+        "Distance2": 24.334566955
+    },
+    {
+        "DisplacementMagnitude1": 0.0155819512,
+        "DisplacementMagnitude2": 0.0194194489,
+        "Distance1": 24.4712780053,
+        "Distance2": 24.4712780053
+    },
+    {
+        "DisplacementMagnitude1": 0.0155055921,
+        "DisplacementMagnitude2": 0.019361413,
+        "Distance1": 24.6079890557,
+        "Distance2": 24.6079890557
+    },
+    {
+        "DisplacementMagnitude1": 0.0154292331,
+        "DisplacementMagnitude2": 0.0193033772,
+        "Distance1": 24.744700106,
+        "Distance2": 24.744700106
+    },
+    {
+        "DisplacementMagnitude1": 0.015352874,
+        "DisplacementMagnitude2": 0.0192453413,
+        "Distance1": 24.8814111563,
+        "Distance2": 24.8814111563
+    },
+    {
+        "DisplacementMagnitude1": 0.0152765149,
+        "DisplacementMagnitude2": 0.0191873055,
+        "Distance1": 25.0181222066,
+        "Distance2": 25.0181222066
+    },
+    {
+        "DisplacementMagnitude1": 0.0152001558,
+        "DisplacementMagnitude2": 0.0191297448,
+        "Distance1": 25.1548332569,
+        "Distance2": 25.1548332569
+    },
+    {
+        "DisplacementMagnitude1": 0.0151237967,
+        "DisplacementMagnitude2": 0.0190717089,
+        "Distance1": 25.2915443072,
+        "Distance2": 25.2915443072
+    },
+    {
+        "DisplacementMagnitude1": 0.0150474377,
+        "DisplacementMagnitude2": 0.0190136731,
+        "Distance1": 25.4282553575,
+        "Distance2": 25.4282553575
+    },
+    {
+        "DisplacementMagnitude1": 0.0149710786,
+        "DisplacementMagnitude2": 0.0189556372,
+        "Distance1": 25.5649664078,
+        "Distance2": 25.5649664078
+    },
+    {
+        "DisplacementMagnitude1": 0.0148947195,
+        "DisplacementMagnitude2": 0.0188976013,
+        "Distance1": 25.7016774581,
+        "Distance2": 25.7016774581
+    },
+    {
+        "DisplacementMagnitude1": 0.0148183604,
+        "DisplacementMagnitude2": 0.0188395655,
+        "Distance1": 25.8383885084,
+        "Distance2": 25.8383885084
+    },
+    {
+        "DisplacementMagnitude1": 0.0147420014,
+        "DisplacementMagnitude2": 0.0187815296,
+        "Distance1": 25.9750995587,
+        "Distance2": 25.9750995587
+    },
+    {
+        "DisplacementMagnitude1": 0.0146605557,
+        "DisplacementMagnitude2": 0.018718054,
+        "Distance1": 26.1118106091,
+        "Distance2": 26.1118106091
+    },
+    {
+        "DisplacementMagnitude1": 0.0146814323,
+        "DisplacementMagnitude2": 0.0187053471,
+        "Distance1": 26.2485216594,
+        "Distance2": 26.2485216594
+    },
+    {
+        "DisplacementMagnitude1": 0.0146958869,
+        "DisplacementMagnitude2": 0.0186870495,
+        "Distance1": 26.3852327097,
+        "Distance2": 26.3852327097
+    },
+    {
+        "DisplacementMagnitude1": 0.0147103414,
+        "DisplacementMagnitude2": 0.0186687518,
+        "Distance1": 26.52194376,
+        "Distance2": 26.52194376
+    },
+    {
+        "DisplacementMagnitude1": 0.014724796,
+        "DisplacementMagnitude2": 0.0186504541,
+        "Distance1": 26.6586548103,
+        "Distance2": 26.6586548103
+    },
+    {
+        "DisplacementMagnitude1": 0.0147392505,
+        "DisplacementMagnitude2": 0.0186321565,
+        "Distance1": 26.7953658606,
+        "Distance2": 26.7953658606
+    },
+    {
+        "DisplacementMagnitude1": 0.0147537051,
+        "DisplacementMagnitude2": 0.0186138588,
+        "Distance1": 26.9320769109,
+        "Distance2": 26.9320769109
+    },
+    {
+        "DisplacementMagnitude1": 0.0147681596,
+        "DisplacementMagnitude2": 0.0185955611,
+        "Distance1": 27.0687879612,
+        "Distance2": 27.0687879612
+    },
+    {
+        "DisplacementMagnitude1": 0.0147826142,
+        "DisplacementMagnitude2": 0.0185776911,
+        "Distance1": 27.2054990115,
+        "Distance2": 27.2054990115
+    },
+    {
+        "DisplacementMagnitude1": 0.0147970687,
+        "DisplacementMagnitude2": 0.0185593934,
+        "Distance1": 27.3422100618,
+        "Distance2": 27.3422100618
+    },
+    {
+        "DisplacementMagnitude1": 0.0148115233,
+        "DisplacementMagnitude2": 0.0185410958,
+        "Distance1": 27.4789211121,
+        "Distance2": 27.4789211121
+    },
+    {
+        "DisplacementMagnitude1": 0.0148259778,
+        "DisplacementMagnitude2": 0.0185227981,
+        "Distance1": 27.6156321625,
+        "Distance2": 27.6156321625
+    },
+    {
+        "DisplacementMagnitude1": 0.0148404324,
+        "DisplacementMagnitude2": 0.0185045004,
+        "Distance1": 27.7523432128,
+        "Distance2": 27.7523432128
+    },
+    {
+        "DisplacementMagnitude1": 0.0148548869,
+        "DisplacementMagnitude2": 0.0184862028,
+        "Distance1": 27.8890542631,
+        "Distance2": 27.8890542631
+    },
+    {
+        "DisplacementMagnitude1": 0.0148693415,
+        "DisplacementMagnitude2": 0.0184679051,
+        "Distance1": 28.0257653134,
+        "Distance2": 28.0257653134
+    },
+    {
+        "DisplacementMagnitude1": 0.0147373961,
+        "DisplacementMagnitude2": 0.0182786824,
+        "Distance1": 28.1624763637,
+        "Distance2": 28.1624763637
+    },
+    {
+        "DisplacementMagnitude1": 0.0142993416,
+        "DisplacementMagnitude2": 0.0177326901,
+        "Distance1": 28.299187414,
+        "Distance2": 28.299187414
+    },
+    {
+        "DisplacementMagnitude1": 0.0138612872,
+        "DisplacementMagnitude2": 0.0171866977,
+        "Distance1": 28.4358984643,
+        "Distance2": 28.4358984643
+    },
+    {
+        "DisplacementMagnitude1": 0.0134232327,
+        "DisplacementMagnitude2": 0.0166407053,
+        "Distance1": 28.5726095146,
+        "Distance2": 28.5726095146
+    },
+    {
+        "DisplacementMagnitude1": 0.0129851783,
+        "DisplacementMagnitude2": 0.0160947129,
+        "Distance1": 28.7093205649,
+        "Distance2": 28.7093205649
+    },
+    {
+        "DisplacementMagnitude1": 0.0125471239,
+        "DisplacementMagnitude2": 0.0155487205,
+        "Distance1": 28.8460316152,
+        "Distance2": 28.8460316152
+    },
+    {
+        "DisplacementMagnitude1": 0.0121090694,
+        "DisplacementMagnitude2": 0.0150027281,
+        "Distance1": 28.9827426655,
+        "Distance2": 28.9827426655
+    },
+    {
+        "DisplacementMagnitude1": 0.011671015,
+        "DisplacementMagnitude2": 0.0144567357,
+        "Distance1": 29.1194537159,
+        "Distance2": 29.1194537159
+    },
+    {
+        "DisplacementMagnitude1": 0.0112329605,
+        "DisplacementMagnitude2": 0.01391102,
+        "Distance1": 29.2561647662,
+        "Distance2": 29.2561647662
+    },
+    {
+        "DisplacementMagnitude1": 0.0107949061,
+        "DisplacementMagnitude2": 0.0133650276,
+        "Distance1": 29.3928758165,
+        "Distance2": 29.3928758165
+    },
+    {
+        "DisplacementMagnitude1": 0.0103568517,
+        "DisplacementMagnitude2": 0.0128190353,
+        "Distance1": 29.5295868668,
+        "Distance2": 29.5295868668
+    },
+    {
+        "DisplacementMagnitude1": 0.0099187972,
+        "DisplacementMagnitude2": 0.0122730429,
+        "Distance1": 29.6662979171,
+        "Distance2": 29.6662979171
+    },
+    {
+        "DisplacementMagnitude1": 0.0094807428,
+        "DisplacementMagnitude2": 0.0117270505,
+        "Distance1": 29.8030089674,
+        "Distance2": 29.8030089674
+    },
+    {
+        "DisplacementMagnitude1": 0.0090426883,
+        "DisplacementMagnitude2": 0.0111810581,
+        "Distance1": 29.9397200177,
+        "Distance2": 29.9397200177
+    },
+    {
+        "DisplacementMagnitude1": 0.0086046339,
+        "DisplacementMagnitude2": 0.0106350657,
+        "Distance1": 30.076431068,
+        "Distance2": 30.076431068
+    },
+    {
+        "DisplacementMagnitude1": 0.0088100663,
+        "DisplacementMagnitude2": 0.0108432493,
+        "Distance1": 30.2131421183,
+        "Distance2": 30.2131421183
+    },
+    {
+        "DisplacementMagnitude1": 0.0093896189,
+        "DisplacementMagnitude2": 0.0114902949,
+        "Distance1": 30.3498531686,
+        "Distance2": 30.3498531686
+    },
+    {
+        "DisplacementMagnitude1": 0.0099691716,
+        "DisplacementMagnitude2": 0.0121373405,
+        "Distance1": 30.4865642189,
+        "Distance2": 30.4865642189
+    },
+    {
+        "DisplacementMagnitude1": 0.0105487242,
+        "DisplacementMagnitude2": 0.012784386,
+        "Distance1": 30.6232752693,
+        "Distance2": 30.6232752693
+    },
+    {
+        "DisplacementMagnitude1": 0.0111282769,
+        "DisplacementMagnitude2": 0.0134314316,
+        "Distance1": 30.7599863196,
+        "Distance2": 30.7599863196
+    },
+    {
+        "DisplacementMagnitude1": 0.0117078296,
+        "DisplacementMagnitude2": 0.0140784772,
+        "Distance1": 30.8966973699,
+        "Distance2": 30.8966973699
+    },
+    {
+        "DisplacementMagnitude1": 0.0122873822,
+        "DisplacementMagnitude2": 0.0147255228,
+        "Distance1": 31.0334084202,
+        "Distance2": 31.0334084202
+    },
+    {
+        "DisplacementMagnitude1": 0.0128669349,
+        "DisplacementMagnitude2": 0.0153726406,
+        "Distance1": 31.1701194705,
+        "Distance2": 31.1701194705
+    },
+    {
+        "DisplacementMagnitude1": 0.0134464875,
+        "DisplacementMagnitude2": 0.0160196862,
+        "Distance1": 31.3068305208,
+        "Distance2": 31.3068305208
+    },
+    {
+        "DisplacementMagnitude1": 0.0140260402,
+        "DisplacementMagnitude2": 0.0166667318,
+        "Distance1": 31.4435415711,
+        "Distance2": 31.4435415711
+    },
+    {
+        "DisplacementMagnitude1": 0.0146055928,
+        "DisplacementMagnitude2": 0.0173137773,
+        "Distance1": 31.5802526214,
+        "Distance2": 31.5802526214
+    },
+    {
+        "DisplacementMagnitude1": 0.0151851455,
+        "DisplacementMagnitude2": 0.0179608229,
+        "Distance1": 31.7169636717,
+        "Distance2": 31.7169636717
+    },
+    {
+        "DisplacementMagnitude1": 0.0157646981,
+        "DisplacementMagnitude2": 0.0186078685,
+        "Distance1": 31.853674722,
+        "Distance2": 31.853674722
+    },
+    {
+        "DisplacementMagnitude1": 0.0163442508,
+        "DisplacementMagnitude2": 0.0192549141,
+        "Distance1": 31.9903857724,
+        "Distance2": 31.9903857724
+    },
+    {
+        "DisplacementMagnitude1": 0.0169266244,
+        "DisplacementMagnitude2": 0.0199042535,
+        "Distance1": 32.1270968227,
+        "Distance2": 32.1270968227
+    },
+    {
+        "DisplacementMagnitude1": 0.0168974648,
+        "DisplacementMagnitude2": 0.0199519394,
+        "Distance1": 32.263807873,
+        "Distance2": 32.263807873
+    },
+    {
+        "DisplacementMagnitude1": 0.0168332581,
+        "DisplacementMagnitude2": 0.0199648926,
+        "Distance1": 32.4005189233,
+        "Distance2": 32.4005189233
+    },
+    {
+        "DisplacementMagnitude1": 0.0167690513,
+        "DisplacementMagnitude2": 0.0199778459,
+        "Distance1": 32.5372299736,
+        "Distance2": 32.5372299736
+    },
+    {
+        "DisplacementMagnitude1": 0.0167048445,
+        "DisplacementMagnitude2": 0.0199907992,
+        "Distance1": 32.6739410239,
+        "Distance2": 32.6739410239
+    },
+    {
+        "DisplacementMagnitude1": 0.0166406377,
+        "DisplacementMagnitude2": 0.0200037525,
+        "Distance1": 32.8106520742,
+        "Distance2": 32.8106520742
+    },
+    {
+        "DisplacementMagnitude1": 0.0165764309,
+        "DisplacementMagnitude2": 0.0200167058,
+        "Distance1": 32.9473631245,
+        "Distance2": 32.9473631245
+    },
+    {
+        "DisplacementMagnitude1": 0.0165122241,
+        "DisplacementMagnitude2": 0.020029659,
+        "Distance1": 33.0840741748,
+        "Distance2": 33.0840741748
+    },
+    {
+        "DisplacementMagnitude1": 0.0164480173,
+        "DisplacementMagnitude2": 0.0200429773,
+        "Distance1": 33.2207852251,
+        "Distance2": 33.2207852251
+    },
+    {
+        "DisplacementMagnitude1": 0.0163838105,
+        "DisplacementMagnitude2": 0.0200559306,
+        "Distance1": 33.3574962754,
+        "Distance2": 33.3574962754
+    },
+    {
+        "DisplacementMagnitude1": 0.0163196038,
+        "DisplacementMagnitude2": 0.0200688839,
+        "Distance1": 33.4942073258,
+        "Distance2": 33.4942073258
+    },
+    {
+        "DisplacementMagnitude1": 0.016255397,
+        "DisplacementMagnitude2": 0.0200818372,
+        "Distance1": 33.6309183761,
+        "Distance2": 33.6309183761
+    },
+    {
+        "DisplacementMagnitude1": 0.0161911902,
+        "DisplacementMagnitude2": 0.0200947904,
+        "Distance1": 33.7676294264,
+        "Distance2": 33.7676294264
+    },
+    {
+        "DisplacementMagnitude1": 0.0161269834,
+        "DisplacementMagnitude2": 0.0201077437,
+        "Distance1": 33.9043404767,
+        "Distance2": 33.9043404767
+    },
+    {
+        "DisplacementMagnitude1": 0.0160627766,
+        "DisplacementMagnitude2": 0.020120697,
+        "Distance1": 34.041051527,
+        "Distance2": 34.041051527
+    },
+    {
+        "DisplacementMagnitude1": 0.0160046984,
+        "DisplacementMagnitude2": 0.0201206092,
+        "Distance1": 34.1777625773,
+        "Distance2": 34.1777625773
+    },
+    {
+        "DisplacementMagnitude1": 0.0159650058,
+        "DisplacementMagnitude2": 0.0200831944,
+        "Distance1": 34.3144736276,
+        "Distance2": 34.3144736276
+    },
+    {
+        "DisplacementMagnitude1": 0.0159253132,
+        "DisplacementMagnitude2": 0.0200457795,
+        "Distance1": 34.4511846779,
+        "Distance2": 34.4511846779
+    },
+    {
+        "DisplacementMagnitude1": 0.0158856207,
+        "DisplacementMagnitude2": 0.0200083647,
+        "Distance1": 34.5878957282,
+        "Distance2": 34.5878957282
+    },
+    {
+        "DisplacementMagnitude1": 0.0158459281,
+        "DisplacementMagnitude2": 0.0199709498,
+        "Distance1": 34.7246067785,
+        "Distance2": 34.7246067785
+    },
+    {
+        "DisplacementMagnitude1": 0.0158062355,
+        "DisplacementMagnitude2": 0.019933535,
+        "Distance1": 34.8613178288,
+        "Distance2": 34.8613178288
+    },
+    {
+        "DisplacementMagnitude1": 0.015766543,
+        "DisplacementMagnitude2": 0.0198961202,
+        "Distance1": 34.9980288792,
+        "Distance2": 34.9980288792
+    },
+    {
+        "DisplacementMagnitude1": 0.0157268504,
+        "DisplacementMagnitude2": 0.0198587053,
+        "Distance1": 35.1347399295,
+        "Distance2": 35.1347399295
+    },
+    {
+        "DisplacementMagnitude1": 0.0156871578,
+        "DisplacementMagnitude2": 0.0198217468,
+        "Distance1": 35.2714509798,
+        "Distance2": 35.2714509798
+    },
+    {
+        "DisplacementMagnitude1": 0.0156474652,
+        "DisplacementMagnitude2": 0.019784332,
+        "Distance1": 35.4081620301,
+        "Distance2": 35.4081620301
+    },
+    {
+        "DisplacementMagnitude1": 0.0156077727,
+        "DisplacementMagnitude2": 0.0197469171,
+        "Distance1": 35.5448730804,
+        "Distance2": 35.5448730804
+    },
+    {
+        "DisplacementMagnitude1": 0.0155680801,
+        "DisplacementMagnitude2": 0.0197095023,
+        "Distance1": 35.6815841307,
+        "Distance2": 35.6815841307
+    },
+    {
+        "DisplacementMagnitude1": 0.0155283875,
+        "DisplacementMagnitude2": 0.0196720874,
+        "Distance1": 35.818295181,
+        "Distance2": 35.818295181
+    },
+    {
+        "DisplacementMagnitude1": 0.015488695,
+        "DisplacementMagnitude2": 0.0196346726,
+        "Distance1": 35.9550062313,
+        "Distance2": 35.9550062313
+    },
+    {
+        "DisplacementMagnitude1": 0.0154490024,
+        "DisplacementMagnitude2": 0.0195972577,
+        "Distance1": 36.0917172816,
+        "Distance2": 36.0917172816
+    },
+    {
+        "DisplacementMagnitude1": 0.0154341002,
+        "DisplacementMagnitude2": 0.0195558287,
+        "Distance1": 36.2284283319,
+        "Distance2": 36.2284283319
+    },
+    {
+        "DisplacementMagnitude1": 0.0154387694,
+        "DisplacementMagnitude2": 0.0195119849,
+        "Distance1": 36.3651393822,
+        "Distance2": 36.3651393822
+    },
+    {
+        "DisplacementMagnitude1": 0.0154434386,
+        "DisplacementMagnitude2": 0.019468141,
+        "Distance1": 36.5018504326,
+        "Distance2": 36.5018504326
+    },
+    {
+        "DisplacementMagnitude1": 0.0154481078,
+        "DisplacementMagnitude2": 0.0194242971,
+        "Distance1": 36.6385614829,
+        "Distance2": 36.6385614829
+    },
+    {
+        "DisplacementMagnitude1": 0.015452777,
+        "DisplacementMagnitude2": 0.0193804532,
+        "Distance1": 36.7752725332,
+        "Distance2": 36.7752725332
+    },
+    {
+        "DisplacementMagnitude1": 0.0154574462,
+        "DisplacementMagnitude2": 0.0193366094,
+        "Distance1": 36.9119835835,
+        "Distance2": 36.9119835835
+    },
+    {
+        "DisplacementMagnitude1": 0.0154621154,
+        "DisplacementMagnitude2": 0.0192927655,
+        "Distance1": 37.0486946338,
+        "Distance2": 37.0486946338
+    },
+    {
+        "DisplacementMagnitude1": 0.0154667846,
+        "DisplacementMagnitude2": 0.019249344,
+        "Distance1": 37.1854056841,
+        "Distance2": 37.1854056841
+    },
+    {
+        "DisplacementMagnitude1": 0.0154714538,
+        "DisplacementMagnitude2": 0.0192055001,
+        "Distance1": 37.3221167344,
+        "Distance2": 37.3221167344
+    },
+    {
+        "DisplacementMagnitude1": 0.015476123,
+        "DisplacementMagnitude2": 0.0191616562,
+        "Distance1": 37.4588277847,
+        "Distance2": 37.4588277847
+    },
+    {
+        "DisplacementMagnitude1": 0.0154807922,
+        "DisplacementMagnitude2": 0.0191178124,
+        "Distance1": 37.595538835,
+        "Distance2": 37.595538835
+    },
+    {
+        "DisplacementMagnitude1": 0.0154854614,
+        "DisplacementMagnitude2": 0.0190739685,
+        "Distance1": 37.7322498853,
+        "Distance2": 37.7322498853
+    },
+    {
+        "DisplacementMagnitude1": 0.0154901306,
+        "DisplacementMagnitude2": 0.0190301246,
+        "Distance1": 37.8689609356,
+        "Distance2": 37.8689609356
+    },
+    {
+        "DisplacementMagnitude1": 0.0154947998,
+        "DisplacementMagnitude2": 0.0189862807,
+        "Distance1": 38.005671986,
+        "Distance2": 38.005671986
+    },
+    {
+        "DisplacementMagnitude1": 0.0154349461,
+        "DisplacementMagnitude2": 0.0188586174,
+        "Distance1": 38.1423830363,
+        "Distance2": 38.1423830363
+    },
+    {
+        "DisplacementMagnitude1": 0.0151037428,
+        "DisplacementMagnitude2": 0.0184552388,
+        "Distance1": 38.2790940866,
+        "Distance2": 38.2790940866
+    },
+    {
+        "DisplacementMagnitude1": 0.0146469394,
+        "DisplacementMagnitude2": 0.0179006354,
+        "Distance1": 38.4158051369,
+        "Distance2": 38.4158051369
+    },
+    {
+        "DisplacementMagnitude1": 0.0141901359,
+        "DisplacementMagnitude2": 0.017346032,
+        "Distance1": 38.5525161872,
+        "Distance2": 38.5525161872
+    },
+    {
+        "DisplacementMagnitude1": 0.0137333324,
+        "DisplacementMagnitude2": 0.0167914287,
+        "Distance1": 38.6892272375,
+        "Distance2": 38.6892272375
+    },
+    {
+        "DisplacementMagnitude1": 0.013276529,
+        "DisplacementMagnitude2": 0.0162368253,
+        "Distance1": 38.8259382878,
+        "Distance2": 38.8259382878
+    },
+    {
+        "DisplacementMagnitude1": 0.0128197255,
+        "DisplacementMagnitude2": 0.0156822219,
+        "Distance1": 38.9626493381,
+        "Distance2": 38.9626493381
+    },
+    {
+        "DisplacementMagnitude1": 0.0123629221,
+        "DisplacementMagnitude2": 0.0151276185,
+        "Distance1": 39.0993603884,
+        "Distance2": 39.0993603884
+    },
+    {
+        "DisplacementMagnitude1": 0.0119061186,
+        "DisplacementMagnitude2": 0.0145732843,
+        "Distance1": 39.2360714387,
+        "Distance2": 39.2360714387
+    },
+    {
+        "DisplacementMagnitude1": 0.0114493152,
+        "DisplacementMagnitude2": 0.0140186809,
+        "Distance1": 39.372782489,
+        "Distance2": 39.372782489
+    },
+    {
+        "DisplacementMagnitude1": 0.0109925117,
+        "DisplacementMagnitude2": 0.0134640776,
+        "Distance1": 39.5094935394,
+        "Distance2": 39.5094935394
+    },
+    {
+        "DisplacementMagnitude1": 0.0105357082,
+        "DisplacementMagnitude2": 0.0129094742,
+        "Distance1": 39.6462045897,
+        "Distance2": 39.6462045897
+    },
+    {
+        "DisplacementMagnitude1": 0.0100789048,
+        "DisplacementMagnitude2": 0.0123548708,
+        "Distance1": 39.78291564,
+        "Distance2": 39.78291564
+    },
+    {
+        "DisplacementMagnitude1": 0.0096221013,
+        "DisplacementMagnitude2": 0.0118002674,
+        "Distance1": 39.9196266903,
+        "Distance2": 39.9196266903
+    },
+    {
+        "DisplacementMagnitude1": 0.0091652979,
+        "DisplacementMagnitude2": 0.011245664,
+        "Distance1": 40.0563377406,
+        "Distance2": 40.0563377406
+    },
+    {
+        "DisplacementMagnitude1": 0.0088901237,
+        "DisplacementMagnitude2": 0.0109099186,
+        "Distance1": 40.1930487909,
+        "Distance2": 40.1930487909
+    },
+    {
+        "DisplacementMagnitude1": 0.0094625527,
+        "DisplacementMagnitude2": 0.0115970642,
+        "Distance1": 40.3297598412,
+        "Distance2": 40.3297598412
+    },
+    {
+        "DisplacementMagnitude1": 0.0100349818,
+        "DisplacementMagnitude2": 0.0122842097,
+        "Distance1": 40.4664708915,
+        "Distance2": 40.4664708915
+    },
+    {
+        "DisplacementMagnitude1": 0.0106074108,
+        "DisplacementMagnitude2": 0.0129713553,
+        "Distance1": 40.6031819418,
+        "Distance2": 40.6031819418
+    },
+    {
+        "DisplacementMagnitude1": 0.0111798399,
+        "DisplacementMagnitude2": 0.0136585009,
+        "Distance1": 40.7398929921,
+        "Distance2": 40.7398929921
+    },
+    {
+        "DisplacementMagnitude1": 0.0117522689,
+        "DisplacementMagnitude2": 0.0143456465,
+        "Distance1": 40.8766040424,
+        "Distance2": 40.8766040424
+    },
+    {
+        "DisplacementMagnitude1": 0.012324698,
+        "DisplacementMagnitude2": 0.015032792,
+        "Distance1": 41.0133150928,
+        "Distance2": 41.0133150928
+    },
+    {
+        "DisplacementMagnitude1": 0.012897127,
+        "DisplacementMagnitude2": 0.0157199376,
+        "Distance1": 41.1500261431,
+        "Distance2": 41.1500261431
+    },
+    {
+        "DisplacementMagnitude1": 0.0134695561,
+        "DisplacementMagnitude2": 0.0164071776,
+        "Distance1": 41.2867371934,
+        "Distance2": 41.2867371934
+    },
+    {
+        "DisplacementMagnitude1": 0.0140419851,
+        "DisplacementMagnitude2": 0.0170943231,
+        "Distance1": 41.4234482437,
+        "Distance2": 41.4234482437
+    },
+    {
+        "DisplacementMagnitude1": 0.0146144142,
+        "DisplacementMagnitude2": 0.0177814687,
+        "Distance1": 41.560159294,
+        "Distance2": 41.560159294
+    },
+    {
+        "DisplacementMagnitude1": 0.0151868432,
+        "DisplacementMagnitude2": 0.0184686143,
+        "Distance1": 41.6968703443,
+        "Distance2": 41.6968703443
+    },
+    {
+        "DisplacementMagnitude1": 0.0157592723,
+        "DisplacementMagnitude2": 0.0191557599,
+        "Distance1": 41.8335813946,
+        "Distance2": 41.8335813946
+    },
+    {
+        "DisplacementMagnitude1": 0.0163317014,
+        "DisplacementMagnitude2": 0.0198429054,
+        "Distance1": 41.9702924449,
+        "Distance2": 41.9702924449
+    },
+    {
+        "DisplacementMagnitude1": 0.0169041304,
+        "DisplacementMagnitude2": 0.020530051,
+        "Distance1": 42.1070034952,
+        "Distance2": 42.1070034952
+    },
+    {
+        "DisplacementMagnitude1": 0.0171939486,
+        "DisplacementMagnitude2": 0.0208901028,
+        "Distance1": 42.2437145455,
+        "Distance2": 42.2437145455
+    },
+    {
+        "DisplacementMagnitude1": 0.0171840281,
+        "DisplacementMagnitude2": 0.020903937,
+        "Distance1": 42.3804255958,
+        "Distance2": 42.3804255958
+    },
+    {
+        "DisplacementMagnitude1": 0.0171741075,
+        "DisplacementMagnitude2": 0.0209177712,
+        "Distance1": 42.5171366462,
+        "Distance2": 42.5171366462
+    },
+    {
+        "DisplacementMagnitude1": 0.017164187,
+        "DisplacementMagnitude2": 0.0209316053,
+        "Distance1": 42.6538476965,
+        "Distance2": 42.6538476965
+    },
+    {
+        "DisplacementMagnitude1": 0.0171542664,
+        "DisplacementMagnitude2": 0.0209454395,
+        "Distance1": 42.7905587468,
+        "Distance2": 42.7905587468
+    },
+    {
+        "DisplacementMagnitude1": 0.0171443459,
+        "DisplacementMagnitude2": 0.0209592737,
+        "Distance1": 42.9272697971,
+        "Distance2": 42.9272697971
+    },
+    {
+        "DisplacementMagnitude1": 0.0171344253,
+        "DisplacementMagnitude2": 0.0209731079,
+        "Distance1": 43.0639808474,
+        "Distance2": 43.0639808474
+    },
+    {
+        "DisplacementMagnitude1": 0.0171245048,
+        "DisplacementMagnitude2": 0.0209869421,
+        "Distance1": 43.2006918977,
+        "Distance2": 43.2006918977
+    },
+    {
+        "DisplacementMagnitude1": 0.0171145842,
+        "DisplacementMagnitude2": 0.0210012136,
+        "Distance1": 43.337402948,
+        "Distance2": 43.337402948
+    },
+    {
+        "DisplacementMagnitude1": 0.0171046637,
+        "DisplacementMagnitude2": 0.0210150478,
+        "Distance1": 43.4741139983,
+        "Distance2": 43.4741139983
+    },
+    {
+        "DisplacementMagnitude1": 0.0170947432,
+        "DisplacementMagnitude2": 0.0210288819,
+        "Distance1": 43.6108250486,
+        "Distance2": 43.6108250486
+    },
+    {
+        "DisplacementMagnitude1": 0.0170848226,
+        "DisplacementMagnitude2": 0.0210427161,
+        "Distance1": 43.7475360989,
+        "Distance2": 43.7475360989
+    },
+    {
+        "DisplacementMagnitude1": 0.0170749021,
+        "DisplacementMagnitude2": 0.0210565503,
+        "Distance1": 43.8842471493,
+        "Distance2": 43.8842471493
+    },
+    {
+        "DisplacementMagnitude1": 0.0170649815,
+        "DisplacementMagnitude2": 0.0210703845,
+        "Distance1": 44.0209581996,
+        "Distance2": 44.0209581996
+    },
+    {
+        "DisplacementMagnitude1": 0.017055061,
+        "DisplacementMagnitude2": 0.0210842187,
+        "Distance1": 44.1576692499,
+        "Distance2": 44.1576692499
+    },
+    {
+        "DisplacementMagnitude1": 0.0169947519,
+        "DisplacementMagnitude2": 0.0210221579,
+        "Distance1": 44.2943803002,
+        "Distance2": 44.2943803002
+    },
+    {
+        "DisplacementMagnitude1": 0.016921379,
+        "DisplacementMagnitude2": 0.0209410703,
+        "Distance1": 44.4310913505,
+        "Distance2": 44.4310913505
+    },
+    {
+        "DisplacementMagnitude1": 0.0168480062,
+        "DisplacementMagnitude2": 0.0208599827,
+        "Distance1": 44.5678024008,
+        "Distance2": 44.5678024008
+    },
+    {
+        "DisplacementMagnitude1": 0.0167746334,
+        "DisplacementMagnitude2": 0.0207788952,
+        "Distance1": 44.7045134511,
+        "Distance2": 44.7045134511
+    },
+    {
+        "DisplacementMagnitude1": 0.0167012606,
+        "DisplacementMagnitude2": 0.0206978076,
+        "Distance1": 44.8412245014,
+        "Distance2": 44.8412245014
+    },
+    {
+        "DisplacementMagnitude1": 0.0166278878,
+        "DisplacementMagnitude2": 0.02061672,
+        "Distance1": 44.9779355517,
+        "Distance2": 44.9779355517
+    },
+    {
+        "DisplacementMagnitude1": 0.016554515,
+        "DisplacementMagnitude2": 0.0205356324,
+        "Distance1": 45.114646602,
+        "Distance2": 45.114646602
+    },
+    {
+        "DisplacementMagnitude1": 0.0164811422,
+        "DisplacementMagnitude2": 0.0204550746,
+        "Distance1": 45.2513576523,
+        "Distance2": 45.2513576523
+    },
+    {
+        "DisplacementMagnitude1": 0.0164077694,
+        "DisplacementMagnitude2": 0.020373987,
+        "Distance1": 45.3880687027,
+        "Distance2": 45.3880687027
+    },
+    {
+        "DisplacementMagnitude1": 0.0163343966,
+        "DisplacementMagnitude2": 0.0202928994,
+        "Distance1": 45.524779753,
+        "Distance2": 45.524779753
+    },
+    {
+        "DisplacementMagnitude1": 0.0162610238,
+        "DisplacementMagnitude2": 0.0202118118,
+        "Distance1": 45.6614908033,
+        "Distance2": 45.6614908033
+    },
+    {
+        "DisplacementMagnitude1": 0.0161876509,
+        "DisplacementMagnitude2": 0.0201307242,
+        "Distance1": 45.7982018536,
+        "Distance2": 45.7982018536
+    },
+    {
+        "DisplacementMagnitude1": 0.0161142781,
+        "DisplacementMagnitude2": 0.0200496367,
+        "Distance1": 45.9349129039,
+        "Distance2": 45.9349129039
+    },
+    {
+        "DisplacementMagnitude1": 0.0160409053,
+        "DisplacementMagnitude2": 0.0199685491,
+        "Distance1": 46.0716239542,
+        "Distance2": 46.0716239542
+    },
+    {
+        "DisplacementMagnitude1": 0.01592022,
+        "DisplacementMagnitude2": 0.0198236721,
+        "Distance1": 46.2083350045,
+        "Distance2": 46.2083350045
+    },
+    {
+        "DisplacementMagnitude1": 0.0159063144,
+        "DisplacementMagnitude2": 0.0197335642,
+        "Distance1": 46.3450460548,
+        "Distance2": 46.3450460548
+    },
+    {
+        "DisplacementMagnitude1": 0.0158439619,
+        "DisplacementMagnitude2": 0.0195868696,
+        "Distance1": 46.4817571051,
+        "Distance2": 46.4817571051
+    },
+    {
+        "DisplacementMagnitude1": 0.0157816094,
+        "DisplacementMagnitude2": 0.019440175,
+        "Distance1": 46.6184681554,
+        "Distance2": 46.6184681554
+    },
+    {
+        "DisplacementMagnitude1": 0.0157192569,
+        "DisplacementMagnitude2": 0.0192934804,
+        "Distance1": 46.7551792057,
+        "Distance2": 46.7551792057
+    },
+    {
+        "DisplacementMagnitude1": 0.0156569044,
+        "DisplacementMagnitude2": 0.0191467858,
+        "Distance1": 46.8918902561,
+        "Distance2": 46.8918902561
+    },
+    {
+        "DisplacementMagnitude1": 0.0155945519,
+        "DisplacementMagnitude2": 0.0190000912,
+        "Distance1": 47.0286013064,
+        "Distance2": 47.0286013064
+    },
+    {
+        "DisplacementMagnitude1": 0.0155321994,
+        "DisplacementMagnitude2": 0.0188533966,
+        "Distance1": 47.1653123567,
+        "Distance2": 47.1653123567
+    },
+    {
+        "DisplacementMagnitude1": 0.0154698468,
+        "DisplacementMagnitude2": 0.0187071607,
+        "Distance1": 47.302023407,
+        "Distance2": 47.302023407
+    },
+    {
+        "DisplacementMagnitude1": 0.0154074943,
+        "DisplacementMagnitude2": 0.0185604661,
+        "Distance1": 47.4387344573,
+        "Distance2": 47.4387344573
+    },
+    {
+        "DisplacementMagnitude1": 0.0153451418,
+        "DisplacementMagnitude2": 0.0184137715,
+        "Distance1": 47.5754455076,
+        "Distance2": 47.5754455076
+    },
+    {
+        "DisplacementMagnitude1": 0.0152827893,
+        "DisplacementMagnitude2": 0.0182670769,
+        "Distance1": 47.7121565579,
+        "Distance2": 47.7121565579
+    },
+    {
+        "DisplacementMagnitude1": 0.0152204368,
+        "DisplacementMagnitude2": 0.0181203823,
+        "Distance1": 47.8488676082,
+        "Distance2": 47.8488676082
+    },
+    {
+        "DisplacementMagnitude1": 0.0151580843,
+        "DisplacementMagnitude2": 0.0179736877,
+        "Distance1": 47.9855786585,
+        "Distance2": 47.9855786585
+    },
+    {
+        "DisplacementMagnitude1": 0.0150957318,
+        "DisplacementMagnitude2": 0.0178269931,
+        "Distance1": 48.1222897088,
+        "Distance2": 48.1222897088
+    },
+    {
+        "DisplacementMagnitude1": 0.0148336203,
+        "DisplacementMagnitude2": 0.0174617335,
+        "Distance1": 48.2590007591,
+        "Distance2": 48.2590007591
+    },
+    {
+        "DisplacementMagnitude1": 0.0142861391,
+        "DisplacementMagnitude2": 0.0167847468,
+        "Distance1": 48.3957118095,
+        "Distance2": 48.3957118095
+    },
+    {
+        "DisplacementMagnitude1": 0.0137386578,
+        "DisplacementMagnitude2": 0.0161077602,
+        "Distance1": 48.5324228598,
+        "Distance2": 48.5324228598
+    },
+    {
+        "DisplacementMagnitude1": 0.0131911765,
+        "DisplacementMagnitude2": 0.0154307735,
+        "Distance1": 48.6691339101,
+        "Distance2": 48.6691339101
+    },
+    {
+        "DisplacementMagnitude1": 0.0126436953,
+        "DisplacementMagnitude2": 0.0147537868,
+        "Distance1": 48.8058449604,
+        "Distance2": 48.8058449604
+    },
+    {
+        "DisplacementMagnitude1": 0.012096214,
+        "DisplacementMagnitude2": 0.0140768002,
+        "Distance1": 48.9425560107,
+        "Distance2": 48.9425560107
+    },
+    {
+        "DisplacementMagnitude1": 0.0115487327,
+        "DisplacementMagnitude2": 0.0133998135,
+        "Distance1": 49.079267061,
+        "Distance2": 49.079267061
+    },
+    {
+        "DisplacementMagnitude1": 0.0110012515,
+        "DisplacementMagnitude2": 0.0127228268,
+        "Distance1": 49.2159781113,
+        "Distance2": 49.2159781113
+    },
+    {
+        "DisplacementMagnitude1": 0.0104537702,
+        "DisplacementMagnitude2": 0.0120461265,
+        "Distance1": 49.3526891616,
+        "Distance2": 49.3526891616
+    },
+    {
+        "DisplacementMagnitude1": 0.0099062889,
+        "DisplacementMagnitude2": 0.0113691398,
+        "Distance1": 49.4894002119,
+        "Distance2": 49.4894002119
+    },
+    {
+        "DisplacementMagnitude1": 0.0093588077,
+        "DisplacementMagnitude2": 0.0106921531,
+        "Distance1": 49.6261112622,
+        "Distance2": 49.6261112622
+    },
+    {
+        "DisplacementMagnitude1": 0.0088113264,
+        "DisplacementMagnitude2": 0.0100151665,
+        "Distance1": 49.7628223125,
+        "Distance2": 49.7628223125
+    },
+    {
+        "DisplacementMagnitude1": 0.0082638451,
+        "DisplacementMagnitude2": 0.0093381798,
+        "Distance1": 49.8995333629,
+        "Distance2": 49.8995333629
+    },
+    {
+        "DisplacementMagnitude1": 0.0077163638,
+        "DisplacementMagnitude2": 0.0086611931,
+        "Distance1": 50.0362444132,
+        "Distance2": 50.0362444132
+    },
+    {
+        "DisplacementMagnitude1": 0.0071688826,
+        "DisplacementMagnitude2": 0.0079842064,
+        "Distance1": 50.1729554635,
+        "Distance2": 50.1729554635
+    },
+    {
+        "DisplacementMagnitude1": 0.0069313866,
+        "DisplacementMagnitude2": 0.0076867303,
+        "Distance1": 50.3096665138,
+        "Distance2": 50.3096665138
+    },
+    {
+        "DisplacementMagnitude1": 0.006814089,
+        "DisplacementMagnitude2": 0.0075365726,
+        "Distance1": 50.4463775641,
+        "Distance2": 50.4463775641
+    },
+    {
+        "DisplacementMagnitude1": 0.0066967915,
+        "DisplacementMagnitude2": 0.007386415,
+        "Distance1": 50.5830886144,
+        "Distance2": 50.5830886144
+    },
+    {
+        "DisplacementMagnitude1": 0.0065794939,
+        "DisplacementMagnitude2": 0.0072362574,
+        "Distance1": 50.7197996647,
+        "Distance2": 50.7197996647
+    },
+    {
+        "DisplacementMagnitude1": 0.0064621963,
+        "DisplacementMagnitude2": 0.0070860997,
+        "Distance1": 50.856510715,
+        "Distance2": 50.856510715
+    },
+    {
+        "DisplacementMagnitude1": 0.0063448987,
+        "DisplacementMagnitude2": 0.0069359421,
+        "Distance1": 50.9932217653,
+        "Distance2": 50.9932217653
+    },
+    {
+        "DisplacementMagnitude1": 0.0062276011,
+        "DisplacementMagnitude2": 0.0067857845,
+        "Distance1": 51.1299328156,
+        "Distance2": 51.1299328156
+    },
+    {
+        "DisplacementMagnitude1": 0.0061103036,
+        "DisplacementMagnitude2": 0.0066356668,
+        "Distance1": 51.2666438659,
+        "Distance2": 51.2666438659
+    },
+    {
+        "DisplacementMagnitude1": 0.005993006,
+        "DisplacementMagnitude2": 0.0064855092,
+        "Distance1": 51.4033549163,
+        "Distance2": 51.4033549163
+    },
+    {
+        "DisplacementMagnitude1": 0.0058757084,
+        "DisplacementMagnitude2": 0.0063353516,
+        "Distance1": 51.5400659666,
+        "Distance2": 51.5400659666
+    },
+    {
+        "DisplacementMagnitude1": 0.0057584108,
+        "DisplacementMagnitude2": 0.0061851939,
+        "Distance1": 51.6767770169,
+        "Distance2": 51.6767770169
+    },
+    {
+        "DisplacementMagnitude1": 0.0056411132,
+        "DisplacementMagnitude2": 0.0060350363,
+        "Distance1": 51.8134880672,
+        "Distance2": 51.8134880672
+    },
+    {
+        "DisplacementMagnitude1": 0.0055238157,
+        "DisplacementMagnitude2": 0.0058848786,
+        "Distance1": 51.9501991175,
+        "Distance2": 51.9501991175
+    },
+    {
+        "DisplacementMagnitude1": 0.0054065181,
+        "DisplacementMagnitude2": 0.005734721,
+        "Distance1": 52.0869101678,
+        "Distance2": 52.0869101678
+    },
+    {
+        "DisplacementMagnitude1": 0.0052907968,
+        "DisplacementMagnitude2": 0.0055863901,
+        "Distance1": 52.2236212181,
+        "Distance2": 52.2236212181
+    },
+    {
+        "DisplacementMagnitude1": 0.0052224409,
+        "DisplacementMagnitude2": 0.0054957415,
+        "Distance1": 52.3603322684,
+        "Distance2": 52.3603322684
+    },
+    {
+        "DisplacementMagnitude1": 0.005154218,
+        "DisplacementMagnitude2": 0.00540519,
+        "Distance1": 52.4970433187,
+        "Distance2": 52.4970433187
+    },
+    {
+        "DisplacementMagnitude1": 0.0050859951,
+        "DisplacementMagnitude2": 0.0053146385,
+        "Distance1": 52.633754369,
+        "Distance2": 52.633754369
+    },
+    {
+        "DisplacementMagnitude1": 0.0050177721,
+        "DisplacementMagnitude2": 0.0052240869,
+        "Distance1": 52.7704654193,
+        "Distance2": 52.7704654193
+    },
+    {
+        "DisplacementMagnitude1": 0.0049495492,
+        "DisplacementMagnitude2": 0.0051335354,
+        "Distance1": 52.9071764697,
+        "Distance2": 52.9071764697
+    },
+    {
+        "DisplacementMagnitude1": 0.0048813263,
+        "DisplacementMagnitude2": 0.0050429839,
+        "Distance1": 53.04388752,
+        "Distance2": 53.04388752
+    },
+    {
+        "DisplacementMagnitude1": 0.0048131033,
+        "DisplacementMagnitude2": 0.0049524323,
+        "Distance1": 53.1805985703,
+        "Distance2": 53.1805985703
+    },
+    {
+        "DisplacementMagnitude1": 0.0047448804,
+        "DisplacementMagnitude2": 0.0048618956,
+        "Distance1": 53.3173096206,
+        "Distance2": 53.3173096206
+    },
+    {
+        "DisplacementMagnitude1": 0.0046766575,
+        "DisplacementMagnitude2": 0.0047713441,
+        "Distance1": 53.4540206709,
+        "Distance2": 53.4540206709
+    },
+    {
+        "DisplacementMagnitude1": 0.0046084345,
+        "DisplacementMagnitude2": 0.0046807926,
+        "Distance1": 53.5907317212,
+        "Distance2": 53.5907317212
+    },
+    {
+        "DisplacementMagnitude1": 0.0045402116,
+        "DisplacementMagnitude2": 0.004590241,
+        "Distance1": 53.7274427715,
+        "Distance2": 53.7274427715
+    },
+    {
+        "DisplacementMagnitude1": 0.0044719887,
+        "DisplacementMagnitude2": 0.0044996895,
+        "Distance1": 53.8641538218,
+        "Distance2": 53.8641538218
+    },
+    {
+        "DisplacementMagnitude1": 0.0044037657,
+        "DisplacementMagnitude2": 0.004409138,
+        "Distance1": 54.0008648721,
+        "Distance2": 54.0008648721
+    },
+    {
+        "DisplacementMagnitude1": 0.0043355428,
+        "DisplacementMagnitude2": 0.0043185864,
+        "Distance1": 54.1375759224,
+        "Distance2": 54.1375759224
+    },
+    {
+        "DisplacementMagnitude1": 0.0042692113,
+        "DisplacementMagnitude2": 0.0042353829,
+        "Distance1": 54.2742869727,
+        "Distance2": 54.2742869727
+    },
+    {
+        "DisplacementMagnitude1": 0.0042065804,
+        "DisplacementMagnitude2": 0.0041665684,
+        "Distance1": 54.4109980231,
+        "Distance2": 54.4109980231
+    },
+    {
+        "DisplacementMagnitude1": 0.0041439495,
+        "DisplacementMagnitude2": 0.0040977539,
+        "Distance1": 54.5477090734,
+        "Distance2": 54.5477090734
+    },
+    {
+        "DisplacementMagnitude1": 0.0040813186,
+        "DisplacementMagnitude2": 0.0040289394,
+        "Distance1": 54.6844201237,
+        "Distance2": 54.6844201237
+    },
+    {
+        "DisplacementMagnitude1": 0.0040186877,
+        "DisplacementMagnitude2": 0.0039601249,
+        "Distance1": 54.821131174,
+        "Distance2": 54.821131174
+    },
+    {
+        "DisplacementMagnitude1": 0.0039560568,
+        "DisplacementMagnitude2": 0.0038913104,
+        "Distance1": 54.9578422243,
+        "Distance2": 54.9578422243
+    },
+    {
+        "DisplacementMagnitude1": 0.0038934259,
+        "DisplacementMagnitude2": 0.0038224959,
+        "Distance1": 55.0945532746,
+        "Distance2": 55.0945532746
+    },
+    {
+        "DisplacementMagnitude1": 0.003830795,
+        "DisplacementMagnitude2": 0.0037536815,
+        "Distance1": 55.2312643249,
+        "Distance2": 55.2312643249
+    },
+    {
+        "DisplacementMagnitude1": 0.0037681641,
+        "DisplacementMagnitude2": 0.0036848681,
+        "Distance1": 55.3679753752,
+        "Distance2": 55.3679753752
+    },
+    {
+        "DisplacementMagnitude1": 0.0037055333,
+        "DisplacementMagnitude2": 0.0036160536,
+        "Distance1": 55.5046864255,
+        "Distance2": 55.5046864255
+    },
+    {
+        "DisplacementMagnitude1": 0.0036429024,
+        "DisplacementMagnitude2": 0.0035472391,
+        "Distance1": 55.6413974758,
+        "Distance2": 55.6413974758
+    },
+    {
+        "DisplacementMagnitude1": 0.0035802715,
+        "DisplacementMagnitude2": 0.0034784246,
+        "Distance1": 55.7781085261,
+        "Distance2": 55.7781085261
+    },
+    {
+        "DisplacementMagnitude1": 0.0035176406,
+        "DisplacementMagnitude2": 0.0034096102,
+        "Distance1": 55.9148195765,
+        "Distance2": 55.9148195765
+    },
+    {
+        "DisplacementMagnitude1": 0.0034550097,
+        "DisplacementMagnitude2": 0.0033407957,
+        "Distance1": 56.0515306268,
+        "Distance2": 56.0515306268
+    },
+    {
+        "DisplacementMagnitude1": 0.0033923788,
+        "DisplacementMagnitude2": 0.0032719812,
+        "Distance1": 56.1882416771,
+        "Distance2": 56.1882416771
+    },
+    {
+        "DisplacementMagnitude1": 0.0033417387,
+        "DisplacementMagnitude2": 0.0032191076,
+        "Distance1": 56.3249527274,
+        "Distance2": 56.3249527274
+    },
+    {
+        "DisplacementMagnitude1": 0.003297639,
+        "DisplacementMagnitude2": 0.0031749306,
+        "Distance1": 56.4616637777,
+        "Distance2": 56.4616637777
+    },
+    {
+        "DisplacementMagnitude1": 0.0032535393,
+        "DisplacementMagnitude2": 0.0031307537,
+        "Distance1": 56.598374828,
+        "Distance2": 56.598374828
+    },
+    {
+        "DisplacementMagnitude1": 0.0032094397,
+        "DisplacementMagnitude2": 0.0030865768,
+        "Distance1": 56.7350858783,
+        "Distance2": 56.7350858783
+    },
+    {
+        "DisplacementMagnitude1": 0.00316534,
+        "DisplacementMagnitude2": 0.0030423999,
+        "Distance1": 56.8717969286,
+        "Distance2": 56.8717969286
+    },
+    {
+        "DisplacementMagnitude1": 0.0031212403,
+        "DisplacementMagnitude2": 0.002998223,
+        "Distance1": 57.0085079789,
+        "Distance2": 57.0085079789
+    },
+    {
+        "DisplacementMagnitude1": 0.0030771407,
+        "DisplacementMagnitude2": 0.002954046,
+        "Distance1": 57.1452190292,
+        "Distance2": 57.1452190292
+    },
+    {
+        "DisplacementMagnitude1": 0.003033041,
+        "DisplacementMagnitude2": 0.0029098666,
+        "Distance1": 57.2819300796,
+        "Distance2": 57.2819300796
+    },
+    {
+        "DisplacementMagnitude1": 0.0029889413,
+        "DisplacementMagnitude2": 0.0028656897,
+        "Distance1": 57.4186411299,
+        "Distance2": 57.4186411299
+    },
+    {
+        "DisplacementMagnitude1": 0.0029448417,
+        "DisplacementMagnitude2": 0.0028215128,
+        "Distance1": 57.5553521802,
+        "Distance2": 57.5553521802
+    },
+    {
+        "DisplacementMagnitude1": 0.002900742,
+        "DisplacementMagnitude2": 0.0027773359,
+        "Distance1": 57.6920632305,
+        "Distance2": 57.6920632305
+    },
+    {
+        "DisplacementMagnitude1": 0.0028566424,
+        "DisplacementMagnitude2": 0.002733159,
+        "Distance1": 57.8287742808,
+        "Distance2": 57.8287742808
+    },
+    {
+        "DisplacementMagnitude1": 0.0028125427,
+        "DisplacementMagnitude2": 0.002688982,
+        "Distance1": 57.9654853311,
+        "Distance2": 57.9654853311
+    },
+    {
+        "DisplacementMagnitude1": 0.002768443,
+        "DisplacementMagnitude2": 0.0026448051,
+        "Distance1": 58.1021963814,
+        "Distance2": 58.1021963814
+    },
+    {
+        "DisplacementMagnitude1": 0.0027244244,
+        "DisplacementMagnitude2": 0.0026006969,
+        "Distance1": 58.2389074317,
+        "Distance2": 58.2389074317
+    },
+    {
+        "DisplacementMagnitude1": 0.0026938002,
+        "DisplacementMagnitude2": 0.0025712059,
+        "Distance1": 58.375618482,
+        "Distance2": 58.375618482
+    },
+    {
+        "DisplacementMagnitude1": 0.0026638828,
+        "DisplacementMagnitude2": 0.0025424635,
+        "Distance1": 58.5123295323,
+        "Distance2": 58.5123295323
+    },
+    {
+        "DisplacementMagnitude1": 0.0026339654,
+        "DisplacementMagnitude2": 0.0025137211,
+        "Distance1": 58.6490405826,
+        "Distance2": 58.6490405826
+    },
+    {
+        "DisplacementMagnitude1": 0.002604048,
+        "DisplacementMagnitude2": 0.0024849786,
+        "Distance1": 58.785751633,
+        "Distance2": 58.785751633
+    },
+    {
+        "DisplacementMagnitude1": 0.0025741305,
+        "DisplacementMagnitude2": 0.0024562362,
+        "Distance1": 58.9224626833,
+        "Distance2": 58.9224626833
+    },
+    {
+        "DisplacementMagnitude1": 0.0025442131,
+        "DisplacementMagnitude2": 0.0024274938,
+        "Distance1": 59.0591737336,
+        "Distance2": 59.0591737336
+    },
+    {
+        "DisplacementMagnitude1": 0.0025142957,
+        "DisplacementMagnitude2": 0.0023987513,
+        "Distance1": 59.1958847839,
+        "Distance2": 59.1958847839
+    },
+    {
+        "DisplacementMagnitude1": 0.0024843783,
+        "DisplacementMagnitude2": 0.0023700055,
+        "Distance1": 59.3325958342,
+        "Distance2": 59.3325958342
+    },
+    {
+        "DisplacementMagnitude1": 0.0024544608,
+        "DisplacementMagnitude2": 0.0023412631,
+        "Distance1": 59.4693068845,
+        "Distance2": 59.4693068845
+    },
+    {
+        "DisplacementMagnitude1": 0.0024245434,
+        "DisplacementMagnitude2": 0.0023125206,
+        "Distance1": 59.6060179348,
+        "Distance2": 59.6060179348
+    },
+    {
+        "DisplacementMagnitude1": 0.002394626,
+        "DisplacementMagnitude2": 0.0022837782,
+        "Distance1": 59.7427289851,
+        "Distance2": 59.7427289851
+    },
+    {
+        "DisplacementMagnitude1": 0.0023647085,
+        "DisplacementMagnitude2": 0.0022550358,
+        "Distance1": 59.8794400354,
+        "Distance2": 59.8794400354
+    },
+    {
+        "DisplacementMagnitude1": 0.0023347911,
+        "DisplacementMagnitude2": 0.0022262933,
+        "Distance1": 60.0161510857,
+        "Distance2": 60.0161510857
+    },
+    {
+        "DisplacementMagnitude1": 0.0023048737,
+        "DisplacementMagnitude2": 0.0021975509,
+        "Distance1": 60.152862136,
+        "Distance2": 60.152862136
+    },
+    {
+        "DisplacementMagnitude1": 0.0022777298,
+        "DisplacementMagnitude2": 0.0021716477,
+        "Distance1": 60.2895731864,
+        "Distance2": 60.2895731864
+    },
+    {
+        "DisplacementMagnitude1": 0.0022582901,
+        "DisplacementMagnitude2": 0.0021536261,
+        "Distance1": 60.4262842367,
+        "Distance2": 60.4262842367
+    },
+    {
+        "DisplacementMagnitude1": 0.0022388504,
+        "DisplacementMagnitude2": 0.0021356044,
+        "Distance1": 60.562995287,
+        "Distance2": 60.562995287
+    },
+    {
+        "DisplacementMagnitude1": 0.0022194107,
+        "DisplacementMagnitude2": 0.0021175827,
+        "Distance1": 60.6997063373,
+        "Distance2": 60.6997063373
+    },
+    {
+        "DisplacementMagnitude1": 0.002199971,
+        "DisplacementMagnitude2": 0.0020995611,
+        "Distance1": 60.8364173876,
+        "Distance2": 60.8364173876
+    },
+    {
+        "DisplacementMagnitude1": 0.0021805313,
+        "DisplacementMagnitude2": 0.0020815394,
+        "Distance1": 60.9731284379,
+        "Distance2": 60.9731284379
+    },
+    {
+        "DisplacementMagnitude1": 0.0021610916,
+        "DisplacementMagnitude2": 0.0020635177,
+        "Distance1": 61.1098394882,
+        "Distance2": 61.1098394882
+    },
+    {
+        "DisplacementMagnitude1": 0.0021416519,
+        "DisplacementMagnitude2": 0.002045496,
+        "Distance1": 61.2465505385,
+        "Distance2": 61.2465505385
+    },
+    {
+        "DisplacementMagnitude1": 0.0021222123,
+        "DisplacementMagnitude2": 0.0020274714,
+        "Distance1": 61.3832615888,
+        "Distance2": 61.3832615888
+    },
+    {
+        "DisplacementMagnitude1": 0.0021027726,
+        "DisplacementMagnitude2": 0.0020094497,
+        "Distance1": 61.5199726391,
+        "Distance2": 61.5199726391
+    },
+    {
+        "DisplacementMagnitude1": 0.0020833329,
+        "DisplacementMagnitude2": 0.001991428,
+        "Distance1": 61.6566836894,
+        "Distance2": 61.6566836894
+    },
+    {
+        "DisplacementMagnitude1": 0.0020638932,
+        "DisplacementMagnitude2": 0.0019734064,
+        "Distance1": 61.7933947398,
+        "Distance2": 61.7933947398
+    },
+    {
+        "DisplacementMagnitude1": 0.0020444535,
+        "DisplacementMagnitude2": 0.0019553847,
+        "Distance1": 61.9301057901,
+        "Distance2": 61.9301057901
+    },
+    {
+        "DisplacementMagnitude1": 0.0020250138,
+        "DisplacementMagnitude2": 0.001937363,
+        "Distance1": 62.0668168404,
+        "Distance2": 62.0668168404
+    },
+    {
+        "DisplacementMagnitude1": 0.0020055741,
+        "DisplacementMagnitude2": 0.0019193414,
+        "Distance1": 62.2035278907,
+        "Distance2": 62.2035278907
+    },
+    {
+        "DisplacementMagnitude1": 0.0019898648,
+        "DisplacementMagnitude2": 0.0019046865,
+        "Distance1": 62.340238941,
+        "Distance2": 62.340238941
+    },
+    {
+        "DisplacementMagnitude1": 0.0019769295,
+        "DisplacementMagnitude2": 0.0018925328,
+        "Distance1": 62.4769499913,
+        "Distance2": 62.4769499913
+    },
+    {
+        "DisplacementMagnitude1": 0.0019639941,
+        "DisplacementMagnitude2": 0.0018803791,
+        "Distance1": 62.6136610416,
+        "Distance2": 62.6136610416
+    },
+    {
+        "DisplacementMagnitude1": 0.0019510587,
+        "DisplacementMagnitude2": 0.0018682254,
+        "Distance1": 62.7503720919,
+        "Distance2": 62.7503720919
+    },
+    {
+        "DisplacementMagnitude1": 0.0019381233,
+        "DisplacementMagnitude2": 0.0018560717,
+        "Distance1": 62.8870831422,
+        "Distance2": 62.8870831422
+    },
+    {
+        "DisplacementMagnitude1": 0.001925188,
+        "DisplacementMagnitude2": 0.001843918,
+        "Distance1": 63.0237941925,
+        "Distance2": 63.0237941925
+    },
+    {
+        "DisplacementMagnitude1": 0.0019122526,
+        "DisplacementMagnitude2": 0.0018317643,
+        "Distance1": 63.1605052428,
+        "Distance2": 63.1605052428
+    },
+    {
+        "DisplacementMagnitude1": 0.0018993172,
+        "DisplacementMagnitude2": 0.0018196084,
+        "Distance1": 63.2972162932,
+        "Distance2": 63.2972162932
+    },
+    {
+        "DisplacementMagnitude1": 0.0018863819,
+        "DisplacementMagnitude2": 0.0018074547,
+        "Distance1": 63.4339273435,
+        "Distance2": 63.4339273435
+    },
+    {
+        "DisplacementMagnitude1": 0.0018734465,
+        "DisplacementMagnitude2": 0.001795301,
+        "Distance1": 63.5706383938,
+        "Distance2": 63.5706383938
+    },
+    {
+        "DisplacementMagnitude1": 0.0018605111,
+        "DisplacementMagnitude2": 0.0017831473,
+        "Distance1": 63.7073494441,
+        "Distance2": 63.7073494441
+    },
+    {
+        "DisplacementMagnitude1": 0.0018475758,
+        "DisplacementMagnitude2": 0.0017709936,
+        "Distance1": 63.8440604944,
+        "Distance2": 63.8440604944
+    },
+    {
+        "DisplacementMagnitude1": 0.0018346404,
+        "DisplacementMagnitude2": 0.0017588399,
+        "Distance1": 63.9807715447,
+        "Distance2": 63.9807715447
+    },
+    {
+        "DisplacementMagnitude1": 0.001821705,
+        "DisplacementMagnitude2": 0.0017466862,
+        "Distance1": 64.117482595,
+        "Distance2": 64.117482595
+    },
+    {
+        "DisplacementMagnitude1": 0.0018087725,
+        "DisplacementMagnitude2": 0.0017345351,
+        "Distance1": 64.2541936453,
+        "Distance2": 64.2541936453
+    },
+    {
+        "DisplacementMagnitude1": 0.0017995363,
+        "DisplacementMagnitude2": 0.0017258797,
+        "Distance1": 64.3909046956,
+        "Distance2": 64.3909046956
+    },
+    {
+        "DisplacementMagnitude1": 0.0017907966,
+        "DisplacementMagnitude2": 0.0017176915,
+        "Distance1": 64.5276157459,
+        "Distance2": 64.5276157459
+    },
+    {
+        "DisplacementMagnitude1": 0.0017820569,
+        "DisplacementMagnitude2": 0.0017095032,
+        "Distance1": 64.6643267962,
+        "Distance2": 64.6643267962
+    },
+    {
+        "DisplacementMagnitude1": 0.0017733171,
+        "DisplacementMagnitude2": 0.001701315,
+        "Distance1": 64.8010378466,
+        "Distance2": 64.8010378466
+    },
+    {
+        "DisplacementMagnitude1": 0.0017645774,
+        "DisplacementMagnitude2": 0.0016931267,
+        "Distance1": 64.9377488969,
+        "Distance2": 64.9377488969
+    },
+    {
+        "DisplacementMagnitude1": 0.0017558377,
+        "DisplacementMagnitude2": 0.0016849385,
+        "Distance1": 65.0744599472,
+        "Distance2": 65.0744599472
+    },
+    {
+        "DisplacementMagnitude1": 0.0017470979,
+        "DisplacementMagnitude2": 0.0016767502,
+        "Distance1": 65.2111709975,
+        "Distance2": 65.2111709975
+    },
+    {
+        "DisplacementMagnitude1": 0.0017383582,
+        "DisplacementMagnitude2": 0.0016685594,
+        "Distance1": 65.3478820478,
+        "Distance2": 65.3478820478
+    },
+    {
+        "DisplacementMagnitude1": 0.0017296185,
+        "DisplacementMagnitude2": 0.0016603712,
+        "Distance1": 65.4845930981,
+        "Distance2": 65.4845930981
+    },
+    {
+        "DisplacementMagnitude1": 0.0017208787,
+        "DisplacementMagnitude2": 0.0016521829,
+        "Distance1": 65.6213041484,
+        "Distance2": 65.6213041484
+    },
+    {
+        "DisplacementMagnitude1": 0.001712139,
+        "DisplacementMagnitude2": 0.0016439947,
+        "Distance1": 65.7580151987,
+        "Distance2": 65.7580151987
+    },
+    {
+        "DisplacementMagnitude1": 0.0017033993,
+        "DisplacementMagnitude2": 0.0016358064,
+        "Distance1": 65.894726249,
+        "Distance2": 65.894726249
+    },
+    {
+        "DisplacementMagnitude1": 0.0016946595,
+        "DisplacementMagnitude2": 0.0016276182,
+        "Distance1": 66.0314372993,
+        "Distance2": 66.0314372993
+    },
+    {
+        "DisplacementMagnitude1": 0.0016859198,
+        "DisplacementMagnitude2": 0.0016194299,
+        "Distance1": 66.1681483496,
+        "Distance2": 66.1681483496
+    },
+    {
+        "DisplacementMagnitude1": 0.0016776965,
+        "DisplacementMagnitude2": 0.0016117438,
+        "Distance1": 66.3048594,
+        "Distance2": 66.3048594
+    },
+    {
+        "DisplacementMagnitude1": 0.0016716579,
+        "DisplacementMagnitude2": 0.0016061698,
+        "Distance1": 66.4415704503,
+        "Distance2": 66.4415704503
+    },
+    {
+        "DisplacementMagnitude1": 0.0016656193,
+        "DisplacementMagnitude2": 0.0016005958,
+        "Distance1": 66.5782815006,
+        "Distance2": 66.5782815006
+    },
+    {
+        "DisplacementMagnitude1": 0.0016595808,
+        "DisplacementMagnitude2": 0.0015950218,
+        "Distance1": 66.7149925509,
+        "Distance2": 66.7149925509
+    },
+    {
+        "DisplacementMagnitude1": 0.0016535422,
+        "DisplacementMagnitude2": 0.0015894477,
+        "Distance1": 66.8517036012,
+        "Distance2": 66.8517036012
+    },
+    {
+        "DisplacementMagnitude1": 0.0016475036,
+        "DisplacementMagnitude2": 0.0015838737,
+        "Distance1": 66.9884146515,
+        "Distance2": 66.9884146515
+    },
+    {
+        "DisplacementMagnitude1": 0.0016414651,
+        "DisplacementMagnitude2": 0.0015782997,
+        "Distance1": 67.1251257018,
+        "Distance2": 67.1251257018
+    },
+    {
+        "DisplacementMagnitude1": 0.0016354265,
+        "DisplacementMagnitude2": 0.0015727257,
+        "Distance1": 67.2618367521,
+        "Distance2": 67.2618367521
+    },
+    {
+        "DisplacementMagnitude1": 0.001629388,
+        "DisplacementMagnitude2": 0.0015671489,
+        "Distance1": 67.3985478024,
+        "Distance2": 67.3985478024
+    },
+    {
+        "DisplacementMagnitude1": 0.0016233494,
+        "DisplacementMagnitude2": 0.0015615748,
+        "Distance1": 67.5352588527,
+        "Distance2": 67.5352588527
+    },
+    {
+        "DisplacementMagnitude1": 0.0016173108,
+        "DisplacementMagnitude2": 0.0015560008,
+        "Distance1": 67.671969903,
+        "Distance2": 67.671969903
+    },
+    {
+        "DisplacementMagnitude1": 0.0016112723,
+        "DisplacementMagnitude2": 0.0015504268,
+        "Distance1": 67.8086809534,
+        "Distance2": 67.8086809534
+    },
+    {
+        "DisplacementMagnitude1": 0.0016052337,
+        "DisplacementMagnitude2": 0.0015448528,
+        "Distance1": 67.9453920037,
+        "Distance2": 67.9453920037
+    },
+    {
+        "DisplacementMagnitude1": 0.0015991951,
+        "DisplacementMagnitude2": 0.0015392787,
+        "Distance1": 68.082103054,
+        "Distance2": 68.082103054
+    },
+    {
+        "DisplacementMagnitude1": 0.0015931566,
+        "DisplacementMagnitude2": 0.0015337047,
+        "Distance1": 68.2188141043,
+        "Distance2": 68.2188141043
+    },
+    {
+        "DisplacementMagnitude1": 0.0015881016,
+        "DisplacementMagnitude2": 0.0015290227,
+        "Distance1": 68.3555251546,
+        "Distance2": 68.3555251546
+    },
+    {
+        "DisplacementMagnitude1": 0.0015840302,
+        "DisplacementMagnitude2": 0.0015252284,
+        "Distance1": 68.4922362049,
+        "Distance2": 68.4922362049
+    },
+    {
+        "DisplacementMagnitude1": 0.0015799587,
+        "DisplacementMagnitude2": 0.0015214341,
+        "Distance1": 68.6289472552,
+        "Distance2": 68.6289472552
+    },
+    {
+        "DisplacementMagnitude1": 0.0015758873,
+        "DisplacementMagnitude2": 0.0015176398,
+        "Distance1": 68.7656583055,
+        "Distance2": 68.7656583055
+    },
+    {
+        "DisplacementMagnitude1": 0.0015718159,
+        "DisplacementMagnitude2": 0.0015138455,
+        "Distance1": 68.9023693558,
+        "Distance2": 68.9023693558
+    },
+    {
+        "DisplacementMagnitude1": 0.0015677445,
+        "DisplacementMagnitude2": 0.0015100512,
+        "Distance1": 69.0390804061,
+        "Distance2": 69.0390804061
+    },
+    {
+        "DisplacementMagnitude1": 0.0015636731,
+        "DisplacementMagnitude2": 0.0015062569,
+        "Distance1": 69.1757914565,
+        "Distance2": 69.1757914565
+    },
+    {
+        "DisplacementMagnitude1": 0.0015596016,
+        "DisplacementMagnitude2": 0.0015024602,
+        "Distance1": 69.3125025068,
+        "Distance2": 69.3125025068
+    },
+    {
+        "DisplacementMagnitude1": 0.0015555302,
+        "DisplacementMagnitude2": 0.0014986659,
+        "Distance1": 69.4492135571,
+        "Distance2": 69.4492135571
+    },
+    {
+        "DisplacementMagnitude1": 0.0015514588,
+        "DisplacementMagnitude2": 0.0014948716,
+        "Distance1": 69.5859246074,
+        "Distance2": 69.5859246074
+    },
+    {
+        "DisplacementMagnitude1": 0.0015473874,
+        "DisplacementMagnitude2": 0.0014910773,
+        "Distance1": 69.7226356577,
+        "Distance2": 69.7226356577
+    },
+    {
+        "DisplacementMagnitude1": 0.001543316,
+        "DisplacementMagnitude2": 0.001487283,
+        "Distance1": 69.859346708,
+        "Distance2": 69.859346708
+    },
+    {
+        "DisplacementMagnitude1": 0.0015392445,
+        "DisplacementMagnitude2": 0.0014834887,
+        "Distance1": 69.9960577583,
+        "Distance2": 69.9960577583
+    },
+    {
+        "DisplacementMagnitude1": 0.0015351731,
+        "DisplacementMagnitude2": 0.0014796944,
+        "Distance1": 70.1327688086,
+        "Distance2": 70.1327688086
+    },
+    {
+        "DisplacementMagnitude1": 0.0015311017,
+        "DisplacementMagnitude2": 0.0014759002,
+        "Distance1": 70.2694798589,
+        "Distance2": 70.2694798589
+    },
+    {
+        "DisplacementMagnitude1": 0.0015278782,
+        "DisplacementMagnitude2": 0.0014729331,
+        "Distance1": 70.4061909092,
+        "Distance2": 70.4061909092
+    },
+    {
+        "DisplacementMagnitude1": 0.0015248552,
+        "DisplacementMagnitude2": 0.0014701592,
+        "Distance1": 70.5429019595,
+        "Distance2": 70.5429019595
+    },
+    {
+        "DisplacementMagnitude1": 0.0015218322,
+        "DisplacementMagnitude2": 0.0014673853,
+        "Distance1": 70.6796130099,
+        "Distance2": 70.6796130099
+    },
+    {
+        "DisplacementMagnitude1": 0.0015188092,
+        "DisplacementMagnitude2": 0.0014646114,
+        "Distance1": 70.8163240602,
+        "Distance2": 70.8163240602
+    },
+    {
+        "DisplacementMagnitude1": 0.0015157862,
+        "DisplacementMagnitude2": 0.0014618375,
+        "Distance1": 70.9530351105,
+        "Distance2": 70.9530351105
+    },
+    {
+        "DisplacementMagnitude1": 0.0015127631,
+        "DisplacementMagnitude2": 0.0014590637,
+        "Distance1": 71.0897461608,
+        "Distance2": 71.0897461608
+    },
+    {
+        "DisplacementMagnitude1": 0.0015097401,
+        "DisplacementMagnitude2": 0.0014562898,
+        "Distance1": 71.2264572111,
+        "Distance2": 71.2264572111
+    },
+    {
+        "DisplacementMagnitude1": 0.0015067171,
+        "DisplacementMagnitude2": 0.0014535138,
+        "Distance1": 71.3631682614,
+        "Distance2": 71.3631682614
+    },
+    {
+        "DisplacementMagnitude1": 0.0015036941,
+        "DisplacementMagnitude2": 0.0014507399,
+        "Distance1": 71.4998793117,
+        "Distance2": 71.4998793117
+    },
+    {
+        "DisplacementMagnitude1": 0.0015006711,
+        "DisplacementMagnitude2": 0.001447966,
+        "Distance1": 71.636590362,
+        "Distance2": 71.636590362
+    },
+    {
+        "DisplacementMagnitude1": 0.001497648,
+        "DisplacementMagnitude2": 0.0014451921,
+        "Distance1": 71.7733014123,
+        "Distance2": 71.7733014123
+    },
+    {
+        "DisplacementMagnitude1": 0.001494625,
+        "DisplacementMagnitude2": 0.0014424182,
+        "Distance1": 71.9100124626,
+        "Distance2": 71.9100124626
+    },
+    {
+        "DisplacementMagnitude1": 0.001491602,
+        "DisplacementMagnitude2": 0.0014396443,
+        "Distance1": 72.0467235129,
+        "Distance2": 72.0467235129
+    },
+    {
+        "DisplacementMagnitude1": 0.001488579,
+        "DisplacementMagnitude2": 0.0014368704,
+        "Distance1": 72.1834345633,
+        "Distance2": 72.1834345633
+    },
+    {
+        "DisplacementMagnitude1": 0.0014856543,
+        "DisplacementMagnitude2": 0.0014342024,
+        "Distance1": 72.3201456136,
+        "Distance2": 72.3201456136
+    },
+    {
+        "DisplacementMagnitude1": 0.0014835849,
+        "DisplacementMagnitude2": 0.001432381,
+        "Distance1": 72.4568566639,
+        "Distance2": 72.4568566639
+    },
+    {
+        "DisplacementMagnitude1": 0.001481503,
+        "DisplacementMagnitude2": 0.0014305521,
+        "Distance1": 72.5935677142,
+        "Distance2": 72.5935677142
+    },
+    {
+        "DisplacementMagnitude1": 0.0014794212,
+        "DisplacementMagnitude2": 0.0014287233,
+        "Distance1": 72.7302787645,
+        "Distance2": 72.7302787645
+    },
+    {
+        "DisplacementMagnitude1": 0.0014773393,
+        "DisplacementMagnitude2": 0.0014268944,
+        "Distance1": 72.8669898148,
+        "Distance2": 72.8669898148
+    },
+    {
+        "DisplacementMagnitude1": 0.0014752575,
+        "DisplacementMagnitude2": 0.0014250656,
+        "Distance1": 73.0037008651,
+        "Distance2": 73.0037008651
+    },
+    {
+        "DisplacementMagnitude1": 0.0014731757,
+        "DisplacementMagnitude2": 0.0014232367,
+        "Distance1": 73.1404119154,
+        "Distance2": 73.1404119154
+    },
+    {
+        "DisplacementMagnitude1": 0.0014710938,
+        "DisplacementMagnitude2": 0.0014214079,
+        "Distance1": 73.2771229657,
+        "Distance2": 73.2771229657
+    },
+    {
+        "DisplacementMagnitude1": 0.001469012,
+        "DisplacementMagnitude2": 0.0014195767,
+        "Distance1": 73.413834016,
+        "Distance2": 73.413834016
+    },
+    {
+        "DisplacementMagnitude1": 0.0014669302,
+        "DisplacementMagnitude2": 0.0014177478,
+        "Distance1": 73.5505450663,
+        "Distance2": 73.5505450663
+    },
+    {
+        "DisplacementMagnitude1": 0.0014648483,
+        "DisplacementMagnitude2": 0.001415919,
+        "Distance1": 73.6872561167,
+        "Distance2": 73.6872561167
+    },
+    {
+        "DisplacementMagnitude1": 0.0014627665,
+        "DisplacementMagnitude2": 0.0014140901,
+        "Distance1": 73.823967167,
+        "Distance2": 73.823967167
+    },
+    {
+        "DisplacementMagnitude1": 0.0014606846,
+        "DisplacementMagnitude2": 0.0014122613,
+        "Distance1": 73.9606782173,
+        "Distance2": 73.9606782173
+    },
+    {
+        "DisplacementMagnitude1": 0.0014586028,
+        "DisplacementMagnitude2": 0.0014104324,
+        "Distance1": 74.0973892676,
+        "Distance2": 74.0973892676
+    },
+    {
+        "DisplacementMagnitude1": 0.001456521,
+        "DisplacementMagnitude2": 0.0014086036,
+        "Distance1": 74.2341003179,
+        "Distance2": 74.2341003179
+    },
+    {
+        "DisplacementMagnitude1": 0.0014547127,
+        "DisplacementMagnitude2": 0.00140702,
+        "Distance1": 74.3708113682,
+        "Distance2": 74.3708113682
+    },
+    {
+        "DisplacementMagnitude1": 0.0014532722,
+        "DisplacementMagnitude2": 0.0014057608,
+        "Distance1": 74.5075224185,
+        "Distance2": 74.5075224185
+    },
+    {
+        "DisplacementMagnitude1": 0.0014518318,
+        "DisplacementMagnitude2": 0.0014045016,
+        "Distance1": 74.6442334688,
+        "Distance2": 74.6442334688
+    },
+    {
+        "DisplacementMagnitude1": 0.0014503914,
+        "DisplacementMagnitude2": 0.0014032424,
+        "Distance1": 74.7809445191,
+        "Distance2": 74.7809445191
+    },
+    {
+        "DisplacementMagnitude1": 0.001448951,
+        "DisplacementMagnitude2": 0.0014019832,
+        "Distance1": 74.9176555694,
+        "Distance2": 74.9176555694
+    },
+    {
+        "DisplacementMagnitude1": 0.0014475105,
+        "DisplacementMagnitude2": 0.001400724,
+        "Distance1": 75.0543666197,
+        "Distance2": 75.0543666197
+    },
+    {
+        "DisplacementMagnitude1": 0.0014460701,
+        "DisplacementMagnitude2": 0.0013994649,
+        "Distance1": 75.1910776701,
+        "Distance2": 75.1910776701
+    },
+    {
+        "DisplacementMagnitude1": 0.0014446297,
+        "DisplacementMagnitude2": 0.0013982057,
+        "Distance1": 75.3277887204,
+        "Distance2": 75.3277887204
+    },
+    {
+        "DisplacementMagnitude1": 0.0014431892,
+        "DisplacementMagnitude2": 0.0013969441,
+        "Distance1": 75.4644997707,
+        "Distance2": 75.4644997707
+    },
+    {
+        "DisplacementMagnitude1": 0.0014417488,
+        "DisplacementMagnitude2": 0.0013956849,
+        "Distance1": 75.601210821,
+        "Distance2": 75.601210821
+    },
+    {
+        "DisplacementMagnitude1": 0.0014403084,
+        "DisplacementMagnitude2": 0.0013944257,
+        "Distance1": 75.7379218713,
+        "Distance2": 75.7379218713
+    },
+    {
+        "DisplacementMagnitude1": 0.001438868,
+        "DisplacementMagnitude2": 0.0013931665,
+        "Distance1": 75.8746329216,
+        "Distance2": 75.8746329216
+    },
+    {
+        "DisplacementMagnitude1": 0.0014374275,
+        "DisplacementMagnitude2": 0.0013919073,
+        "Distance1": 76.0113439719,
+        "Distance2": 76.0113439719
+    },
+    {
+        "DisplacementMagnitude1": 0.0014359871,
+        "DisplacementMagnitude2": 0.0013906481,
+        "Distance1": 76.1480550222,
+        "Distance2": 76.1480550222
+    },
+    {
+        "DisplacementMagnitude1": 0.0014345467,
+        "DisplacementMagnitude2": 0.001389389,
+        "Distance1": 76.2847660725,
+        "Distance2": 76.2847660725
+    },
+    {
+        "DisplacementMagnitude1": 0.0014334251,
+        "DisplacementMagnitude2": 0.0013883374,
+        "Distance1": 76.4214771228,
+        "Distance2": 76.4214771228
+    },
+    {
+        "DisplacementMagnitude1": 0.0014324183,
+        "DisplacementMagnitude2": 0.0013873572,
+        "Distance1": 76.5581881731,
+        "Distance2": 76.5581881731
+    },
+    {
+        "DisplacementMagnitude1": 0.0014314116,
+        "DisplacementMagnitude2": 0.0013863771,
+        "Distance1": 76.6948992235,
+        "Distance2": 76.6948992235
+    },
+    {
+        "DisplacementMagnitude1": 0.0014304048,
+        "DisplacementMagnitude2": 0.0013853969,
+        "Distance1": 76.8316102738,
+        "Distance2": 76.8316102738
+    },
+    {
+        "DisplacementMagnitude1": 0.001429398,
+        "DisplacementMagnitude2": 0.0013844168,
+        "Distance1": 76.9683213241,
+        "Distance2": 76.9683213241
+    },
+    {
+        "DisplacementMagnitude1": 0.0014283912,
+        "DisplacementMagnitude2": 0.0013834366,
+        "Distance1": 77.1050323744,
+        "Distance2": 77.1050323744
+    },
+    {
+        "DisplacementMagnitude1": 0.0014273845,
+        "DisplacementMagnitude2": 0.0013824564,
+        "Distance1": 77.2417434247,
+        "Distance2": 77.2417434247
+    },
+    {
+        "DisplacementMagnitude1": 0.0014263777,
+        "DisplacementMagnitude2": 0.0013814738,
+        "Distance1": 77.378454475,
+        "Distance2": 77.378454475
+    },
+    {
+        "DisplacementMagnitude1": 0.0014253709,
+        "DisplacementMagnitude2": 0.0013804937,
+        "Distance1": 77.5151655253,
+        "Distance2": 77.5151655253
+    },
+    {
+        "DisplacementMagnitude1": 0.0014243642,
+        "DisplacementMagnitude2": 0.0013795135,
+        "Distance1": 77.6518765756,
+        "Distance2": 77.6518765756
+    },
+    {
+        "DisplacementMagnitude1": 0.0014233574,
+        "DisplacementMagnitude2": 0.0013785334,
+        "Distance1": 77.7885876259,
+        "Distance2": 77.7885876259
+    },
+    {
+        "DisplacementMagnitude1": 0.0014223506,
+        "DisplacementMagnitude2": 0.0013775532,
+        "Distance1": 77.9252986762,
+        "Distance2": 77.9252986762
+    },
+    {
+        "DisplacementMagnitude1": 0.0014213438,
+        "DisplacementMagnitude2": 0.0013765731,
+        "Distance1": 78.0620097265,
+        "Distance2": 78.0620097265
+    },
+    {
+        "DisplacementMagnitude1": 0.0014203371,
+        "DisplacementMagnitude2": 0.0013755929,
+        "Distance1": 78.1987207769,
+        "Distance2": 78.1987207769
+    },
+    {
+        "DisplacementMagnitude1": 0.0014193402,
+        "DisplacementMagnitude2": 0.0013746281,
+        "Distance1": 78.3354318272,
+        "Distance2": 78.3354318272
+    },
+    {
+        "DisplacementMagnitude1": 0.0014186686,
+        "DisplacementMagnitude2": 0.0013739462,
+        "Distance1": 78.4721428775,
+        "Distance2": 78.4721428775
+    },
+    {
+        "DisplacementMagnitude1": 0.0014179923,
+        "DisplacementMagnitude2": 0.001373264,
+        "Distance1": 78.6088539278,
+        "Distance2": 78.6088539278
+    },
+    {
+        "DisplacementMagnitude1": 0.001417316,
+        "DisplacementMagnitude2": 0.0013725817,
+        "Distance1": 78.7455649781,
+        "Distance2": 78.7455649781
+    },
+    {
+        "DisplacementMagnitude1": 0.0014166397,
+        "DisplacementMagnitude2": 0.0013718994,
+        "Distance1": 78.8822760284,
+        "Distance2": 78.8822760284
+    },
+    {
+        "DisplacementMagnitude1": 0.0014159634,
+        "DisplacementMagnitude2": 0.0013712172,
+        "Distance1": 79.0189870787,
+        "Distance2": 79.0189870787
+    },
+    {
+        "DisplacementMagnitude1": 0.0014152871,
+        "DisplacementMagnitude2": 0.0013705349,
+        "Distance1": 79.155698129,
+        "Distance2": 79.155698129
+    },
+    {
+        "DisplacementMagnitude1": 0.0014146108,
+        "DisplacementMagnitude2": 0.0013698526,
+        "Distance1": 79.2924091793,
+        "Distance2": 79.2924091793
+    },
+    {
+        "DisplacementMagnitude1": 0.0014139346,
+        "DisplacementMagnitude2": 0.0013691677,
+        "Distance1": 79.4291202296,
+        "Distance2": 79.4291202296
+    },
+    {
+        "DisplacementMagnitude1": 0.0014132583,
+        "DisplacementMagnitude2": 0.0013684855,
+        "Distance1": 79.5658312799,
+        "Distance2": 79.5658312799
+    },
+    {
+        "DisplacementMagnitude1": 0.001412582,
+        "DisplacementMagnitude2": 0.0013678032,
+        "Distance1": 79.7025423303,
+        "Distance2": 79.7025423303
+    },
+    {
+        "DisplacementMagnitude1": 0.0014119057,
+        "DisplacementMagnitude2": 0.0013671209,
+        "Distance1": 79.8392533806,
+        "Distance2": 79.8392533806
+    },
+    {
+        "DisplacementMagnitude1": 0.0014112294,
+        "DisplacementMagnitude2": 0.0013664387,
+        "Distance1": 79.9759644309,
+        "Distance2": 79.9759644309
+    },
+    {
+        "DisplacementMagnitude1": 0.0014105531,
+        "DisplacementMagnitude2": 0.0013657564,
+        "Distance1": 80.1126754812,
+        "Distance2": 80.1126754812
+    },
+    {
+        "DisplacementMagnitude1": 0.0014098768,
+        "DisplacementMagnitude2": 0.0013650741,
+        "Distance1": 80.2493865315,
+        "Distance2": 80.2493865315
+    },
+    {
+        "DisplacementMagnitude1": 0.0014092941,
+        "DisplacementMagnitude2": 0.0013644513,
+        "Distance1": 80.3860975818,
+        "Distance2": 80.3860975818
+    },
+    {
+        "DisplacementMagnitude1": 0.0014088828,
+        "DisplacementMagnitude2": 0.00136393,
+        "Distance1": 80.5228086321,
+        "Distance2": 80.5228086321
+    },
+    {
+        "DisplacementMagnitude1": 0.0014084716,
+        "DisplacementMagnitude2": 0.0013634088,
+        "Distance1": 80.6595196824,
+        "Distance2": 80.6595196824
+    },
+    {
+        "DisplacementMagnitude1": 0.0014080604,
+        "DisplacementMagnitude2": 0.0013628875,
+        "Distance1": 80.7962307327,
+        "Distance2": 80.7962307327
+    },
+    {
+        "DisplacementMagnitude1": 0.0014076491,
+        "DisplacementMagnitude2": 0.0013623662,
+        "Distance1": 80.932941783,
+        "Distance2": 80.932941783
+    },
+    {
+        "DisplacementMagnitude1": 0.0014072379,
+        "DisplacementMagnitude2": 0.001361845,
+        "Distance1": 81.0696528334,
+        "Distance2": 81.0696528334
+    },
+    {
+        "DisplacementMagnitude1": 0.0014068266,
+        "DisplacementMagnitude2": 0.0013613237,
+        "Distance1": 81.2063638837,
+        "Distance2": 81.2063638837
+    },
+    {
+        "DisplacementMagnitude1": 0.0014064154,
+        "DisplacementMagnitude2": 0.0013608025,
+        "Distance1": 81.343074934,
+        "Distance2": 81.343074934
+    },
+    {
+        "DisplacementMagnitude1": 0.0014060042,
+        "DisplacementMagnitude2": 0.0013602786,
+        "Distance1": 81.4797859843,
+        "Distance2": 81.4797859843
+    },
+    {
+        "DisplacementMagnitude1": 0.0014055929,
+        "DisplacementMagnitude2": 0.0013597573,
+        "Distance1": 81.6164970346,
+        "Distance2": 81.6164970346
+    },
+    {
+        "DisplacementMagnitude1": 0.0014051817,
+        "DisplacementMagnitude2": 0.001359236,
+        "Distance1": 81.7532080849,
+        "Distance2": 81.7532080849
+    },
+    {
+        "DisplacementMagnitude1": 0.0014047705,
+        "DisplacementMagnitude2": 0.0013587148,
+        "Distance1": 81.8899191352,
+        "Distance2": 81.8899191352
+    },
+    {
+        "DisplacementMagnitude1": 0.0014043592,
+        "DisplacementMagnitude2": 0.0013581935,
+        "Distance1": 82.0266301855,
+        "Distance2": 82.0266301855
+    },
+    {
+        "DisplacementMagnitude1": 0.001403948,
+        "DisplacementMagnitude2": 0.0013576723,
+        "Distance1": 82.1633412358,
+        "Distance2": 82.1633412358
+    },
+    {
+        "DisplacementMagnitude1": 0.0014035367,
+        "DisplacementMagnitude2": 0.001357151,
+        "Distance1": 82.3000522861,
+        "Distance2": 82.3000522861
+    },
+    {
+        "DisplacementMagnitude1": 0.0014031463,
+        "DisplacementMagnitude2": 0.0013567013,
+        "Distance1": 82.4367633364,
+        "Distance2": 82.4367633364
+    },
+    {
+        "DisplacementMagnitude1": 0.0014027664,
+        "DisplacementMagnitude2": 0.0013562844,
+        "Distance1": 82.5734743868,
+        "Distance2": 82.5734743868
+    },
+    {
+        "DisplacementMagnitude1": 0.0014023865,
+        "DisplacementMagnitude2": 0.0013558675,
+        "Distance1": 82.7101854371,
+        "Distance2": 82.7101854371
+    },
+    {
+        "DisplacementMagnitude1": 0.0014020066,
+        "DisplacementMagnitude2": 0.0013554506,
+        "Distance1": 82.8468964874,
+        "Distance2": 82.8468964874
+    },
+    {
+        "DisplacementMagnitude1": 0.0014016267,
+        "DisplacementMagnitude2": 0.0013550337,
+        "Distance1": 82.9836075377,
+        "Distance2": 82.9836075377
+    },
+    {
+        "DisplacementMagnitude1": 0.0014012468,
+        "DisplacementMagnitude2": 0.0013546167,
+        "Distance1": 83.120318588,
+        "Distance2": 83.120318588
+    },
+    {
+        "DisplacementMagnitude1": 0.0014008669,
+        "DisplacementMagnitude2": 0.0013541998,
+        "Distance1": 83.2570296383,
+        "Distance2": 83.2570296383
+    },
+    {
+        "DisplacementMagnitude1": 0.001400487,
+        "DisplacementMagnitude2": 0.0013537805,
+        "Distance1": 83.3937406886,
+        "Distance2": 83.3937406886
+    },
+    {
+        "DisplacementMagnitude1": 0.0014001071,
+        "DisplacementMagnitude2": 0.0013533636,
+        "Distance1": 83.5304517389,
+        "Distance2": 83.5304517389
+    },
+    {
+        "DisplacementMagnitude1": 0.0013997272,
+        "DisplacementMagnitude2": 0.0013529467,
+        "Distance1": 83.6671627892,
+        "Distance2": 83.6671627892
+    },
+    {
+        "DisplacementMagnitude1": 0.0013993473,
+        "DisplacementMagnitude2": 0.0013525298,
+        "Distance1": 83.8038738395,
+        "Distance2": 83.8038738395
+    },
+    {
+        "DisplacementMagnitude1": 0.0013989674,
+        "DisplacementMagnitude2": 0.0013521128,
+        "Distance1": 83.9405848898,
+        "Distance2": 83.9405848898
+    },
+    {
+        "DisplacementMagnitude1": 0.0013985875,
+        "DisplacementMagnitude2": 0.0013516959,
+        "Distance1": 84.0772959402,
+        "Distance2": 84.0772959402
+    },
+    {
+        "DisplacementMagnitude1": 0.0013982076,
+        "DisplacementMagnitude2": 0.001351279,
+        "Distance1": 84.2140069905,
+        "Distance2": 84.2140069905
+    },
+    {
+        "DisplacementMagnitude1": 0.0013978245,
+        "DisplacementMagnitude2": 0.0013508612,
+        "Distance1": 84.3507180408,
+        "Distance2": 84.3507180408
+    },
+    {
+        "DisplacementMagnitude1": 0.0013975828,
+        "DisplacementMagnitude2": 0.0013505953,
+        "Distance1": 84.4874290911,
+        "Distance2": 84.4874290911
+    },
+    {
+        "DisplacementMagnitude1": 0.001397342,
+        "DisplacementMagnitude2": 0.0013503305,
+        "Distance1": 84.6241401414,
+        "Distance2": 84.6241401414
+    },
+    {
+        "DisplacementMagnitude1": 0.0013971011,
+        "DisplacementMagnitude2": 0.0013500658,
+        "Distance1": 84.7608511917,
+        "Distance2": 84.7608511917
+    },
+    {
+        "DisplacementMagnitude1": 0.0013968602,
+        "DisplacementMagnitude2": 0.0013498011,
+        "Distance1": 84.897562242,
+        "Distance2": 84.897562242
+    },
+    {
+        "DisplacementMagnitude1": 0.0013966194,
+        "DisplacementMagnitude2": 0.0013495364,
+        "Distance1": 85.0342732923,
+        "Distance2": 85.0342732923
+    },
+    {
+        "DisplacementMagnitude1": 0.0013963785,
+        "DisplacementMagnitude2": 0.0013492717,
+        "Distance1": 85.1709843426,
+        "Distance2": 85.1709843426
+    },
+    {
+        "DisplacementMagnitude1": 0.0013961377,
+        "DisplacementMagnitude2": 0.001349007,
+        "Distance1": 85.3076953929,
+        "Distance2": 85.3076953929
+    },
+    {
+        "DisplacementMagnitude1": 0.0013958968,
+        "DisplacementMagnitude2": 0.0013487399,
+        "Distance1": 85.4444064432,
+        "Distance2": 85.4444064432
+    },
+    {
+        "DisplacementMagnitude1": 0.001395656,
+        "DisplacementMagnitude2": 0.0013484752,
+        "Distance1": 85.5811174936,
+        "Distance2": 85.5811174936
+    },
+    {
+        "DisplacementMagnitude1": 0.0013954151,
+        "DisplacementMagnitude2": 0.0013482105,
+        "Distance1": 85.7178285439,
+        "Distance2": 85.7178285439
+    },
+    {
+        "DisplacementMagnitude1": 0.0013951743,
+        "DisplacementMagnitude2": 0.0013479458,
+        "Distance1": 85.8545395942,
+        "Distance2": 85.8545395942
+    },
+    {
+        "DisplacementMagnitude1": 0.0013949334,
+        "DisplacementMagnitude2": 0.0013476811,
+        "Distance1": 85.9912506445,
+        "Distance2": 85.9912506445
+    },
+    {
+        "DisplacementMagnitude1": 0.0013946925,
+        "DisplacementMagnitude2": 0.0013474164,
+        "Distance1": 86.1279616948,
+        "Distance2": 86.1279616948
+    },
+    {
+        "DisplacementMagnitude1": 0.0013944517,
+        "DisplacementMagnitude2": 0.0013471516,
+        "Distance1": 86.2646727451,
+        "Distance2": 86.2646727451
+    },
+    {
+        "DisplacementMagnitude1": 0.0013942284,
+        "DisplacementMagnitude2": 0.0013468692,
+        "Distance1": 86.4013837954,
+        "Distance2": 86.4013837954
+    },
+    {
+        "DisplacementMagnitude1": 0.0013940504,
+        "DisplacementMagnitude2": 0.0013465331,
+        "Distance1": 86.5380948457,
+        "Distance2": 86.5380948457
+    },
+    {
+        "DisplacementMagnitude1": 0.0013938724,
+        "DisplacementMagnitude2": 0.0013461971,
+        "Distance1": 86.674805896,
+        "Distance2": 86.674805896
+    },
+    {
+        "DisplacementMagnitude1": 0.0013936943,
+        "DisplacementMagnitude2": 0.0013458611,
+        "Distance1": 86.8115169463,
+        "Distance2": 86.8115169463
+    },
+    {
+        "DisplacementMagnitude1": 0.0013935163,
+        "DisplacementMagnitude2": 0.001345525,
+        "Distance1": 86.9482279966,
+        "Distance2": 86.9482279966
+    },
+    {
+        "DisplacementMagnitude1": 0.0013933383,
+        "DisplacementMagnitude2": 0.001345189,
+        "Distance1": 87.084939047,
+        "Distance2": 87.084939047
+    },
+    {
+        "DisplacementMagnitude1": 0.0013931603,
+        "DisplacementMagnitude2": 0.001344853,
+        "Distance1": 87.2216500973,
+        "Distance2": 87.2216500973
+    },
+    {
+        "DisplacementMagnitude1": 0.0013929823,
+        "DisplacementMagnitude2": 0.0013445169,
+        "Distance1": 87.3583611476,
+        "Distance2": 87.3583611476
+    },
+    {
+        "DisplacementMagnitude1": 0.0013928043,
+        "DisplacementMagnitude2": 0.0013441787,
+        "Distance1": 87.4950721979,
+        "Distance2": 87.4950721979
+    },
+    {
+        "DisplacementMagnitude1": 0.0013926263,
+        "DisplacementMagnitude2": 0.0013438427,
+        "Distance1": 87.6317832482,
+        "Distance2": 87.6317832482
+    },
+    {
+        "DisplacementMagnitude1": 0.0013924482,
+        "DisplacementMagnitude2": 0.0013435067,
+        "Distance1": 87.7684942985,
+        "Distance2": 87.7684942985
+    },
+    {
+        "DisplacementMagnitude1": 0.0013922702,
+        "DisplacementMagnitude2": 0.0013431706,
+        "Distance1": 87.9052053488,
+        "Distance2": 87.9052053488
+    },
+    {
+        "DisplacementMagnitude1": 0.0013920922,
+        "DisplacementMagnitude2": 0.0013428346,
+        "Distance1": 88.0419163991,
+        "Distance2": 88.0419163991
+    },
+    {
+        "DisplacementMagnitude1": 0.0013919142,
+        "DisplacementMagnitude2": 0.0013424986,
+        "Distance1": 88.1786274494,
+        "Distance2": 88.1786274494
+    },
+    {
+        "DisplacementMagnitude1": 0.0013917362,
+        "DisplacementMagnitude2": 0.0013421625,
+        "Distance1": 88.3153384997,
+        "Distance2": 88.3153384997
+    },
+    {
+        "DisplacementMagnitude1": 0.0013915087,
+        "DisplacementMagnitude2": 0.0013419003,
+        "Distance1": 88.45204955,
+        "Distance2": 88.45204955
+    },
+    {
+        "DisplacementMagnitude1": 0.0013912467,
+        "DisplacementMagnitude2": 0.0013416856,
+        "Distance1": 88.5887606004,
+        "Distance2": 88.5887606004
+    },
+    {
+        "DisplacementMagnitude1": 0.0013909846,
+        "DisplacementMagnitude2": 0.0013414709,
+        "Distance1": 88.7254716507,
+        "Distance2": 88.7254716507
+    },
+    {
+        "DisplacementMagnitude1": 0.0013907225,
+        "DisplacementMagnitude2": 0.0013412561,
+        "Distance1": 88.862182701,
+        "Distance2": 88.862182701
+    },
+    {
+        "DisplacementMagnitude1": 0.0013904604,
+        "DisplacementMagnitude2": 0.0013410414,
+        "Distance1": 88.9988937513,
+        "Distance2": 88.9988937513
+    },
+    {
+        "DisplacementMagnitude1": 0.0013901984,
+        "DisplacementMagnitude2": 0.0013408267,
+        "Distance1": 89.1356048016,
+        "Distance2": 89.1356048016
+    },
+    {
+        "DisplacementMagnitude1": 0.0013899363,
+        "DisplacementMagnitude2": 0.001340612,
+        "Distance1": 89.2723158519,
+        "Distance2": 89.2723158519
+    },
+    {
+        "DisplacementMagnitude1": 0.0013896742,
+        "DisplacementMagnitude2": 0.0013403949,
+        "Distance1": 89.4090269022,
+        "Distance2": 89.4090269022
+    },
+    {
+        "DisplacementMagnitude1": 0.0013894122,
+        "DisplacementMagnitude2": 0.0013401802,
+        "Distance1": 89.5457379525,
+        "Distance2": 89.5457379525
+    },
+    {
+        "DisplacementMagnitude1": 0.0013891501,
+        "DisplacementMagnitude2": 0.0013399654,
+        "Distance1": 89.6824490028,
+        "Distance2": 89.6824490028
+    },
+    {
+        "DisplacementMagnitude1": 0.001388888,
+        "DisplacementMagnitude2": 0.0013397507,
+        "Distance1": 89.8191600531,
+        "Distance2": 89.8191600531
+    },
+    {
+        "DisplacementMagnitude1": 0.001388626,
+        "DisplacementMagnitude2": 0.001339536,
+        "Distance1": 89.9558711034,
+        "Distance2": 89.9558711034
+    },
+    {
+        "DisplacementMagnitude1": 0.0013883639,
+        "DisplacementMagnitude2": 0.0013393213,
+        "Distance1": 90.0925821538,
+        "Distance2": 90.0925821538
+    },
+    {
+        "DisplacementMagnitude1": 0.0013881018,
+        "DisplacementMagnitude2": 0.0013391066,
+        "Distance1": 90.2292932041,
+        "Distance2": 90.2292932041
+    },
+    {
+        "DisplacementMagnitude1": 0.0013878299,
+        "DisplacementMagnitude2": 0.0013388895,
+        "Distance1": 90.3660042544,
+        "Distance2": 90.3660042544
+    },
+    {
+        "DisplacementMagnitude1": 0.0013876503,
+        "DisplacementMagnitude2": 0.0013387116,
+        "Distance1": 90.5027153047,
+        "Distance2": 90.5027153047
+    },
+    {
+        "DisplacementMagnitude1": 0.0013874691,
+        "DisplacementMagnitude2": 0.0013385322,
+        "Distance1": 90.639426355,
+        "Distance2": 90.639426355
+    },
+    {
+        "DisplacementMagnitude1": 0.0013872879,
+        "DisplacementMagnitude2": 0.0013383529,
+        "Distance1": 90.7761374053,
+        "Distance2": 90.7761374053
+    },
+    {
+        "DisplacementMagnitude1": 0.0013871068,
+        "DisplacementMagnitude2": 0.0013381735,
+        "Distance1": 90.9128484556,
+        "Distance2": 90.9128484556
+    },
+    {
+        "DisplacementMagnitude1": 0.0013869256,
+        "DisplacementMagnitude2": 0.0013379942,
+        "Distance1": 91.0495595059,
+        "Distance2": 91.0495595059
+    },
+    {
+        "DisplacementMagnitude1": 0.0013867444,
+        "DisplacementMagnitude2": 0.0013378148,
+        "Distance1": 91.1862705562,
+        "Distance2": 91.1862705562
+    },
+    {
+        "DisplacementMagnitude1": 0.0013865633,
+        "DisplacementMagnitude2": 0.0013376355,
+        "Distance1": 91.3229816065,
+        "Distance2": 91.3229816065
+    },
+    {
+        "DisplacementMagnitude1": 0.0013863821,
+        "DisplacementMagnitude2": 0.0013374535,
+        "Distance1": 91.4596926568,
+        "Distance2": 91.4596926568
+    },
+    {
+        "DisplacementMagnitude1": 0.0013862009,
+        "DisplacementMagnitude2": 0.0013372742,
+        "Distance1": 91.5964037072,
+        "Distance2": 91.5964037072
+    },
+    {
+        "DisplacementMagnitude1": 0.0013860198,
+        "DisplacementMagnitude2": 0.0013370948,
+        "Distance1": 91.7331147575,
+        "Distance2": 91.7331147575
+    },
+    {
+        "DisplacementMagnitude1": 0.0013858386,
+        "DisplacementMagnitude2": 0.0013369155,
+        "Distance1": 91.8698258078,
+        "Distance2": 91.8698258078
+    },
+    {
+        "DisplacementMagnitude1": 0.0013856575,
+        "DisplacementMagnitude2": 0.0013367361,
+        "Distance1": 92.0065368581,
+        "Distance2": 92.0065368581
+    },
+    {
+        "DisplacementMagnitude1": 0.0013854763,
+        "DisplacementMagnitude2": 0.0013365568,
+        "Distance1": 92.1432479084,
+        "Distance2": 92.1432479084
+    },
+    {
+        "DisplacementMagnitude1": 0.0013852951,
+        "DisplacementMagnitude2": 0.0013363774,
+        "Distance1": 92.2799589587,
+        "Distance2": 92.2799589587
+    },
+    {
+        "DisplacementMagnitude1": 0.0013851181,
+        "DisplacementMagnitude2": 0.0013362221,
+        "Distance1": 92.416670009,
+        "Distance2": 92.416670009
+    },
+    {
+        "DisplacementMagnitude1": 0.001384957,
+        "DisplacementMagnitude2": 0.0013361458,
+        "Distance1": 92.5533810593,
+        "Distance2": 92.5533810593
+    },
+    {
+        "DisplacementMagnitude1": 0.001384796,
+        "DisplacementMagnitude2": 0.0013360696,
+        "Distance1": 92.6900921096,
+        "Distance2": 92.6900921096
+    },
+    {
+        "DisplacementMagnitude1": 0.0013846349,
+        "DisplacementMagnitude2": 0.0013359933,
+        "Distance1": 92.8268031599,
+        "Distance2": 92.8268031599
+    },
+    {
+        "DisplacementMagnitude1": 0.0013844738,
+        "DisplacementMagnitude2": 0.001335917,
+        "Distance1": 92.9635142102,
+        "Distance2": 92.9635142102
+    },
+    {
+        "DisplacementMagnitude1": 0.0013843128,
+        "DisplacementMagnitude2": 0.0013358408,
+        "Distance1": 93.1002252606,
+        "Distance2": 93.1002252606
+    },
+    {
+        "DisplacementMagnitude1": 0.0013841517,
+        "DisplacementMagnitude2": 0.0013357645,
+        "Distance1": 93.2369363109,
+        "Distance2": 93.2369363109
+    },
+    {
+        "DisplacementMagnitude1": 0.0013839906,
+        "DisplacementMagnitude2": 0.0013356882,
+        "Distance1": 93.3736473612,
+        "Distance2": 93.3736473612
+    },
+    {
+        "DisplacementMagnitude1": 0.0013838296,
+        "DisplacementMagnitude2": 0.0013356092,
+        "Distance1": 93.5103584115,
+        "Distance2": 93.5103584115
+    },
+    {
+        "DisplacementMagnitude1": 0.0013836685,
+        "DisplacementMagnitude2": 0.0013355329,
+        "Distance1": 93.6470694618,
+        "Distance2": 93.6470694618
+    },
+    {
+        "DisplacementMagnitude1": 0.0013835074,
+        "DisplacementMagnitude2": 0.0013354567,
+        "Distance1": 93.7837805121,
+        "Distance2": 93.7837805121
+    },
+    {
+        "DisplacementMagnitude1": 0.0013833464,
+        "DisplacementMagnitude2": 0.0013353804,
+        "Distance1": 93.9204915624,
+        "Distance2": 93.9204915624
+    },
+    {
+        "DisplacementMagnitude1": 0.0013831853,
+        "DisplacementMagnitude2": 0.0013353041,
+        "Distance1": 94.0572026127,
+        "Distance2": 94.0572026127
+    },
+    {
+        "DisplacementMagnitude1": 0.0013830242,
+        "DisplacementMagnitude2": 0.0013352279,
+        "Distance1": 94.193913663,
+        "Distance2": 94.193913663
+    },
+    {
+        "DisplacementMagnitude1": 0.0013828632,
+        "DisplacementMagnitude2": 0.0013351516,
+        "Distance1": 94.3306247133,
+        "Distance2": 94.3306247133
+    },
+    {
+        "DisplacementMagnitude1": 0.0013827224,
+        "DisplacementMagnitude2": 0.001335072,
+        "Distance1": 94.4673357637,
+        "Distance2": 94.4673357637
+    },
+    {
+        "DisplacementMagnitude1": 0.0013826007,
+        "DisplacementMagnitude2": 0.0013349835,
+        "Distance1": 94.604046814,
+        "Distance2": 94.604046814
+    },
+    {
+        "DisplacementMagnitude1": 0.0013824791,
+        "DisplacementMagnitude2": 0.0013348951,
+        "Distance1": 94.7407578643,
+        "Distance2": 94.7407578643
+    },
+    {
+        "DisplacementMagnitude1": 0.0013823574,
+        "DisplacementMagnitude2": 0.0013348066,
+        "Distance1": 94.8774689146,
+        "Distance2": 94.8774689146
+    },
+    {
+        "DisplacementMagnitude1": 0.0013822357,
+        "DisplacementMagnitude2": 0.0013347181,
+        "Distance1": 95.0141799649,
+        "Distance2": 95.0141799649
+    },
+    {
+        "DisplacementMagnitude1": 0.0013821141,
+        "DisplacementMagnitude2": 0.0013346297,
+        "Distance1": 95.1508910152,
+        "Distance2": 95.1508910152
+    },
+    {
+        "DisplacementMagnitude1": 0.0013819924,
+        "DisplacementMagnitude2": 0.0013345412,
+        "Distance1": 95.2876020655,
+        "Distance2": 95.2876020655
+    },
+    {
+        "DisplacementMagnitude1": 0.0013818707,
+        "DisplacementMagnitude2": 0.0013344498,
+        "Distance1": 95.4243131158,
+        "Distance2": 95.4243131158
+    },
+    {
+        "DisplacementMagnitude1": 0.0013817491,
+        "DisplacementMagnitude2": 0.0013343614,
+        "Distance1": 95.5610241661,
+        "Distance2": 95.5610241661
+    },
+    {
+        "DisplacementMagnitude1": 0.0013816274,
+        "DisplacementMagnitude2": 0.0013342729,
+        "Distance1": 95.6977352164,
+        "Distance2": 95.6977352164
+    },
+    {
+        "DisplacementMagnitude1": 0.0013815057,
+        "DisplacementMagnitude2": 0.0013341844,
+        "Distance1": 95.8344462667,
+        "Distance2": 95.8344462667
+    },
+    {
+        "DisplacementMagnitude1": 0.0013813841,
+        "DisplacementMagnitude2": 0.001334096,
+        "Distance1": 95.9711573171,
+        "Distance2": 95.9711573171
+    },
+    {
+        "DisplacementMagnitude1": 0.0013812624,
+        "DisplacementMagnitude2": 0.0013340075,
+        "Distance1": 96.1078683674,
+        "Distance2": 96.1078683674
+    },
+    {
+        "DisplacementMagnitude1": 0.0013811407,
+        "DisplacementMagnitude2": 0.001333919,
+        "Distance1": 96.2445794177,
+        "Distance2": 96.2445794177
+    },
+    {
+        "DisplacementMagnitude1": 0.0013810191,
+        "DisplacementMagnitude2": 0.0013338306,
+        "Distance1": 96.381290468,
+        "Distance2": 96.381290468
+    },
+    {
+        "DisplacementMagnitude1": 0.0013809647,
+        "DisplacementMagnitude2": 0.0013338043,
+        "Distance1": 96.5180015183,
+        "Distance2": 96.5180015183
+    },
+    {
+        "DisplacementMagnitude1": 0.0013809247,
+        "DisplacementMagnitude2": 0.0013337876,
+        "Distance1": 96.6547125686,
+        "Distance2": 96.6547125686
+    },
+    {
+        "DisplacementMagnitude1": 0.0013808848,
+        "DisplacementMagnitude2": 0.001333771,
+        "Distance1": 96.7914236189,
+        "Distance2": 96.7914236189
+    },
+    {
+        "DisplacementMagnitude1": 0.0013808448,
+        "DisplacementMagnitude2": 0.0013337544,
+        "Distance1": 96.9281346692,
+        "Distance2": 96.9281346692
+    },
+    {
+        "DisplacementMagnitude1": 0.0013808049,
+        "DisplacementMagnitude2": 0.0013337377,
+        "Distance1": 97.0648457195,
+        "Distance2": 97.0648457195
+    },
+    {
+        "DisplacementMagnitude1": 0.0013807649,
+        "DisplacementMagnitude2": 0.0013337211,
+        "Distance1": 97.2015567698,
+        "Distance2": 97.2015567698
+    },
+    {
+        "DisplacementMagnitude1": 0.0013807249,
+        "DisplacementMagnitude2": 0.0013337045,
+        "Distance1": 97.3382678201,
+        "Distance2": 97.3382678201
+    },
+    {
+        "DisplacementMagnitude1": 0.001380685,
+        "DisplacementMagnitude2": 0.0013336848,
+        "Distance1": 97.4749788705,
+        "Distance2": 97.4749788705
+    },
+    {
+        "DisplacementMagnitude1": 0.001380645,
+        "DisplacementMagnitude2": 0.0013336682,
+        "Distance1": 97.6116899208,
+        "Distance2": 97.6116899208
+    },
+    {
+        "DisplacementMagnitude1": 0.001380605,
+        "DisplacementMagnitude2": 0.0013336516,
+        "Distance1": 97.7484009711,
+        "Distance2": 97.7484009711
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805651,
+        "DisplacementMagnitude2": 0.0013336349,
+        "Distance1": 97.8851120214,
+        "Distance2": 97.8851120214
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805251,
+        "DisplacementMagnitude2": 0.0013336183,
+        "Distance1": 98.0218230717,
+        "Distance2": 98.0218230717
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804852,
+        "DisplacementMagnitude2": 0.0013336017,
+        "Distance1": 98.158534122,
+        "Distance2": 98.158534122
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804452,
+        "DisplacementMagnitude2": 0.001333585,
+        "Distance1": 98.2952451723,
+        "Distance2": 98.2952451723
+    },
+    {
+        "DisplacementMagnitude1": 0.0013803966,
+        "DisplacementMagnitude2": 0.0013335667,
+        "Distance1": 98.4319562226,
+        "Distance2": 98.4319562226
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804215,
+        "DisplacementMagnitude2": 0.0013335426,
+        "Distance1": 98.5686672729,
+        "Distance2": 98.5686672729
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804311,
+        "DisplacementMagnitude2": 0.0013335152,
+        "Distance1": 98.7053783232,
+        "Distance2": 98.7053783232
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804408,
+        "DisplacementMagnitude2": 0.0013334878,
+        "Distance1": 98.8420893735,
+        "Distance2": 98.8420893735
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804505,
+        "DisplacementMagnitude2": 0.0013334604,
+        "Distance1": 98.9788004239,
+        "Distance2": 98.9788004239
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804601,
+        "DisplacementMagnitude2": 0.001333433,
+        "Distance1": 99.1155114742,
+        "Distance2": 99.1155114742
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804698,
+        "DisplacementMagnitude2": 0.0013334056,
+        "Distance1": 99.2522225245,
+        "Distance2": 99.2522225245
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804794,
+        "DisplacementMagnitude2": 0.0013333782,
+        "Distance1": 99.3889335748,
+        "Distance2": 99.3889335748
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804891,
+        "DisplacementMagnitude2": 0.0013333478,
+        "Distance1": 99.5256446251,
+        "Distance2": 99.5256446251
+    },
+    {
+        "DisplacementMagnitude1": 0.0013804988,
+        "DisplacementMagnitude2": 0.0013333204,
+        "Distance1": 99.6623556754,
+        "Distance2": 99.6623556754
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805084,
+        "DisplacementMagnitude2": 0.001333293,
+        "Distance1": 99.7990667257,
+        "Distance2": 99.7990667257
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805181,
+        "DisplacementMagnitude2": 0.0013332656,
+        "Distance1": 99.935777776,
+        "Distance2": 99.935777776
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805277,
+        "DisplacementMagnitude2": 0.0013332382,
+        "Distance1": 100.0724888263,
+        "Distance2": 100.0724888263
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805374,
+        "DisplacementMagnitude2": 0.0013332108,
+        "Distance1": 100.2091998766,
+        "Distance2": 100.2091998766
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805471,
+        "DisplacementMagnitude2": 0.0013331834,
+        "Distance1": 100.3459109269,
+        "Distance2": 100.3459109269
+    },
+    {
+        "DisplacementMagnitude1": 0.0013805933,
+        "DisplacementMagnitude2": 0.0013331793,
+        "Distance1": 100.4826219773,
+        "Distance2": 100.4826219773
+    },
+    {
+        "DisplacementMagnitude1": 0.0013806858,
+        "DisplacementMagnitude2": 0.0013331981,
+        "Distance1": 100.6193330276,
+        "Distance2": 100.6193330276
+    },
+    {
+        "DisplacementMagnitude1": 0.0013807783,
+        "DisplacementMagnitude2": 0.0013332168,
+        "Distance1": 100.7560440779,
+        "Distance2": 100.7560440779
+    },
+    {
+        "DisplacementMagnitude1": 0.0013808708,
+        "DisplacementMagnitude2": 0.0013332356,
+        "Distance1": 100.8927551282,
+        "Distance2": 100.8927551282
+    },
+    {
+        "DisplacementMagnitude1": 0.0013809633,
+        "DisplacementMagnitude2": 0.0013332543,
+        "Distance1": 101.0294661785,
+        "Distance2": 101.0294661785
+    },
+    {
+        "DisplacementMagnitude1": 0.0013810558,
+        "DisplacementMagnitude2": 0.001333273,
+        "Distance1": 101.1661772288,
+        "Distance2": 101.1661772288
+    },
+    {
+        "DisplacementMagnitude1": 0.0013811483,
+        "DisplacementMagnitude2": 0.0013332918,
+        "Distance1": 101.3028882791,
+        "Distance2": 101.3028882791
+    },
+    {
+        "DisplacementMagnitude1": 0.0013812408,
+        "DisplacementMagnitude2": 0.0013333105,
+        "Distance1": 101.4395993294,
+        "Distance2": 101.4395993294
+    },
+    {
+        "DisplacementMagnitude1": 0.0013813333,
+        "DisplacementMagnitude2": 0.0013333263,
+        "Distance1": 101.5763103797,
+        "Distance2": 101.5763103797
+    },
+    {
+        "DisplacementMagnitude1": 0.0013814258,
+        "DisplacementMagnitude2": 0.0013333451,
+        "Distance1": 101.71302143,
+        "Distance2": 101.71302143
+    },
+    {
+        "DisplacementMagnitude1": 0.0013815183,
+        "DisplacementMagnitude2": 0.0013333638,
+        "Distance1": 101.8497324803,
+        "Distance2": 101.8497324803
+    },
+    {
+        "DisplacementMagnitude1": 0.0013816108,
+        "DisplacementMagnitude2": 0.0013333826,
+        "Distance1": 101.9864435307,
+        "Distance2": 101.9864435307
+    },
+    {
+        "DisplacementMagnitude1": 0.0013817033,
+        "DisplacementMagnitude2": 0.0013334013,
+        "Distance1": 102.123154581,
+        "Distance2": 102.123154581
+    },
+    {
+        "DisplacementMagnitude1": 0.0013817958,
+        "DisplacementMagnitude2": 0.00133342,
+        "Distance1": 102.2598656313,
+        "Distance2": 102.2598656313
+    },
+    {
+        "DisplacementMagnitude1": 0.0013818883,
+        "DisplacementMagnitude2": 0.0013334388,
+        "Distance1": 102.3965766816,
+        "Distance2": 102.3965766816
+    },
+    {
+        "DisplacementMagnitude1": 0.0013819597,
+        "DisplacementMagnitude2": 0.0013334568,
+        "Distance1": 102.5332877319,
+        "Distance2": 102.5332877319
+    },
+    {
+        "DisplacementMagnitude1": 0.001382024,
+        "DisplacementMagnitude2": 0.0013334709,
+        "Distance1": 102.6699987822,
+        "Distance2": 102.6699987822
+    },
+    {
+        "DisplacementMagnitude1": 0.0013820883,
+        "DisplacementMagnitude2": 0.0013334849,
+        "Distance1": 102.8067098325,
+        "Distance2": 102.8067098325
+    },
+    {
+        "DisplacementMagnitude1": 0.0013821526,
+        "DisplacementMagnitude2": 0.0013334989,
+        "Distance1": 102.9434208828,
+        "Distance2": 102.9434208828
+    },
+    {
+        "DisplacementMagnitude1": 0.0013822169,
+        "DisplacementMagnitude2": 0.0013335129,
+        "Distance1": 103.0801319331,
+        "Distance2": 103.0801319331
+    },
+    {
+        "DisplacementMagnitude1": 0.0013822812,
+        "DisplacementMagnitude2": 0.0013335269,
+        "Distance1": 103.2168429834,
+        "Distance2": 103.2168429834
+    },
+    {
+        "DisplacementMagnitude1": 0.0013823455,
+        "DisplacementMagnitude2": 0.0013335409,
+        "Distance1": 103.3535540337,
+        "Distance2": 103.3535540337
+    },
+    {
+        "DisplacementMagnitude1": 0.0013824098,
+        "DisplacementMagnitude2": 0.0013335521,
+        "Distance1": 103.4902650841,
+        "Distance2": 103.4902650841
+    },
+    {
+        "DisplacementMagnitude1": 0.0013824741,
+        "DisplacementMagnitude2": 0.0013335661,
+        "Distance1": 103.6269761344,
+        "Distance2": 103.6269761344
+    },
+    {
+        "DisplacementMagnitude1": 0.0013825384,
+        "DisplacementMagnitude2": 0.0013335801,
+        "Distance1": 103.7636871847,
+        "Distance2": 103.7636871847
+    },
+    {
+        "DisplacementMagnitude1": 0.0013826027,
+        "DisplacementMagnitude2": 0.0013335941,
+        "Distance1": 103.900398235,
+        "Distance2": 103.900398235
+    },
+    {
+        "DisplacementMagnitude1": 0.001382667,
+        "DisplacementMagnitude2": 0.0013336081,
+        "Distance1": 104.0371092853,
+        "Distance2": 104.0371092853
+    },
+    {
+        "DisplacementMagnitude1": 0.0013827313,
+        "DisplacementMagnitude2": 0.0013336222,
+        "Distance1": 104.1738203356,
+        "Distance2": 104.1738203356
+    },
+    {
+        "DisplacementMagnitude1": 0.0013827956,
+        "DisplacementMagnitude2": 0.0013336362,
+        "Distance1": 104.3105313859,
+        "Distance2": 104.3105313859
+    },
+    {
+        "DisplacementMagnitude1": 0.0013828549,
+        "DisplacementMagnitude2": 0.0013336584,
+        "Distance1": 104.4472424362,
+        "Distance2": 104.4472424362
+    },
+    {
+        "DisplacementMagnitude1": 0.0013829545,
+        "DisplacementMagnitude2": 0.0013337843,
+        "Distance1": 104.5839534865,
+        "Distance2": 104.5839534865
+    },
+    {
+        "DisplacementMagnitude1": 0.0013830474,
+        "DisplacementMagnitude2": 0.001333909,
+        "Distance1": 104.7206645368,
+        "Distance2": 104.7206645368
+    },
+    {
+        "DisplacementMagnitude1": 0.0013831403,
+        "DisplacementMagnitude2": 0.0013340338,
+        "Distance1": 104.8573755871,
+        "Distance2": 104.8573755871
+    },
+    {
+        "DisplacementMagnitude1": 0.0013832332,
+        "DisplacementMagnitude2": 0.0013341585,
+        "Distance1": 104.9940866375,
+        "Distance2": 104.9940866375
+    },
+    {
+        "DisplacementMagnitude1": 0.0013833261,
+        "DisplacementMagnitude2": 0.0013342833,
+        "Distance1": 105.1307976878,
+        "Distance2": 105.1307976878
+    },
+    {
+        "DisplacementMagnitude1": 0.001383419,
+        "DisplacementMagnitude2": 0.001334408,
+        "Distance1": 105.2675087381,
+        "Distance2": 105.2675087381
+    },
+    {
+        "DisplacementMagnitude1": 0.0013835119,
+        "DisplacementMagnitude2": 0.0013345327,
+        "Distance1": 105.4042197884,
+        "Distance2": 105.4042197884
+    },
+    {
+        "DisplacementMagnitude1": 0.0013836049,
+        "DisplacementMagnitude2": 0.0013346546,
+        "Distance1": 105.5409308387,
+        "Distance2": 105.5409308387
+    },
+    {
+        "DisplacementMagnitude1": 0.0013836978,
+        "DisplacementMagnitude2": 0.0013347793,
+        "Distance1": 105.677641889,
+        "Distance2": 105.677641889
+    },
+    {
+        "DisplacementMagnitude1": 0.0013837907,
+        "DisplacementMagnitude2": 0.001334904,
+        "Distance1": 105.8143529393,
+        "Distance2": 105.8143529393
+    },
+    {
+        "DisplacementMagnitude1": 0.0013838836,
+        "DisplacementMagnitude2": 0.0013350288,
+        "Distance1": 105.9510639896,
+        "Distance2": 105.9510639896
+    },
+    {
+        "DisplacementMagnitude1": 0.0013839765,
+        "DisplacementMagnitude2": 0.0013351535,
+        "Distance1": 106.0877750399,
+        "Distance2": 106.0877750399
+    },
+    {
+        "DisplacementMagnitude1": 0.0013840694,
+        "DisplacementMagnitude2": 0.0013352783,
+        "Distance1": 106.2244860902,
+        "Distance2": 106.2244860902
+    },
+    {
+        "DisplacementMagnitude1": 0.0013841623,
+        "DisplacementMagnitude2": 0.001335403,
+        "Distance1": 106.3611971406,
+        "Distance2": 106.3611971406
+    },
+    {
+        "DisplacementMagnitude1": 0.0013842697,
+        "DisplacementMagnitude2": 0.0013355419,
+        "Distance1": 106.4979081909,
+        "Distance2": 106.4979081909
+    },
+    {
+        "DisplacementMagnitude1": 0.001384402,
+        "DisplacementMagnitude2": 0.0013356975,
+        "Distance1": 106.6346192412,
+        "Distance2": 106.6346192412
+    },
+    {
+        "DisplacementMagnitude1": 0.0013845342,
+        "DisplacementMagnitude2": 0.0013358531,
+        "Distance1": 106.7713302915,
+        "Distance2": 106.7713302915
+    },
+    {
+        "DisplacementMagnitude1": 0.0013846665,
+        "DisplacementMagnitude2": 0.0013360086,
+        "Distance1": 106.9080413418,
+        "Distance2": 106.9080413418
+    },
+    {
+        "DisplacementMagnitude1": 0.0013847988,
+        "DisplacementMagnitude2": 0.0013361642,
+        "Distance1": 107.0447523921,
+        "Distance2": 107.0447523921
+    },
+    {
+        "DisplacementMagnitude1": 0.001384931,
+        "DisplacementMagnitude2": 0.0013363198,
+        "Distance1": 107.1814634424,
+        "Distance2": 107.1814634424
+    },
+    {
+        "DisplacementMagnitude1": 0.0013850633,
+        "DisplacementMagnitude2": 0.0013364753,
+        "Distance1": 107.3181744927,
+        "Distance2": 107.3181744927
+    },
+    {
+        "DisplacementMagnitude1": 0.0013851955,
+        "DisplacementMagnitude2": 0.0013366309,
+        "Distance1": 107.454885543,
+        "Distance2": 107.454885543
+    },
+    {
+        "DisplacementMagnitude1": 0.0013853278,
+        "DisplacementMagnitude2": 0.0013367836,
+        "Distance1": 107.5915965933,
+        "Distance2": 107.5915965933
+    },
+    {
+        "DisplacementMagnitude1": 0.00138546,
+        "DisplacementMagnitude2": 0.0013369392,
+        "Distance1": 107.7283076436,
+        "Distance2": 107.7283076436
+    },
+    {
+        "DisplacementMagnitude1": 0.0013855923,
+        "DisplacementMagnitude2": 0.0013370948,
+        "Distance1": 107.865018694,
+        "Distance2": 107.865018694
+    },
+    {
+        "DisplacementMagnitude1": 0.0013857245,
+        "DisplacementMagnitude2": 0.0013372503,
+        "Distance1": 108.0017297443,
+        "Distance2": 108.0017297443
+    },
+    {
+        "DisplacementMagnitude1": 0.0013858568,
+        "DisplacementMagnitude2": 0.0013374059,
+        "Distance1": 108.1384407946,
+        "Distance2": 108.1384407946
+    },
+    {
+        "DisplacementMagnitude1": 0.0013859891,
+        "DisplacementMagnitude2": 0.0013375615,
+        "Distance1": 108.2751518449,
+        "Distance2": 108.2751518449
+    },
+    {
+        "DisplacementMagnitude1": 0.0013861213,
+        "DisplacementMagnitude2": 0.0013377171,
+        "Distance1": 108.4118628952,
+        "Distance2": 108.4118628952
+    },
+    {
+        "DisplacementMagnitude1": 0.0013863052,
+        "DisplacementMagnitude2": 0.0013379025,
+        "Distance1": 108.5485739455,
+        "Distance2": 108.5485739455
+    },
+    {
+        "DisplacementMagnitude1": 0.0013865137,
+        "DisplacementMagnitude2": 0.001338098,
+        "Distance1": 108.6852849958,
+        "Distance2": 108.6852849958
+    },
+    {
+        "DisplacementMagnitude1": 0.0013867222,
+        "DisplacementMagnitude2": 0.0013382936,
+        "Distance1": 108.8219960461,
+        "Distance2": 108.8219960461
+    },
+    {
+        "DisplacementMagnitude1": 0.0013869308,
+        "DisplacementMagnitude2": 0.0013384892,
+        "Distance1": 108.9587070964,
+        "Distance2": 108.9587070964
+    },
+    {
+        "DisplacementMagnitude1": 0.0013871393,
+        "DisplacementMagnitude2": 0.0013386848,
+        "Distance1": 109.0954181467,
+        "Distance2": 109.0954181467
+    },
+    {
+        "DisplacementMagnitude1": 0.0013873478,
+        "DisplacementMagnitude2": 0.0013388804,
+        "Distance1": 109.232129197,
+        "Distance2": 109.232129197
+    },
+    {
+        "DisplacementMagnitude1": 0.0013875564,
+        "DisplacementMagnitude2": 0.0013390759,
+        "Distance1": 109.3688402474,
+        "Distance2": 109.3688402474
+    },
+    {
+        "DisplacementMagnitude1": 0.0013877649,
+        "DisplacementMagnitude2": 0.0013392688,
+        "Distance1": 109.5055512977,
+        "Distance2": 109.5055512977
+    },
+    {
+        "DisplacementMagnitude1": 0.0013879734,
+        "DisplacementMagnitude2": 0.0013394643,
+        "Distance1": 109.642262348,
+        "Distance2": 109.642262348
+    },
+    {
+        "DisplacementMagnitude1": 0.001388182,
+        "DisplacementMagnitude2": 0.0013396599,
+        "Distance1": 109.7789733983,
+        "Distance2": 109.7789733983
+    },
+    {
+        "DisplacementMagnitude1": 0.0013883905,
+        "DisplacementMagnitude2": 0.0013398555,
+        "Distance1": 109.9156844486,
+        "Distance2": 109.9156844486
+    },
+    {
+        "DisplacementMagnitude1": 0.001388599,
+        "DisplacementMagnitude2": 0.0013400511,
+        "Distance1": 110.0523954989,
+        "Distance2": 110.0523954989
+    },
+    {
+        "DisplacementMagnitude1": 0.0013888076,
+        "DisplacementMagnitude2": 0.0013402467,
+        "Distance1": 110.1891065492,
+        "Distance2": 110.1891065492
+    },
+    {
+        "DisplacementMagnitude1": 0.0013890161,
+        "DisplacementMagnitude2": 0.0013404423,
+        "Distance1": 110.3258175995,
+        "Distance2": 110.3258175995
+    },
+    {
+        "DisplacementMagnitude1": 0.0013892228,
+        "DisplacementMagnitude2": 0.0013406375,
+        "Distance1": 110.4625286498,
+        "Distance2": 110.4625286498
+    },
+    {
+        "DisplacementMagnitude1": 0.0013894431,
+        "DisplacementMagnitude2": 0.0013408665,
+        "Distance1": 110.5992397001,
+        "Distance2": 110.5992397001
+    },
+    {
+        "DisplacementMagnitude1": 0.0013896617,
+        "DisplacementMagnitude2": 0.0013410929,
+        "Distance1": 110.7359507504,
+        "Distance2": 110.7359507504
+    },
+    {
+        "DisplacementMagnitude1": 0.0013898803,
+        "DisplacementMagnitude2": 0.0013413192,
+        "Distance1": 110.8726618008,
+        "Distance2": 110.8726618008
+    },
+    {
+        "DisplacementMagnitude1": 0.0013900989,
+        "DisplacementMagnitude2": 0.0013415456,
+        "Distance1": 111.0093728511,
+        "Distance2": 111.0093728511
+    },
+    {
+        "DisplacementMagnitude1": 0.0013903175,
+        "DisplacementMagnitude2": 0.0013417719,
+        "Distance1": 111.1460839014,
+        "Distance2": 111.1460839014
+    },
+    {
+        "DisplacementMagnitude1": 0.0013905361,
+        "DisplacementMagnitude2": 0.0013419983,
+        "Distance1": 111.2827949517,
+        "Distance2": 111.2827949517
+    },
+    {
+        "DisplacementMagnitude1": 0.0013907547,
+        "DisplacementMagnitude2": 0.0013422246,
+        "Distance1": 111.419506002,
+        "Distance2": 111.419506002
+    },
+    {
+        "DisplacementMagnitude1": 0.0013909733,
+        "DisplacementMagnitude2": 0.0013424481,
+        "Distance1": 111.5562170523,
+        "Distance2": 111.5562170523
+    },
+    {
+        "DisplacementMagnitude1": 0.0013911919,
+        "DisplacementMagnitude2": 0.0013426745,
+        "Distance1": 111.6929281026,
+        "Distance2": 111.6929281026
+    },
+    {
+        "DisplacementMagnitude1": 0.0013914105,
+        "DisplacementMagnitude2": 0.0013429008,
+        "Distance1": 111.8296391529,
+        "Distance2": 111.8296391529
+    },
+    {
+        "DisplacementMagnitude1": 0.0013916291,
+        "DisplacementMagnitude2": 0.0013431271,
+        "Distance1": 111.9663502032,
+        "Distance2": 111.9663502032
+    },
+    {
+        "DisplacementMagnitude1": 0.0013918477,
+        "DisplacementMagnitude2": 0.0013433535,
+        "Distance1": 112.1030612535,
+        "Distance2": 112.1030612535
+    },
+    {
+        "DisplacementMagnitude1": 0.0013920663,
+        "DisplacementMagnitude2": 0.0013435798,
+        "Distance1": 112.2397723038,
+        "Distance2": 112.2397723038
+    },
+    {
+        "DisplacementMagnitude1": 0.0013922849,
+        "DisplacementMagnitude2": 0.0013438062,
+        "Distance1": 112.3764833542,
+        "Distance2": 112.3764833542
+    },
+    {
+        "DisplacementMagnitude1": 0.0013925078,
+        "DisplacementMagnitude2": 0.00134406,
+        "Distance1": 112.5131944045,
+        "Distance2": 112.5131944045
+    },
+    {
+        "DisplacementMagnitude1": 0.0013927412,
+        "DisplacementMagnitude2": 0.0013443701,
+        "Distance1": 112.6499054548,
+        "Distance2": 112.6499054548
+    },
+    {
+        "DisplacementMagnitude1": 0.0013929745,
+        "DisplacementMagnitude2": 0.0013446802,
+        "Distance1": 112.7866165051,
+        "Distance2": 112.7866165051
+    },
+    {
+        "DisplacementMagnitude1": 0.0013932079,
+        "DisplacementMagnitude2": 0.0013449903,
+        "Distance1": 112.9233275554,
+        "Distance2": 112.9233275554
+    },
+    {
+        "DisplacementMagnitude1": 0.0013934413,
+        "DisplacementMagnitude2": 0.0013453004,
+        "Distance1": 113.0600386057,
+        "Distance2": 113.0600386057
+    },
+    {
+        "DisplacementMagnitude1": 0.0013936746,
+        "DisplacementMagnitude2": 0.0013456105,
+        "Distance1": 113.196749656,
+        "Distance2": 113.196749656
+    },
+    {
+        "DisplacementMagnitude1": 0.001393908,
+        "DisplacementMagnitude2": 0.0013459206,
+        "Distance1": 113.3334607063,
+        "Distance2": 113.3334607063
+    },
+    {
+        "DisplacementMagnitude1": 0.0013941413,
+        "DisplacementMagnitude2": 0.0013462307,
+        "Distance1": 113.4701717566,
+        "Distance2": 113.4701717566
+    },
+    {
+        "DisplacementMagnitude1": 0.0013943747,
+        "DisplacementMagnitude2": 0.001346538,
+        "Distance1": 113.6068828069,
+        "Distance2": 113.6068828069
+    },
+    {
+        "DisplacementMagnitude1": 0.001394608,
+        "DisplacementMagnitude2": 0.0013468481,
+        "Distance1": 113.7435938572,
+        "Distance2": 113.7435938572
+    },
+    {
+        "DisplacementMagnitude1": 0.0013948414,
+        "DisplacementMagnitude2": 0.0013471582,
+        "Distance1": 113.8803049076,
+        "Distance2": 113.8803049076
+    },
+    {
+        "DisplacementMagnitude1": 0.0013950748,
+        "DisplacementMagnitude2": 0.0013474683,
+        "Distance1": 114.0170159579,
+        "Distance2": 114.0170159579
+    },
+    {
+        "DisplacementMagnitude1": 0.0013953081,
+        "DisplacementMagnitude2": 0.0013477784,
+        "Distance1": 114.1537270082,
+        "Distance2": 114.1537270082
+    },
+    {
+        "DisplacementMagnitude1": 0.0013955415,
+        "DisplacementMagnitude2": 0.0013480885,
+        "Distance1": 114.2904380585,
+        "Distance2": 114.2904380585
+    },
+    {
+        "DisplacementMagnitude1": 0.0013957748,
+        "DisplacementMagnitude2": 0.0013483987,
+        "Distance1": 114.4271491088,
+        "Distance2": 114.4271491088
+    },
+    {
+        "DisplacementMagnitude1": 0.0013960469,
+        "DisplacementMagnitude2": 0.0013487175,
+        "Distance1": 114.5638601591,
+        "Distance2": 114.5638601591
+    },
+    {
+        "DisplacementMagnitude1": 0.0013963446,
+        "DisplacementMagnitude2": 0.0013490377,
+        "Distance1": 114.7005712094,
+        "Distance2": 114.7005712094
+    },
+    {
+        "DisplacementMagnitude1": 0.0013966422,
+        "DisplacementMagnitude2": 0.0013493578,
+        "Distance1": 114.8372822597,
+        "Distance2": 114.8372822597
+    },
+    {
+        "DisplacementMagnitude1": 0.0013969399,
+        "DisplacementMagnitude2": 0.0013496779,
+        "Distance1": 114.97399331,
+        "Distance2": 114.97399331
+    },
+    {
+        "DisplacementMagnitude1": 0.0013972375,
+        "DisplacementMagnitude2": 0.001349998,
+        "Distance1": 115.1107043603,
+        "Distance2": 115.1107043603
+    },
+    {
+        "DisplacementMagnitude1": 0.0013975352,
+        "DisplacementMagnitude2": 0.0013503182,
+        "Distance1": 115.2474154106,
+        "Distance2": 115.2474154106
+    },
+    {
+        "DisplacementMagnitude1": 0.0013978328,
+        "DisplacementMagnitude2": 0.0013506383,
+        "Distance1": 115.384126461,
+        "Distance2": 115.384126461
+    },
+    {
+        "DisplacementMagnitude1": 0.0013981304,
+        "DisplacementMagnitude2": 0.0013509557,
+        "Distance1": 115.5208375113,
+        "Distance2": 115.5208375113
+    },
+    {
+        "DisplacementMagnitude1": 0.0013984281,
+        "DisplacementMagnitude2": 0.0013512758,
+        "Distance1": 115.6575485616,
+        "Distance2": 115.6575485616
+    },
+    {
+        "DisplacementMagnitude1": 0.0013987257,
+        "DisplacementMagnitude2": 0.0013515959,
+        "Distance1": 115.7942596119,
+        "Distance2": 115.7942596119
+    },
+    {
+        "DisplacementMagnitude1": 0.0013990234,
+        "DisplacementMagnitude2": 0.001351916,
+        "Distance1": 115.9309706622,
+        "Distance2": 115.9309706622
+    },
+    {
+        "DisplacementMagnitude1": 0.001399321,
+        "DisplacementMagnitude2": 0.0013522362,
+        "Distance1": 116.0676817125,
+        "Distance2": 116.0676817125
+    },
+    {
+        "DisplacementMagnitude1": 0.0013996187,
+        "DisplacementMagnitude2": 0.0013525563,
+        "Distance1": 116.2043927628,
+        "Distance2": 116.2043927628
+    },
+    {
+        "DisplacementMagnitude1": 0.0013999163,
+        "DisplacementMagnitude2": 0.0013528764,
+        "Distance1": 116.3411038131,
+        "Distance2": 116.3411038131
+    },
+    {
+        "DisplacementMagnitude1": 0.0014002052,
+        "DisplacementMagnitude2": 0.0013531948,
+        "Distance1": 116.4778148634,
+        "Distance2": 116.4778148634
+    },
+    {
+        "DisplacementMagnitude1": 0.0014005094,
+        "DisplacementMagnitude2": 0.0013535888,
+        "Distance1": 116.6145259137,
+        "Distance2": 116.6145259137
+    },
+    {
+        "DisplacementMagnitude1": 0.0014008047,
+        "DisplacementMagnitude2": 0.0013539851,
+        "Distance1": 116.751236964,
+        "Distance2": 116.751236964
+    },
+    {
+        "DisplacementMagnitude1": 0.0014010999,
+        "DisplacementMagnitude2": 0.0013543813,
+        "Distance1": 116.8879480144,
+        "Distance2": 116.8879480144
+    },
+    {
+        "DisplacementMagnitude1": 0.0014013952,
+        "DisplacementMagnitude2": 0.0013547776,
+        "Distance1": 117.0246590647,
+        "Distance2": 117.0246590647
+    },
+    {
+        "DisplacementMagnitude1": 0.0014016905,
+        "DisplacementMagnitude2": 0.0013551738,
+        "Distance1": 117.161370115,
+        "Distance2": 117.161370115
+    },
+    {
+        "DisplacementMagnitude1": 0.0014019857,
+        "DisplacementMagnitude2": 0.0013555701,
+        "Distance1": 117.2980811653,
+        "Distance2": 117.2980811653
+    },
+    {
+        "DisplacementMagnitude1": 0.001402281,
+        "DisplacementMagnitude2": 0.0013559663,
+        "Distance1": 117.4347922156,
+        "Distance2": 117.4347922156
+    },
+    {
+        "DisplacementMagnitude1": 0.0014025762,
+        "DisplacementMagnitude2": 0.0013563598,
+        "Distance1": 117.5715032659,
+        "Distance2": 117.5715032659
+    },
+    {
+        "DisplacementMagnitude1": 0.0014028715,
+        "DisplacementMagnitude2": 0.0013567561,
+        "Distance1": 117.7082143162,
+        "Distance2": 117.7082143162
+    },
+    {
+        "DisplacementMagnitude1": 0.0014031668,
+        "DisplacementMagnitude2": 0.0013571523,
+        "Distance1": 117.8449253665,
+        "Distance2": 117.8449253665
+    },
+    {
+        "DisplacementMagnitude1": 0.001403462,
+        "DisplacementMagnitude2": 0.0013575486,
+        "Distance1": 117.9816364168,
+        "Distance2": 117.9816364168
+    },
+    {
+        "DisplacementMagnitude1": 0.0014037573,
+        "DisplacementMagnitude2": 0.0013579448,
+        "Distance1": 118.1183474671,
+        "Distance2": 118.1183474671
+    },
+    {
+        "DisplacementMagnitude1": 0.0014040526,
+        "DisplacementMagnitude2": 0.0013583411,
+        "Distance1": 118.2550585174,
+        "Distance2": 118.2550585174
+    },
+    {
+        "DisplacementMagnitude1": 0.0014043478,
+        "DisplacementMagnitude2": 0.0013587374,
+        "Distance1": 118.3917695678,
+        "Distance2": 118.3917695678
+    },
+    {
+        "DisplacementMagnitude1": 0.0014046543,
+        "DisplacementMagnitude2": 0.0013591357,
+        "Distance1": 118.5284806181,
+        "Distance2": 118.5284806181
+    },
+    {
+        "DisplacementMagnitude1": 0.0014050005,
+        "DisplacementMagnitude2": 0.001359529,
+        "Distance1": 118.6651916684,
+        "Distance2": 118.6651916684
+    },
+    {
+        "DisplacementMagnitude1": 0.0014053468,
+        "DisplacementMagnitude2": 0.0013599224,
+        "Distance1": 118.8019027187,
+        "Distance2": 118.8019027187
+    },
+    {
+        "DisplacementMagnitude1": 0.001405693,
+        "DisplacementMagnitude2": 0.0013603157,
+        "Distance1": 118.938613769,
+        "Distance2": 118.938613769
+    },
+    {
+        "DisplacementMagnitude1": 0.0014060392,
+        "DisplacementMagnitude2": 0.001360709,
+        "Distance1": 119.0753248193,
+        "Distance2": 119.0753248193
+    },
+    {
+        "DisplacementMagnitude1": 0.0014063854,
+        "DisplacementMagnitude2": 0.0013611023,
+        "Distance1": 119.2120358696,
+        "Distance2": 119.2120358696
+    },
+    {
+        "DisplacementMagnitude1": 0.0014067317,
+        "DisplacementMagnitude2": 0.0013614956,
+        "Distance1": 119.3487469199,
+        "Distance2": 119.3487469199
+    },
+    {
+        "DisplacementMagnitude1": 0.0014070779,
+        "DisplacementMagnitude2": 0.0013618889,
+        "Distance1": 119.4854579702,
+        "Distance2": 119.4854579702
+    },
+    {
+        "DisplacementMagnitude1": 0.0014074241,
+        "DisplacementMagnitude2": 0.0013622795,
+        "Distance1": 119.6221690205,
+        "Distance2": 119.6221690205
+    },
+    {
+        "DisplacementMagnitude1": 0.0014077703,
+        "DisplacementMagnitude2": 0.0013626728,
+        "Distance1": 119.7588800709,
+        "Distance2": 119.7588800709
+    },
+    {
+        "DisplacementMagnitude1": 0.0014081165,
+        "DisplacementMagnitude2": 0.0013630661,
+        "Distance1": 119.8955911212,
+        "Distance2": 119.8955911212
+    },
+    {
+        "DisplacementMagnitude1": 0.0014084628,
+        "DisplacementMagnitude2": 0.0013634594,
+        "Distance1": 120.0323021715,
+        "Distance2": 120.0323021715
+    },
+    {
+        "DisplacementMagnitude1": 0.001408809,
+        "DisplacementMagnitude2": 0.0013638527,
+        "Distance1": 120.1690132218,
+        "Distance2": 120.1690132218
+    },
+    {
+        "DisplacementMagnitude1": 0.0014091552,
+        "DisplacementMagnitude2": 0.0013642461,
+        "Distance1": 120.3057242721,
+        "Distance2": 120.3057242721
+    },
+    {
+        "DisplacementMagnitude1": 0.0014095014,
+        "DisplacementMagnitude2": 0.0013646394,
+        "Distance1": 120.4424353224,
+        "Distance2": 120.4424353224
+    },
+    {
+        "DisplacementMagnitude1": 0.0014098504,
+        "DisplacementMagnitude2": 0.0013650654,
+        "Distance1": 120.5791463727,
+        "Distance2": 120.5791463727
+    },
+    {
+        "DisplacementMagnitude1": 0.0014102018,
+        "DisplacementMagnitude2": 0.0013655154,
+        "Distance1": 120.715857423,
+        "Distance2": 120.715857423
+    },
+    {
+        "DisplacementMagnitude1": 0.0014105533,
+        "DisplacementMagnitude2": 0.0013659653,
+        "Distance1": 120.8525684733,
+        "Distance2": 120.8525684733
+    },
+    {
+        "DisplacementMagnitude1": 0.0014109047,
+        "DisplacementMagnitude2": 0.0013664153,
+        "Distance1": 120.9892795236,
+        "Distance2": 120.9892795236
+    },
+    {
+        "DisplacementMagnitude1": 0.0014112561,
+        "DisplacementMagnitude2": 0.0013668652,
+        "Distance1": 121.1259905739,
+        "Distance2": 121.1259905739
+    },
+    {
+        "DisplacementMagnitude1": 0.0014116076,
+        "DisplacementMagnitude2": 0.0013673152,
+        "Distance1": 121.2627016243,
+        "Distance2": 121.2627016243
+    },
+    {
+        "DisplacementMagnitude1": 0.001411959,
+        "DisplacementMagnitude2": 0.0013677651,
+        "Distance1": 121.3994126746,
+        "Distance2": 121.3994126746
+    },
+    {
+        "DisplacementMagnitude1": 0.0014123104,
+        "DisplacementMagnitude2": 0.0013682123,
+        "Distance1": 121.5361237249,
+        "Distance2": 121.5361237249
+    },
+    {
+        "DisplacementMagnitude1": 0.0014126619,
+        "DisplacementMagnitude2": 0.0013686623,
+        "Distance1": 121.6728347752,
+        "Distance2": 121.6728347752
+    },
+    {
+        "DisplacementMagnitude1": 0.0014130133,
+        "DisplacementMagnitude2": 0.0013691122,
+        "Distance1": 121.8095458255,
+        "Distance2": 121.8095458255
+    },
+    {
+        "DisplacementMagnitude1": 0.0014133647,
+        "DisplacementMagnitude2": 0.0013695622,
+        "Distance1": 121.9462568758,
+        "Distance2": 121.9462568758
+    },
+    {
+        "DisplacementMagnitude1": 0.0014137161,
+        "DisplacementMagnitude2": 0.0013700121,
+        "Distance1": 122.0829679261,
+        "Distance2": 122.0829679261
+    },
+    {
+        "DisplacementMagnitude1": 0.0014140676,
+        "DisplacementMagnitude2": 0.0013704621,
+        "Distance1": 122.2196789764,
+        "Distance2": 122.2196789764
+    },
+    {
+        "DisplacementMagnitude1": 0.001414419,
+        "DisplacementMagnitude2": 0.001370912,
+        "Distance1": 122.3563900267,
+        "Distance2": 122.3563900267
+    },
+    {
+        "DisplacementMagnitude1": 0.0014147704,
+        "DisplacementMagnitude2": 0.001371362,
+        "Distance1": 122.493101077,
+        "Distance2": 122.493101077
+    },
+    {
+        "DisplacementMagnitude1": 0.0014151634,
+        "DisplacementMagnitude2": 0.001371769,
+        "Distance1": 122.6298121273,
+        "Distance2": 122.6298121273
+    },
+    {
+        "DisplacementMagnitude1": 0.0014155645,
+        "DisplacementMagnitude2": 0.0013721644,
+        "Distance1": 122.7665231777,
+        "Distance2": 122.7665231777
+    },
+    {
+        "DisplacementMagnitude1": 0.0014159655,
+        "DisplacementMagnitude2": 0.0013725598,
+        "Distance1": 122.903234228,
+        "Distance2": 122.903234228
+    },
+    {
+        "DisplacementMagnitude1": 0.0014163665,
+        "DisplacementMagnitude2": 0.0013729551,
+        "Distance1": 123.0399452783,
+        "Distance2": 123.0399452783
+    },
+    {
+        "DisplacementMagnitude1": 0.0014167675,
+        "DisplacementMagnitude2": 0.0013733505,
+        "Distance1": 123.1766563286,
+        "Distance2": 123.1766563286
+    },
+    {
+        "DisplacementMagnitude1": 0.0014171685,
+        "DisplacementMagnitude2": 0.0013737459,
+        "Distance1": 123.3133673789,
+        "Distance2": 123.3133673789
+    },
+    {
+        "DisplacementMagnitude1": 0.0014175696,
+        "DisplacementMagnitude2": 0.0013741413,
+        "Distance1": 123.4500784292,
+        "Distance2": 123.4500784292
+    },
+    {
+        "DisplacementMagnitude1": 0.0014179706,
+        "DisplacementMagnitude2": 0.0013745339,
+        "Distance1": 123.5867894795,
+        "Distance2": 123.5867894795
+    },
+    {
+        "DisplacementMagnitude1": 0.0014183716,
+        "DisplacementMagnitude2": 0.0013749293,
+        "Distance1": 123.7235005298,
+        "Distance2": 123.7235005298
+    },
+    {
+        "DisplacementMagnitude1": 0.0014187726,
+        "DisplacementMagnitude2": 0.0013753247,
+        "Distance1": 123.8602115801,
+        "Distance2": 123.8602115801
+    },
+    {
+        "DisplacementMagnitude1": 0.0014191737,
+        "DisplacementMagnitude2": 0.0013757201,
+        "Distance1": 123.9969226304,
+        "Distance2": 123.9969226304
+    },
+    {
+        "DisplacementMagnitude1": 0.0014195747,
+        "DisplacementMagnitude2": 0.0013761154,
+        "Distance1": 124.1336336807,
+        "Distance2": 124.1336336807
+    },
+    {
+        "DisplacementMagnitude1": 0.0014199757,
+        "DisplacementMagnitude2": 0.0013765108,
+        "Distance1": 124.2703447311,
+        "Distance2": 124.2703447311
+    },
+    {
+        "DisplacementMagnitude1": 0.0014203767,
+        "DisplacementMagnitude2": 0.0013769062,
+        "Distance1": 124.4070557814,
+        "Distance2": 124.4070557814
+    },
+    {
+        "DisplacementMagnitude1": 0.0014207629,
+        "DisplacementMagnitude2": 0.0013773033,
+        "Distance1": 124.5437668317,
+        "Distance2": 124.5437668317
+    },
+    {
+        "DisplacementMagnitude1": 0.0014211779,
+        "DisplacementMagnitude2": 0.001377697,
+        "Distance1": 124.680477882,
+        "Distance2": 124.680477882
+    },
+    {
+        "DisplacementMagnitude1": 0.0014215781,
+        "DisplacementMagnitude2": 0.0013780899,
+        "Distance1": 124.8171889323,
+        "Distance2": 124.8171889323
+    },
+    {
+        "DisplacementMagnitude1": 0.0014219783,
+        "DisplacementMagnitude2": 0.0013784828,
+        "Distance1": 124.9538999826,
+        "Distance2": 124.9538999826
+    },
+    {
+        "DisplacementMagnitude1": 0.0014223786,
+        "DisplacementMagnitude2": 0.0013788757,
+        "Distance1": 125.0906110329,
+        "Distance2": 125.0906110329
+    },
+    {
+        "DisplacementMagnitude1": 0.0014227788,
+        "DisplacementMagnitude2": 0.0013792686,
+        "Distance1": 125.2273220832,
+        "Distance2": 125.2273220832
+    },
+    {
+        "DisplacementMagnitude1": 0.001423179,
+        "DisplacementMagnitude2": 0.0013796615,
+        "Distance1": 125.3640331335,
+        "Distance2": 125.3640331335
+    },
+    {
+        "DisplacementMagnitude1": 0.0014235793,
+        "DisplacementMagnitude2": 0.0013800544,
+        "Distance1": 125.5007441838,
+        "Distance2": 125.5007441838
+    },
+    {
+        "DisplacementMagnitude1": 0.0014239795,
+        "DisplacementMagnitude2": 0.0013804445,
+        "Distance1": 125.6374552341,
+        "Distance2": 125.6374552341
+    },
+    {
+        "DisplacementMagnitude1": 0.0014243798,
+        "DisplacementMagnitude2": 0.0013808374,
+        "Distance1": 125.7741662845,
+        "Distance2": 125.7741662845
+    },
+    {
+        "DisplacementMagnitude1": 0.00142478,
+        "DisplacementMagnitude2": 0.0013812303,
+        "Distance1": 125.9108773348,
+        "Distance2": 125.9108773348
+    },
+    {
+        "DisplacementMagnitude1": 0.0014251802,
+        "DisplacementMagnitude2": 0.0013816232,
+        "Distance1": 126.0475883851,
+        "Distance2": 126.0475883851
+    },
+    {
+        "DisplacementMagnitude1": 0.0014255805,
+        "DisplacementMagnitude2": 0.0013820161,
+        "Distance1": 126.1842994354,
+        "Distance2": 126.1842994354
+    },
+    {
+        "DisplacementMagnitude1": 0.0014259807,
+        "DisplacementMagnitude2": 0.001382409,
+        "Distance1": 126.3210104857,
+        "Distance2": 126.3210104857
+    },
+    {
+        "DisplacementMagnitude1": 0.0014263809,
+        "DisplacementMagnitude2": 0.0013828019,
+        "Distance1": 126.457721536,
+        "Distance2": 126.457721536
+    },
+    {
+        "DisplacementMagnitude1": 0.0014267843,
+        "DisplacementMagnitude2": 0.0013832195,
+        "Distance1": 126.5944325863,
+        "Distance2": 126.5944325863
+    },
+    {
+        "DisplacementMagnitude1": 0.0014271915,
+        "DisplacementMagnitude2": 0.0013836601,
+        "Distance1": 126.7311436366,
+        "Distance2": 126.7311436366
+    },
+    {
+        "DisplacementMagnitude1": 0.0014275987,
+        "DisplacementMagnitude2": 0.0013841007,
+        "Distance1": 126.8678546869,
+        "Distance2": 126.8678546869
+    },
+    {
+        "DisplacementMagnitude1": 0.0014280059,
+        "DisplacementMagnitude2": 0.0013845413,
+        "Distance1": 127.0045657372,
+        "Distance2": 127.0045657372
+    },
+    {
+        "DisplacementMagnitude1": 0.001428413,
+        "DisplacementMagnitude2": 0.001384982,
+        "Distance1": 127.1412767875,
+        "Distance2": 127.1412767875
+    },
+    {
+        "DisplacementMagnitude1": 0.0014288202,
+        "DisplacementMagnitude2": 0.0013854226,
+        "Distance1": 127.2779878379,
+        "Distance2": 127.2779878379
+    },
+    {
+        "DisplacementMagnitude1": 0.0014292274,
+        "DisplacementMagnitude2": 0.0013858632,
+        "Distance1": 127.4146988882,
+        "Distance2": 127.4146988882
+    },
+    {
+        "DisplacementMagnitude1": 0.0014296346,
+        "DisplacementMagnitude2": 0.0013863038,
+        "Distance1": 127.5514099385,
+        "Distance2": 127.5514099385
+    },
+    {
+        "DisplacementMagnitude1": 0.0014300417,
+        "DisplacementMagnitude2": 0.0013867415,
+        "Distance1": 127.6881209888,
+        "Distance2": 127.6881209888
+    },
+    {
+        "DisplacementMagnitude1": 0.0014304489,
+        "DisplacementMagnitude2": 0.0013871822,
+        "Distance1": 127.8248320391,
+        "Distance2": 127.8248320391
+    },
+    {
+        "DisplacementMagnitude1": 0.0014308561,
+        "DisplacementMagnitude2": 0.0013876228,
+        "Distance1": 127.9615430894,
+        "Distance2": 127.9615430894
+    },
+    {
+        "DisplacementMagnitude1": 0.0014312633,
+        "DisplacementMagnitude2": 0.0013880634,
+        "Distance1": 128.0982541397,
+        "Distance2": 128.0982541397
+    },
+    {
+        "DisplacementMagnitude1": 0.0014316704,
+        "DisplacementMagnitude2": 0.001388504,
+        "Distance1": 128.23496519,
+        "Distance2": 128.23496519
+    },
+    {
+        "DisplacementMagnitude1": 0.0014320776,
+        "DisplacementMagnitude2": 0.0013889446,
+        "Distance1": 128.3716762403,
+        "Distance2": 128.3716762403
+    },
+    {
+        "DisplacementMagnitude1": 0.0014324848,
+        "DisplacementMagnitude2": 0.0013893853,
+        "Distance1": 128.5083872906,
+        "Distance2": 128.5083872906
+    },
+    {
+        "DisplacementMagnitude1": 0.0014329022,
+        "DisplacementMagnitude2": 0.0013898259,
+        "Distance1": 128.6450983409,
+        "Distance2": 128.6450983409
+    },
+    {
+        "DisplacementMagnitude1": 0.0014333228,
+        "DisplacementMagnitude2": 0.0013902627,
+        "Distance1": 128.7818093913,
+        "Distance2": 128.7818093913
+    },
+    {
+        "DisplacementMagnitude1": 0.0014337433,
+        "DisplacementMagnitude2": 0.0013906996,
+        "Distance1": 128.9185204416,
+        "Distance2": 128.9185204416
+    },
+    {
+        "DisplacementMagnitude1": 0.0014341639,
+        "DisplacementMagnitude2": 0.0013911365,
+        "Distance1": 129.0552314919,
+        "Distance2": 129.0552314919
+    },
+    {
+        "DisplacementMagnitude1": 0.0014345845,
+        "DisplacementMagnitude2": 0.0013915733,
+        "Distance1": 129.1919425422,
+        "Distance2": 129.1919425422
+    },
+    {
+        "DisplacementMagnitude1": 0.001435005,
+        "DisplacementMagnitude2": 0.0013920102,
+        "Distance1": 129.3286535925,
+        "Distance2": 129.3286535925
+    },
+    {
+        "DisplacementMagnitude1": 0.0014354256,
+        "DisplacementMagnitude2": 0.0013924471,
+        "Distance1": 129.4653646428,
+        "Distance2": 129.4653646428
+    },
+    {
+        "DisplacementMagnitude1": 0.0014358462,
+        "DisplacementMagnitude2": 0.001392881,
+        "Distance1": 129.6020756931,
+        "Distance2": 129.6020756931
+    },
+    {
+        "DisplacementMagnitude1": 0.0014362667,
+        "DisplacementMagnitude2": 0.0013933179,
+        "Distance1": 129.7387867434,
+        "Distance2": 129.7387867434
+    },
+    {
+        "DisplacementMagnitude1": 0.0014366873,
+        "DisplacementMagnitude2": 0.0013937548,
+        "Distance1": 129.8754977937,
+        "Distance2": 129.8754977937
+    },
+    {
+        "DisplacementMagnitude1": 0.0014371079,
+        "DisplacementMagnitude2": 0.0013941916,
+        "Distance1": 130.012208844,
+        "Distance2": 130.012208844
+    },
+    {
+        "DisplacementMagnitude1": 0.0014375285,
+        "DisplacementMagnitude2": 0.0013946285,
+        "Distance1": 130.1489198943,
+        "Distance2": 130.1489198943
+    },
+    {
+        "DisplacementMagnitude1": 0.001437949,
+        "DisplacementMagnitude2": 0.0013950653,
+        "Distance1": 130.2856309447,
+        "Distance2": 130.2856309447
+    },
+    {
+        "DisplacementMagnitude1": 0.0014383696,
+        "DisplacementMagnitude2": 0.0013955022,
+        "Distance1": 130.422341995,
+        "Distance2": 130.422341995
+    },
+    {
+        "DisplacementMagnitude1": 0.0014387846,
+        "DisplacementMagnitude2": 0.0013959472,
+        "Distance1": 130.5590530453,
+        "Distance2": 130.5590530453
+    },
+    {
+        "DisplacementMagnitude1": 0.0014392374,
+        "DisplacementMagnitude2": 0.0013964652,
+        "Distance1": 130.6957640956,
+        "Distance2": 130.6957640956
+    },
+    {
+        "DisplacementMagnitude1": 0.0014396828,
+        "DisplacementMagnitude2": 0.0013969826,
+        "Distance1": 130.8324751459,
+        "Distance2": 130.8324751459
+    },
+    {
+        "DisplacementMagnitude1": 0.0014401282,
+        "DisplacementMagnitude2": 0.0013975,
+        "Distance1": 130.9691861962,
+        "Distance2": 130.9691861962
+    },
+    {
+        "DisplacementMagnitude1": 0.0014405736,
+        "DisplacementMagnitude2": 0.0013980174,
+        "Distance1": 131.1058972465,
+        "Distance2": 131.1058972465
+    },
+    {
+        "DisplacementMagnitude1": 0.001441019,
+        "DisplacementMagnitude2": 0.0013985348,
+        "Distance1": 131.2426082968,
+        "Distance2": 131.2426082968
+    },
+    {
+        "DisplacementMagnitude1": 0.0014414644,
+        "DisplacementMagnitude2": 0.0013990522,
+        "Distance1": 131.3793193471,
+        "Distance2": 131.3793193471
+    },
+    {
+        "DisplacementMagnitude1": 0.0014419098,
+        "DisplacementMagnitude2": 0.0013995696,
+        "Distance1": 131.5160303974,
+        "Distance2": 131.5160303974
+    },
+    {
+        "DisplacementMagnitude1": 0.0014423553,
+        "DisplacementMagnitude2": 0.0014000841,
+        "Distance1": 131.6527414478,
+        "Distance2": 131.6527414478
+    },
+    {
+        "DisplacementMagnitude1": 0.0014428007,
+        "DisplacementMagnitude2": 0.0014006015,
+        "Distance1": 131.7894524981,
+        "Distance2": 131.7894524981
+    },
+    {
+        "DisplacementMagnitude1": 0.0014432461,
+        "DisplacementMagnitude2": 0.0014011189,
+        "Distance1": 131.9261635484,
+        "Distance2": 131.9261635484
+    },
+    {
+        "DisplacementMagnitude1": 0.0014436915,
+        "DisplacementMagnitude2": 0.0014016363,
+        "Distance1": 132.0628745987,
+        "Distance2": 132.0628745987
+    },
+    {
+        "DisplacementMagnitude1": 0.0014441369,
+        "DisplacementMagnitude2": 0.0014021537,
+        "Distance1": 132.199585649,
+        "Distance2": 132.199585649
+    },
+    {
+        "DisplacementMagnitude1": 0.0014445823,
+        "DisplacementMagnitude2": 0.0014026711,
+        "Distance1": 132.3362966993,
+        "Distance2": 132.3362966993
+    },
+    {
+        "DisplacementMagnitude1": 0.0014450277,
+        "DisplacementMagnitude2": 0.0014031885,
+        "Distance1": 132.4730077496,
+        "Distance2": 132.4730077496
+    },
+    {
+        "DisplacementMagnitude1": 0.001445482,
+        "DisplacementMagnitude2": 0.0014037284,
+        "Distance1": 132.6097187999,
+        "Distance2": 132.6097187999
+    },
+    {
+        "DisplacementMagnitude1": 0.0014459507,
+        "DisplacementMagnitude2": 0.0014042974,
+        "Distance1": 132.7464298502,
+        "Distance2": 132.7464298502
+    },
+    {
+        "DisplacementMagnitude1": 0.0014464194,
+        "DisplacementMagnitude2": 0.0014048665,
+        "Distance1": 132.8831409005,
+        "Distance2": 132.8831409005
+    },
+    {
+        "DisplacementMagnitude1": 0.001446888,
+        "DisplacementMagnitude2": 0.0014054355,
+        "Distance1": 133.0198519508,
+        "Distance2": 133.0198519508
+    },
+    {
+        "DisplacementMagnitude1": 0.0014473567,
+        "DisplacementMagnitude2": 0.0014060045,
+        "Distance1": 133.1565630012,
+        "Distance2": 133.1565630012
+    },
+    {
+        "DisplacementMagnitude1": 0.0014478254,
+        "DisplacementMagnitude2": 0.0014065736,
+        "Distance1": 133.2932740515,
+        "Distance2": 133.2932740515
+    },
+    {
+        "DisplacementMagnitude1": 0.001448294,
+        "DisplacementMagnitude2": 0.0014071426,
+        "Distance1": 133.4299851018,
+        "Distance2": 133.4299851018
+    },
+    {
+        "DisplacementMagnitude1": 0.0014487627,
+        "DisplacementMagnitude2": 0.0014077117,
+        "Distance1": 133.5666961521,
+        "Distance2": 133.5666961521
+    },
+    {
+        "DisplacementMagnitude1": 0.0014492314,
+        "DisplacementMagnitude2": 0.001408278,
+        "Distance1": 133.7034072024,
+        "Distance2": 133.7034072024
+    },
+    {
+        "DisplacementMagnitude1": 0.0014497,
+        "DisplacementMagnitude2": 0.001408847,
+        "Distance1": 133.8401182527,
+        "Distance2": 133.8401182527
+    },
+    {
+        "DisplacementMagnitude1": 0.0014501687,
+        "DisplacementMagnitude2": 0.0014094161,
+        "Distance1": 133.976829303,
+        "Distance2": 133.976829303
+    },
+    {
+        "DisplacementMagnitude1": 0.0014506374,
+        "DisplacementMagnitude2": 0.0014099851,
+        "Distance1": 134.1135403533,
+        "Distance2": 134.1135403533
+    },
+    {
+        "DisplacementMagnitude1": 0.001451106,
+        "DisplacementMagnitude2": 0.0014105542,
+        "Distance1": 134.2502514036,
+        "Distance2": 134.2502514036
+    },
+    {
+        "DisplacementMagnitude1": 0.0014515747,
+        "DisplacementMagnitude2": 0.0014111232,
+        "Distance1": 134.3869624539,
+        "Distance2": 134.3869624539
+    },
+    {
+        "DisplacementMagnitude1": 0.0014520434,
+        "DisplacementMagnitude2": 0.0014116923,
+        "Distance1": 134.5236735042,
+        "Distance2": 134.5236735042
+    },
+    {
+        "DisplacementMagnitude1": 0.0014525238,
+        "DisplacementMagnitude2": 0.0014122972,
+        "Distance1": 134.6603845546,
+        "Distance2": 134.6603845546
+    },
+    {
+        "DisplacementMagnitude1": 0.0014530095,
+        "DisplacementMagnitude2": 0.0014129144,
+        "Distance1": 134.7970956049,
+        "Distance2": 134.7970956049
+    },
+    {
+        "DisplacementMagnitude1": 0.0014534952,
+        "DisplacementMagnitude2": 0.0014135315,
+        "Distance1": 134.9338066552,
+        "Distance2": 134.9338066552
+    },
+    {
+        "DisplacementMagnitude1": 0.0014539809,
+        "DisplacementMagnitude2": 0.0014141486,
+        "Distance1": 135.0705177055,
+        "Distance2": 135.0705177055
+    },
+    {
+        "DisplacementMagnitude1": 0.0014544666,
+        "DisplacementMagnitude2": 0.0014147658,
+        "Distance1": 135.2072287558,
+        "Distance2": 135.2072287558
+    },
+    {
+        "DisplacementMagnitude1": 0.0014549523,
+        "DisplacementMagnitude2": 0.0014153829,
+        "Distance1": 135.3439398061,
+        "Distance2": 135.3439398061
+    },
+    {
+        "DisplacementMagnitude1": 0.0014554379,
+        "DisplacementMagnitude2": 0.0014160001,
+        "Distance1": 135.4806508564,
+        "Distance2": 135.4806508564
+    },
+    {
+        "DisplacementMagnitude1": 0.0014559236,
+        "DisplacementMagnitude2": 0.0014166145,
+        "Distance1": 135.6173619067,
+        "Distance2": 135.6173619067
+    },
+    {
+        "DisplacementMagnitude1": 0.0014564093,
+        "DisplacementMagnitude2": 0.0014172316,
+        "Distance1": 135.754072957,
+        "Distance2": 135.754072957
+    },
+    {
+        "DisplacementMagnitude1": 0.001456895,
+        "DisplacementMagnitude2": 0.0014178488,
+        "Distance1": 135.8907840073,
+        "Distance2": 135.8907840073
+    },
+    {
+        "DisplacementMagnitude1": 0.0014573807,
+        "DisplacementMagnitude2": 0.0014184659,
+        "Distance1": 136.0274950576,
+        "Distance2": 136.0274950576
+    },
+    {
+        "DisplacementMagnitude1": 0.0014578664,
+        "DisplacementMagnitude2": 0.0014190831,
+        "Distance1": 136.164206108,
+        "Distance2": 136.164206108
+    },
+    {
+        "DisplacementMagnitude1": 0.0014583521,
+        "DisplacementMagnitude2": 0.0014197002,
+        "Distance1": 136.3009171583,
+        "Distance2": 136.3009171583
+    },
+    {
+        "DisplacementMagnitude1": 0.0014588378,
+        "DisplacementMagnitude2": 0.0014203173,
+        "Distance1": 136.4376282086,
+        "Distance2": 136.4376282086
+    },
+    {
+        "DisplacementMagnitude1": 0.0014593234,
+        "DisplacementMagnitude2": 0.0014209345,
+        "Distance1": 136.5743392589,
+        "Distance2": 136.5743392589
+    }
+]
